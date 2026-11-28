@@ -497,6 +497,82 @@ function exportIcs() {
   download('xc-yarismalarim.ics', 'text/calendar', lines.filter(Boolean).join('\r\n') + '\r\n');
 }
 
+// Excel export: SheetJS is loaded only when the button is pressed
+let xlsxLib = null;
+function loadXlsx() {
+  if (window.XLSX) return Promise.resolve(window.XLSX);
+  xlsxLib ??= new Promise((resolve, reject) => {
+    const sc = document.createElement('script');
+    sc.src = 'https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js';
+    sc.onload = () => resolve(window.XLSX);
+    sc.onerror = () => { xlsxLib = null; reject(new Error('xlsx')); };
+    document.head.append(sc);
+  });
+  return xlsxLib;
+}
+
+// weekdays in the range that are not public holidays (half days count as half)
+function leaveDays(c) {
+  let n = 0;
+  for (let d = c.start; d <= c.end; d = addDays(d, 1)) {
+    const wd = parse(d).getDay();
+    if (wd === 0 || wd === 6) continue;
+    const hol = holidays.get(d);
+    n += hol ? (hol.half ? 0.5 : 0) : 1;
+  }
+  return n;
+}
+
+async function exportXlsx() {
+  if (!selected.length) return alert('Önce takvime yarışma ekle.');
+  const btn = document.getElementById('export-xlsx');
+  btn.disabled = true;
+  try {
+    const XLSX = await loadXlsx();
+    const rows = [...selected]
+      .sort((a, b) => a.start.localeCompare(b.start))
+      .map((c) => {
+        const hols = [];
+        for (let d = c.start; d <= c.end; d = addDays(d, 1)) if (holidays.has(d)) hols.push(`${fmtDay.format(parse(d))}: ${holidays.get(d).name}`);
+        return {
+          'Yarışma': c.name,
+          'Başlangıç': parse(c.start),
+          'Bitiş': parse(c.end),
+          'Gün': Math.round((parse(c.end) - parse(c.start)) / 864e5) + 1,
+          'İzin (iş günü)': leaveDays(c),
+          'Yer': c.location || '',
+          'Ülke': c.country || '',
+          'Tür': LABELS[keyOf(c)],
+          'Kategori': c.manual ? '' : LABELS[c.category] || '',
+          'Çakışan seçimler': clashesOf(c).map((x) => x.name).join(', '),
+          'Denk gelen resmi tatiller': hols.join(' · '),
+          'Link': (c.sources || [])[0]?.url || '',
+          'Diğer kaynaklar': (c.sources || []).slice(1).map((s) => s.url).join(' '),
+        };
+      });
+    const ws = XLSX.utils.json_to_sheet(rows, { cellDates: true });
+    const range = XLSX.utils.decode_range(ws['!ref']);
+    for (let r = 1; r <= range.e.r; r++) {
+      for (const col of [1, 2]) {
+        const cell = ws[XLSX.utils.encode_cell({ r, c: col })];
+        if (cell) cell.z = 'dd.mm.yyyy';
+      }
+      const link = ws[XLSX.utils.encode_cell({ r, c: 11 })];
+      if (link && link.v) link.l = { Target: link.v };
+    }
+    ws['!cols'] = [44, 12, 12, 6, 12, 30, 7, 15, 12, 34, 44, 44, 44].map((wch) => ({ wch }));
+    ws['!autofilter'] = { ref: ws['!ref'] };
+    const wb = XLSX.utils.book_new();
+    XLSX.utils.book_append_sheet(wb, ws, 'Yarışmalarım');
+    XLSX.writeFile(wb, `xc-yarismalarim-${todayIso}.xlsx`, { cellDates: true });
+  } catch (err) {
+    console.error(err);
+    alert('Excel dosyası oluşturulamadı. İnternet bağlantını kontrol edip tekrar dene.');
+  } finally {
+    btn.disabled = false;
+  }
+}
+
 function exportJson() {
   download('xc-takvim-yedek.json', 'application/json', JSON.stringify({ version: 1, selected }, null, 2));
 }
@@ -579,6 +655,7 @@ function wire() {
   });
 
   document.getElementById('export-ics').addEventListener('click', exportIcs);
+  document.getElementById('export-xlsx').addEventListener('click', exportXlsx);
   document.getElementById('export-json').addEventListener('click', exportJson);
   document.getElementById('import-json').addEventListener('change', (e) => {
     if (e.target.files[0]) importJson(e.target.files[0]);

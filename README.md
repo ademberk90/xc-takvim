@@ -9,6 +9,7 @@ Yamaç paraşütü mesafe (XC) yarışmaları için kişisel sezon planlayıcı.
 - Kendi yarışmanı ad + başlangıç + bitiş ile ekleyebilirsin.
 - İki görünüm: **Aylık** (oklarla ay ay) ve **Kaydırmalı** (aylar alt alta, kaydırdıkça ay geçer); sağ üstteki düğmeyle değişir.
 - TR resmi tatilleri (Nager.Date, bayram arifeleri yarım gün olarak) farklı arka planla gösterilir; onay kutusuyla gizlenebilir.
+- Excel (.xlsx) olarak indir: tarihler, gün sayısı, gereken izin günü (hafta sonu ve resmi tatiller hariç), çakışmalar ve denk gelen tatillerle.
 - `.ics` olarak dışa aktarıp Google/Apple takvimine alabilirsin; seçimler tarayıcıda saklanır, "Yedekle" ile başka cihaza taşınabilir.
 
 ## Yerelde çalıştırma
