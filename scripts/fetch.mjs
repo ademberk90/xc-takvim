@@ -241,4 +241,45 @@ await writeFile(
   JSON.stringify({ generatedAt: new Date().toISOString(), sources: status, competitions }, null, 1) + '\n',
 );
 console.log(status, `-> ${competitions.length} competitions (${all.length} before merge)`);
+
+// ---------- Turkish public holidays (Nager.Date), current year + 2 ----------
+
+async function fetchHolidays() {
+  const year = new Date().getFullYear();
+  const byDate = new Map();
+  const add = (date, name, half = false) => {
+    const prev = byDate.get(date);
+    if (prev) {
+      if (!prev.name.includes(name)) prev.name += ` · ${name}`;
+      prev.half = prev.half && half;
+    } else byDate.set(date, { date, name, half });
+  };
+  for (const y of [year, year + 1, year + 2]) {
+    const list = await (await get(`https://date.nager.at/api/v3/PublicHolidays/${y}/TR`)).json();
+    for (const h of list) {
+      const tentative = /tentative/i.test(h.localName);
+      const name = h.localName.replace(/\s*\(tentative date\)/i, '') + (tentative ? ' (tahmini)' : '');
+      add(h.date, name);
+      // arife: half day before Ramazan / Kurban Bayramı
+      const bayram = h.localName.match(/^(Ramazan|Kurban) Bayramı 1\. Gün/);
+      if (bayram) add(addDaysIso(h.date, -1), `${bayram[1]} Bayramı Arifesi (yarım gün)`, true);
+    }
+    add(`${y}-10-28`, 'Cumhuriyet Bayramı Arifesi (yarım gün)', true);
+  }
+  return [...byDate.values()].sort((a, b) => a.date.localeCompare(b.date));
+}
+
+function addDaysIso(s, n) {
+  const d = new Date(`${s}T00:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + n);
+  return d.toISOString().slice(0, 10);
+}
+
+try {
+  const holidays = await fetchHolidays();
+  await writeFile(join(DATA, 'holidays.json'), JSON.stringify(holidays, null, 1) + '\n');
+  console.log(`holidays: ${holidays.length}`);
+} catch (err) {
+  console.error('holidays failed, keeping previous file:', err.message || err);
+}
 if (Object.values(status).every((s) => !s.ok)) process.exit(1);

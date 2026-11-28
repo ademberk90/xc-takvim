@@ -57,12 +57,19 @@
       </div>
     </section>
 
-    <section class="panel cal" aria-labelledby="month-title">
+    <section class="panel cal" id="cal" aria-labelledby="month-title">
       <div class="cal-head">
         <button type="button" class="btn icon" id="prev" aria-label="Önceki ay">‹</button>
         <h2 id="month-title" aria-live="polite"></h2>
         <button type="button" class="btn icon" id="next" aria-label="Sonraki ay">›</button>
         <button type="button" class="btn" id="today">Bugün</button>
+        <div class="view-toggle" role="group" aria-label="Takvim görünümü">
+          <button type="button" data-view="month" aria-pressed="true" title="Ay ay, oklarla geçiş">▦ Aylık</button>
+          <button type="button" data-view="scroll" aria-pressed="false" title="Aylar alt alta, kaydırarak geçiş">☰ Kaydırmalı</button>
+        </div>
+      </div>
+      <div class="cal-tools">
+        <label class="check"><input type="checkbox" id="show-holidays"> TR resmi tatilleri göster</label>
       </div>
       <div class="dow" aria-hidden="true">
         <span>Pzt</span><span>Sal</span><span>Çar</span><span>Per</span><span>Cum</span><span>Cmt</span><span>Paz</span>

@@ -7,6 +7,8 @@ Yamaç paraşütü mesafe (XC) yarışmaları için kişisel sezon planlayıcı.
 - Türe göre filtre: PWC Superfinal, PWC, Pre-PWC, Cat 1, Cat 2, Kategorisiz. Çift tıklama "sadece bu" filtresi yapar.
 - Seçilen yarışmalar ana takvime eklenir; tarihleri çakışanlar işaretlenir.
 - Kendi yarışmanı ad + başlangıç + bitiş ile ekleyebilirsin.
+- İki görünüm: **Aylık** (oklarla ay ay) ve **Kaydırmalı** (aylar alt alta, kaydırdıkça ay geçer); sağ üstteki düğmeyle değişir.
+- TR resmi tatilleri (Nager.Date, bayram arifeleri yarım gün olarak) farklı arka planla gösterilir; onay kutusuyla gizlenebilir.
 - `.ics` olarak dışa aktarıp Google/Apple takvimine alabilirsin; seçimler tarayıcıda saklanır, "Yedekle" ile başka cihaza taşınabilir.
 
 ## Yerelde çalıştırma

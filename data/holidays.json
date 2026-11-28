@@ -1,0 +1,252 @@
+[
+ {
+  "date": "2026-01-01",
+  "name": "Yılbaşı",
+  "half": false
+ },
+ {
+  "date": "2026-03-19",
+  "name": "Ramazan Bayramı Arifesi (yarım gün)",
+  "half": true
+ },
+ {
+  "date": "2026-03-20",
+  "name": "Ramazan Bayramı 1. Gün",
+  "half": false
+ },
+ {
+  "date": "2026-03-21",
+  "name": "Ramazan Bayramı 2. Gün",
+  "half": false
+ },
+ {
+  "date": "2026-03-22",
+  "name": "Ramazan Bayramı 3. Gün",
+  "half": false
+ },
+ {
+  "date": "2026-04-23",
+  "name": "Ulusal Egemenlik ve Çocuk Bayramı",
+  "half": false
+ },
+ {
+  "date": "2026-05-01",
+  "name": "İşçi Bayramı",
+  "half": false
+ },
+ {
+  "date": "2026-05-19",
+  "name": "Atatürk'ü Anma, Gençlik ve Spor Bayramı",
+  "half": false
+ },
+ {
+  "date": "2026-05-26",
+  "name": "Kurban Bayramı Arifesi (yarım gün)",
+  "half": true
+ },
+ {
+  "date": "2026-05-27",
+  "name": "Kurban Bayramı 1. Gün",
+  "half": false
+ },
+ {
+  "date": "2026-05-28",
+  "name": "Kurban Bayramı 2. Gün",
+  "half": false
+ },
+ {
+  "date": "2026-05-29",
+  "name": "Kurban Bayramı 3. Gün",
+  "half": false
+ },
+ {
+  "date": "2026-05-30",
+  "name": "Kurban Bayramı 4. Gün",
+  "half": false
+ },
+ {
+  "date": "2026-07-15",
+  "name": "Demokrasi ve Millî Birlik Günü",
+  "half": false
+ },
+ {
+  "date": "2026-08-30",
+  "name": "Zafer Bayramı",
+  "half": false
+ },
+ {
+  "date": "2026-10-28",
+  "name": "Cumhuriyet Bayramı Arifesi (yarım gün)",
+  "half": true
+ },
+ {
+  "date": "2026-10-29",
+  "name": "Cumhuriyet Bayramı",
+  "half": false
+ },
+ {
+  "date": "2027-01-01",
+  "name": "Yılbaşı",
+  "half": false
+ },
+ {
+  "date": "2027-03-09",
+  "name": "Ramazan Bayramı Arifesi (yarım gün)",
+  "half": true
+ },
+ {
+  "date": "2027-03-10",
+  "name": "Ramazan Bayramı 1. Gün (tahmini)",
+  "half": false
+ },
+ {
+  "date": "2027-03-11",
+  "name": "Ramazan Bayramı 2. Gün (tahmini)",
+  "half": false
+ },
+ {
+  "date": "2027-03-12",
+  "name": "Ramazan Bayramı 3. Gün (tahmini)",
+  "half": false
+ },
+ {
+  "date": "2027-04-23",
+  "name": "Ulusal Egemenlik ve Çocuk Bayramı",
+  "half": false
+ },
+ {
+  "date": "2027-05-01",
+  "name": "İşçi Bayramı",
+  "half": false
+ },
+ {
+  "date": "2027-05-15",
+  "name": "Kurban Bayramı Arifesi (yarım gün)",
+  "half": true
+ },
+ {
+  "date": "2027-05-16",
+  "name": "Kurban Bayramı 1. Gün (tahmini)",
+  "half": false
+ },
+ {
+  "date": "2027-05-17",
+  "name": "Kurban Bayramı 2. Gün (tahmini)",
+  "half": false
+ },
+ {
+  "date": "2027-05-18",
+  "name": "Kurban Bayramı 3. Gün (tahmini)",
+  "half": false
+ },
+ {
+  "date": "2027-05-19",
+  "name": "Atatürk'ü Anma, Gençlik ve Spor Bayramı · Kurban Bayramı 4. Gün (tahmini)",
+  "half": false
+ },
+ {
+  "date": "2027-07-15",
+  "name": "Demokrasi ve Millî Birlik Günü",
+  "half": false
+ },
+ {
+  "date": "2027-08-30",
+  "name": "Zafer Bayramı",
+  "half": false
+ },
+ {
+  "date": "2027-10-28",
+  "name": "Cumhuriyet Bayramı Arifesi (yarım gün)",
+  "half": true
+ },
+ {
+  "date": "2027-10-29",
+  "name": "Cumhuriyet Bayramı",
+  "half": false
+ },
+ {
+  "date": "2028-01-01",
+  "name": "Yılbaşı",
+  "half": false
+ },
+ {
+  "date": "2028-02-26",
+  "name": "Ramazan Bayramı Arifesi (yarım gün)",
+  "half": true
+ },
+ {
+  "date": "2028-02-27",
+  "name": "Ramazan Bayramı 1. Gün (tahmini)",
+  "half": false
+ },
+ {
+  "date": "2028-02-28",
+  "name": "Ramazan Bayramı 2. Gün (tahmini)",
+  "half": false
+ },
+ {
+  "date": "2028-02-29",
+  "name": "Ramazan Bayramı 3. Gün (tahmini)",
+  "half": false
+ },
+ {
+  "date": "2028-04-23",
+  "name": "Ulusal Egemenlik ve Çocuk Bayramı",
+  "half": false
+ },
+ {
+  "date": "2028-05-01",
+  "name": "İşçi Bayramı",
+  "half": false
+ },
+ {
+  "date": "2028-05-04",
+  "name": "Kurban Bayramı Arifesi (yarım gün)",
+  "half": true
+ },
+ {
+  "date": "2028-05-05",
+  "name": "Kurban Bayramı 1. Gün (tahmini)",
+  "half": false
+ },
+ {
+  "date": "2028-05-06",
+  "name": "Kurban Bayramı 2. Gün (tahmini)",
+  "half": false
+ },
+ {
+  "date": "2028-05-07",
+  "name": "Kurban Bayramı 3. Gün (tahmini)",
+  "half": false
+ },
+ {
+  "date": "2028-05-08",
+  "name": "Kurban Bayramı 4. Gün (tahmini)",
+  "half": false
+ },
+ {
+  "date": "2028-05-19",
+  "name": "Atatürk'ü Anma, Gençlik ve Spor Bayramı",
+  "half": false
+ },
+ {
+  "date": "2028-07-15",
+  "name": "Demokrasi ve Millî Birlik Günü",
+  "half": false
+ },
+ {
+  "date": "2028-08-30",
+  "name": "Zafer Bayramı",
+  "half": false
+ },
+ {
+  "date": "2028-10-28",
+  "name": "Cumhuriyet Bayramı Arifesi (yarım gün)",
+  "half": true
+ },
+ {
+  "date": "2028-10-29",
+  "name": "Cumhuriyet Bayramı",
+  "half": false
+ }
+]

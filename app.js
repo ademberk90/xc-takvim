@@ -13,7 +13,7 @@ const LABELS = {
   Manual: 'Manuel',
 };
 const LEGEND_EXTRA = { Cat1: 'Cat 1 (Dünya/Kıta şampiyonası)' };
-const STORE = { selected: 'xc.selected.v1', filters: 'xc.filters.v1' };
+const STORE = { selected: 'xc.selected.v1', filters: 'xc.filters.v1', holidays: 'xc.holidays.v1', view: 'xc.view.v1' };
 
 const fmtMonth = new Intl.DateTimeFormat('tr-TR', { month: 'long', year: 'numeric' });
 const fmtDay = new Intl.DateTimeFormat('tr-TR', { day: 'numeric', month: 'short' });
@@ -27,6 +27,9 @@ let byAlias = new Map(); // any source id -> feed competition
 let selected = load(STORE.selected, []); // snapshots, so past/removed events still show
 let filters = new Set(load(STORE.filters, KEYS));
 let cursor = monthStart(new Date());
+let holidays = new Map(); // YYYY-MM-DD -> { name, half }
+let showHolidays = load(STORE.holidays, true);
+let view = load(STORE.view, 'month') === 'scroll' ? 'scroll' : 'month';
 
 function load(key, fallback) {
   try {
@@ -40,6 +43,8 @@ function save() {
   try {
     localStorage.setItem(STORE.selected, JSON.stringify(selected));
     localStorage.setItem(STORE.filters, JSON.stringify([...filters]));
+    localStorage.setItem(STORE.holidays, JSON.stringify(showHolidays));
+    localStorage.setItem(STORE.view, JSON.stringify(view));
   } catch {
     /* private mode: works for this visit only */
   }
@@ -125,6 +130,16 @@ async function loadFeed() {
   }
 }
 
+async function loadHolidays() {
+  try {
+    const res = await fetch(`data/holidays.json?t=${Date.now()}`, { cache: 'no-store' });
+    if (!res.ok) throw new Error(res.status);
+    holidays = new Map((await res.json()).map((x) => [x.date, x]));
+  } catch (err) {
+    console.error('holidays', err);
+  }
+}
+
 // ---------- picker ----------
 
 function renderChips() {
@@ -205,8 +220,8 @@ function addCompetition(c) {
   if (isSelected(c)) return;
   selected.push({ ...c });
   save();
-  cursor = monthStart(parse(c.start));
   renderAll();
+  goTo(parse(c.start));
 }
 
 function removeCompetition(id) {
@@ -231,7 +246,7 @@ function renderSelected() {
         h(
           'div',
           {},
-          h('div', { class: 'name', onclick: () => { cursor = monthStart(parse(c.start)); renderCalendar(); openDetail(c); } }, c.name),
+          h('div', { class: 'name', onclick: () => { goTo(parse(c.start)); openDetail(c); } }, c.name),
           h('div', { class: 'meta' }, `${range(c)}${c.location ? ' · ' + c.location : ''} · ${LABELS[keyOf(c)]}`),
           clashes.length ? h('div', { class: 'clash' }, `⚠ Çakışıyor: ${clashes.map((x) => x.name).join(', ')}`) : null,
         ),
@@ -243,26 +258,33 @@ function renderSelected() {
 
 // ---------- calendar ----------
 
-function renderCalendar() {
-  document.getElementById('month-title').textContent = fmtMonth.format(cursor);
-  const first = new Date(cursor);
-  const offset = (first.getDay() + 6) % 7; // Monday = 0
-  let weekStart = iso(new Date(first.getFullYear(), first.getMonth(), 1 - offset));
-  const monthIdx = cursor.getMonth();
+const monthKey = (d) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}`;
+const addMonths = (d, n) => new Date(d.getFullYear(), d.getMonth() + n, 1);
+
+// Weeks of one month. In scroll mode days of the neighbouring months are left blank and
+// bars are clipped to the month, so stacked months read as one continuous calendar.
+function buildMonthWeeks(month, continuous) {
+  const monthIdx = month.getMonth();
+  const mFirst = iso(month);
+  const mLast = iso(new Date(month.getFullYear(), monthIdx + 1, 0));
+  const offset = (month.getDay() + 6) % 7; // Monday = 0
+  let weekStart = iso(new Date(month.getFullYear(), monthIdx, 1 - offset));
   const weeks = [];
 
   for (let w = 0; w < 6; w++) {
-    const weekEnd = addDays(weekStart, 6);
     if (w > 0 && parse(weekStart).getMonth() !== monthIdx) break;
+    const weekEnd = addDays(weekStart, 6);
+    const lo = continuous && mFirst > weekStart ? mFirst : weekStart;
+    const hi = continuous && mLast < weekEnd ? mLast : weekEnd;
 
     // events touching this week, packed into lanes
     const events = selected
-      .filter((c) => c.start <= weekEnd && c.end >= weekStart)
+      .filter((c) => c.start <= hi && c.end >= lo)
       .sort((a, b) => a.start.localeCompare(b.start) || b.end.localeCompare(a.end));
     const laneEnds = [];
     const placed = events.map((c) => {
-      const s = c.start < weekStart ? weekStart : c.start;
-      const e = c.end > weekEnd ? weekEnd : c.end;
+      const s = c.start < lo ? lo : c.start;
+      const e = c.end > hi ? hi : c.end;
       let lane = laneEnds.findIndex((end) => end < s);
       if (lane === -1) lane = laneEnds.length;
       laneEnds[lane] = e;
@@ -274,18 +296,33 @@ function renderCalendar() {
     for (let i = 0; i < 7; i++) {
       const d = addDays(weekStart, i);
       const dt = parse(d);
+      const inMonth = dt.getMonth() === monthIdx;
+      const rowSpan = `grid-column:${i + 1};grid-row:1 / ${lanes + 3}`;
+      if (continuous && !inMonth) {
+        days.push(h('div', { class: 'day blank', style: rowSpan }));
+        continue;
+      }
       const cls = ['day'];
-      if (dt.getMonth() !== monthIdx) cls.push('out');
+      if (!inMonth) cls.push('out');
       if (d === todayIso) cls.push('today');
-      days.push(h('div', { class: cls.join(' '), style: `grid-column:${i + 1};grid-row:1 / ${lanes + 3}` }, h('span', { class: 'num' }, String(dt.getDate()))));
+      const hol = showHolidays ? holidays.get(d) : null;
+      if (hol) cls.push(hol.half ? 'holiday-half' : 'holiday');
+      days.push(
+        h(
+          'div',
+          { class: cls.join(' '), style: rowSpan, title: hol ? hol.name : null },
+          h('span', { class: 'num' }, String(dt.getDate())),
+          hol ? h('span', { class: 'hname' }, hol.name) : null,
+        ),
+      );
     }
 
     const bars = placed.map(({ c, s, e, lane }) => {
       const col = Math.round((parse(s) - parse(weekStart)) / 864e5) + 1;
       const span = Math.round((parse(e) - parse(s)) / 864e5) + 1;
       const cls = ['bar', `k-${keyOf(c)}`];
-      if (c.start < weekStart) cls.push('cont-l');
-      if (c.end > weekEnd) cls.push('cont-r');
+      if (c.start < s) cls.push('cont-l');
+      if (c.end > e) cls.push('cont-r');
       if (clashesOf(c).length) cls.push('clash');
       return h(
         'button',
@@ -305,12 +342,97 @@ function renderCalendar() {
     );
     weekStart = addDays(weekStart, 7);
   }
-  document.getElementById('weeks').replaceChildren(...weeks);
+  return weeks;
+}
+
+// month range shown in scroll mode: a month back from today (or the earliest pick)
+// up to the last known competition, at least 12 months ahead
+function scrollRange() {
+  const now = monthStart(new Date());
+  let from = addMonths(now, -1);
+  let to = addMonths(now, 12);
+  for (const c of [...selected, ...feed]) {
+    const s = monthStart(parse(c.start));
+    const e = monthStart(parse(c.end));
+    if (s < from) from = s;
+    if (e > to) to = e;
+  }
+  if (cursor < from) from = cursor;
+  if (cursor > to) to = cursor;
+  return [from, to];
+}
+
+function renderCalendar() {
+  const box = document.getElementById('weeks');
+  const scroll = view === 'scroll';
+  document.getElementById('cal').classList.toggle('is-scroll', scroll);
+  for (const b of document.querySelectorAll('.view-toggle button')) b.setAttribute('aria-pressed', String(b.dataset.view === view));
+
+  if (!scroll) {
+    document.getElementById('month-title').textContent = fmtMonth.format(cursor);
+    box.replaceChildren(...buildMonthWeeks(cursor, false));
+    return;
+  }
+  const keep = box.scrollTop;
+  const [from, to] = scrollRange();
+  const months = [];
+  for (let m = from; m <= to; m = addMonths(m, 1)) {
+    months.push(
+      h('section', { class: 'month-block', 'data-month': monthKey(m) }, h('h3', { class: 'month-label' }, fmtMonth.format(m)), buildMonthWeeks(m, true)),
+    );
+  }
+  box.replaceChildren(...months);
+  box.scrollTop = keep;
+  document.getElementById('month-title').textContent = fmtMonth.format(cursor);
+}
+
+// jump the calendar to a month (page in month mode, scroll in scroll mode)
+function goTo(month, smooth = true) {
+  cursor = monthStart(month);
+  if (view !== 'scroll') return renderCalendar();
+  let block = document.querySelector(`.month-block[data-month="${monthKey(cursor)}"]`);
+  if (!block) {
+    renderCalendar();
+    block = document.querySelector(`.month-block[data-month="${monthKey(cursor)}"]`);
+  }
+  const box = document.getElementById('weeks');
+  if (block) box.scrollTo({ top: block.offsetTop - box.offsetTop, behavior: smooth ? 'smooth' : 'auto' });
+  document.getElementById('month-title').textContent = fmtMonth.format(cursor);
+}
+
+// keep the header title on the month at the top while scrolling
+let scrollTick = 0;
+function onCalendarScroll() {
+  if (view !== 'scroll' || scrollTick) return;
+  scrollTick = requestAnimationFrame(() => {
+    scrollTick = 0;
+    const box = document.getElementById('weeks');
+    const top = box.scrollTop + 40;
+    let current = null;
+    for (const b of box.querySelectorAll('.month-block')) {
+      if (b.offsetTop - box.offsetTop <= top) current = b;
+      else break;
+    }
+    if (!current) return;
+    const [y, m] = current.dataset.month.split('-').map(Number);
+    cursor = new Date(y, m - 1, 1);
+    document.getElementById('month-title').textContent = fmtMonth.format(cursor);
+  });
+}
+
+function setView(v) {
+  if (v === view) return;
+  view = v;
+  save();
+  renderCalendar();
+  if (view === 'scroll') goTo(cursor, false);
 }
 
 function renderLegend() {
   document.getElementById('legend').replaceChildren(
     ...[...KEYS, 'Manual'].map((k) => h('span', { class: `k-${k}` }, h('i'), LEGEND_EXTRA[k] || LABELS[k])),
+    showHolidays ? h('span', { class: 'lg-holiday' }, h('i'), 'Resmi tatil') : null,
+    showHolidays ? h('span', { class: 'lg-half' }, h('i'), 'Yarım gün (arife)') : null,
   );
 }
 
@@ -405,14 +527,24 @@ function renderAll() {
 
 function wire() {
   document.getElementById('search').addEventListener('input', renderSelect);
+  const hol = document.getElementById('show-holidays');
+  hol.checked = showHolidays;
+  hol.addEventListener('change', () => {
+    showHolidays = hol.checked;
+    save();
+    renderLegend();
+    renderCalendar();
+  });
   document.getElementById('comp-select').addEventListener('change', (e) => {
     const c = feed.find((x) => x.id === e.target.value);
     if (c) addCompetition(c);
   });
 
-  document.getElementById('prev').addEventListener('click', () => { cursor = new Date(cursor.getFullYear(), cursor.getMonth() - 1, 1); renderCalendar(); });
-  document.getElementById('next').addEventListener('click', () => { cursor = new Date(cursor.getFullYear(), cursor.getMonth() + 1, 1); renderCalendar(); });
-  document.getElementById('today').addEventListener('click', () => { cursor = monthStart(new Date()); renderCalendar(); });
+  document.getElementById('prev').addEventListener('click', () => goTo(addMonths(cursor, -1)));
+  document.getElementById('next').addEventListener('click', () => goTo(addMonths(cursor, 1)));
+  document.getElementById('today').addEventListener('click', () => goTo(new Date()));
+  document.getElementById('weeks').addEventListener('scroll', onCalendarScroll, { passive: true });
+  for (const b of document.querySelectorAll('.view-toggle button')) b.addEventListener('click', () => setView(b.dataset.view));
   document.addEventListener('keydown', (e) => {
     if (document.querySelector('dialog[open]') || /INPUT|SELECT|TEXTAREA/.test(document.activeElement?.tagName)) return;
     if (e.key === 'ArrowLeft') document.getElementById('prev').click();
@@ -458,7 +590,8 @@ function wire() {
   renderLegend();
   wire();
   renderAll();
-  await loadFeed();
+  await Promise.all([loadFeed(), loadHolidays()]);
   renderChips();
   renderAll();
+  if (view === 'scroll') goTo(cursor, false);
 })();
