@@ -303,6 +303,7 @@ function buildMonthWeeks(month, continuous) {
         continue;
       }
       const cls = ['day'];
+      if (i >= 5) cls.push('weekend');
       if (!inMonth) cls.push('out');
       if (d === todayIso) cls.push('today');
       const hol = showHolidays ? holidays.get(d) : null;
@@ -338,7 +339,7 @@ function buildMonthWeeks(month, continuous) {
     });
 
     weeks.push(
-      h('div', { class: 'week', style: `grid-template-rows:var(--rh) repeat(${lanes}, var(--rh)) minmax(8px, 1fr)` }, days, bars),
+      h('div', { class: 'week', style: `grid-template-rows:var(--head) repeat(${lanes}, var(--rh)) minmax(8px, 1fr)` }, days, bars),
     );
     weekStart = addDays(weekStart, 7);
   }

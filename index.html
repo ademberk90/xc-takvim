@@ -6,13 +6,22 @@
   <title>XC Yarışma Takvimi</title>
   <meta name="description" content="Yamaç paraşütü mesafe (XC) yarışmalarını CIVL, AirTribune ve PWCA'dan çekip kendi sezon takviminizi planlayın.">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪂</text></svg>">
-  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
   <header class="top">
     <div class="wrap top-inner">
-      <h1>🪂 XC Yarışma Takvimi</h1>
-      <p id="data-status" class="muted small">Veriler yükleniyor…</p>
+      <div class="brand">
+        <span class="logo" aria-hidden="true">🪂</span>
+        <div>
+          <h1>XC Yarışma Takvimi</h1>
+          <p class="tagline">Yamaç paraşütü mesafe yarışmaları · sezon planlayıcı</p>
+        </div>
+      </div>
+      <p id="data-status" class="status">Veriler yükleniyor…</p>
     </div>
   </header>
 
@@ -60,20 +69,26 @@
 
     <section class="panel cal" id="cal" aria-labelledby="month-title">
       <div class="cal-head">
-        <button type="button" class="btn icon" id="prev" aria-label="Önceki ay">‹</button>
         <h2 id="month-title" aria-live="polite"></h2>
-        <button type="button" class="btn icon" id="next" aria-label="Sonraki ay">›</button>
-        <button type="button" class="btn" id="today">Bugün</button>
+        <div class="nav">
+          <button type="button" class="nav-btn" id="prev" aria-label="Önceki ay"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+          <button type="button" class="nav-btn today" id="today">Bugün</button>
+          <button type="button" class="nav-btn" id="next" aria-label="Sonraki ay"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+        </div>
         <div class="view-toggle" role="group" aria-label="Takvim görünümü">
-          <button type="button" data-view="month" aria-pressed="true" title="Ay ay, oklarla geçiş">▦ Aylık</button>
-          <button type="button" data-view="scroll" aria-pressed="false" title="Aylar alt alta, kaydırarak geçiş">☰ Kaydırmalı</button>
+          <button type="button" data-view="month" aria-pressed="true" title="Ay ay, oklarla geçiş">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Aylık
+          </button>
+          <button type="button" data-view="scroll" aria-pressed="false" title="Aylar alt alta, kaydırarak geçiş">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3.5" width="16" height="7" rx="2"/><rect x="4" y="13.5" width="16" height="7" rx="2"/></svg>Kaydırmalı
+          </button>
         </div>
       </div>
       <div class="cal-tools">
-        <label class="check"><input type="checkbox" id="show-holidays"> TR resmi tatilleri göster</label>
+        <label class="switch"><input type="checkbox" id="show-holidays" role="switch"><span class="track" aria-hidden="true"></span>TR resmi tatilleri</label>
       </div>
       <div class="dow" aria-hidden="true">
-        <span>Pzt</span><span>Sal</span><span>Çar</span><span>Per</span><span>Cum</span><span>Cmt</span><span>Paz</span>
+        <span>Pzt</span><span>Sal</span><span>Çar</span><span>Per</span><span>Cum</span><span class="we">Cmt</span><span class="we">Paz</span>
       </div>
       <div id="weeks" class="weeks"></div>
       <div class="legend" id="legend"></div>
@@ -84,7 +99,7 @@
     <form method="dialog">
       <div class="detail-head">
         <h3 id="d-name"></h3>
-        <button class="btn icon" value="close" aria-label="Kapat">✕</button>
+        <button class="btn icon ghost" value="close" aria-label="Kapat">✕</button>
       </div>
       <p id="d-dates"></p>
       <p id="d-location" class="muted"></p>
@@ -104,6 +119,6 @@
     Liste her gün otomatik güncellenir. Seçimlerin bu tarayıcıda saklanır.
   </footer>
 
-  <script src="app.js"></script>
+  <script src="app.js?v=5"></script>
 </body>
 </html>
