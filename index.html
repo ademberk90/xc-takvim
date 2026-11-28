@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="style.css?v=8">
+  <link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
   <header class="top">
@@ -108,11 +108,21 @@
       </div>
       <p id="d-dates"></p>
       <p id="d-location" class="muted"></p>
+      <div id="d-edit" class="d-edit" hidden>
+        <label class="field"><span>Ad</span><input id="d-edit-name" maxlength="120"></label>
+        <div class="row2">
+          <div class="field"><span id="d-lbl-start">Başlangıç</span><div id="d-dp-start"></div></div>
+          <div class="field"><span id="d-lbl-end">Bitiş</span><div id="d-dp-end"></div></div>
+        </div>
+        <label class="field"><span>Yer <span class="muted">(isteğe bağlı)</span></span><input id="d-edit-location" maxlength="120"></label>
+        <p class="error" id="d-edit-error" hidden></p>
+      </div>
       <p id="d-tags" class="tags"></p>
       <p id="d-sources" class="sources"></p>
       <p id="d-conflict" class="warn" hidden></p>
       <div class="detail-actions">
         <button type="button" class="btn danger" id="d-remove">Takvimden kaldır</button>
+        <button type="button" class="btn primary" id="d-save" hidden>Kaydet</button>
       </div>
     </form>
   </dialog>
@@ -124,7 +134,7 @@
     Liste her gün otomatik güncellenir. Seçimlerin bu tarayıcıda saklanır.
   </footer>
 
-  <script src="widgets.js?v=8"></script>
-  <script src="app.js?v=8"></script>
+  <script src="widgets.js?v=9"></script>
+  <script src="app.js?v=9"></script>
 </body>
 </html>

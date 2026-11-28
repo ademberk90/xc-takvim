@@ -451,9 +451,25 @@ function renderLegend() {
 // ---------- detail dialog ----------
 
 let detailId = null;
+let editStart = null; // DatePickers of the dialog's edit form, created in wire()
+let editEnd = null;
 function openDetail(c) {
+  c = selected.find((s) => s.id === c.id) || c; // always the stored copy (it may have been edited)
   detailId = c.id;
   const dlg = document.getElementById('detail');
+  // a manual competition is edited in place; source competitions keep their dates
+  const editable = Boolean(c.manual);
+  document.getElementById('d-edit').hidden = !editable;
+  document.getElementById('d-save').hidden = !editable;
+  document.getElementById('d-dates').hidden = editable;
+  document.getElementById('d-location').hidden = editable;
+  document.getElementById('d-edit-error').hidden = true;
+  if (editable) {
+    document.getElementById('d-edit-name').value = c.name;
+    document.getElementById('d-edit-location').value = c.location || '';
+    editStart.set(c.start, { silent: true });
+    editEnd.set(c.end, { silent: true });
+  }
   document.getElementById('d-name').textContent = c.name;
   document.getElementById('d-dates').textContent = range(c);
   document.getElementById('d-location').textContent = [c.location, c.country ? `${flag(c.country)} ${countryName(c.country)}` : ''].filter(Boolean).join(' · ');
@@ -867,12 +883,38 @@ function wire() {
     dpEnd.set('', { silent: true });
   });
 
+  editEnd = new DatePicker(document.getElementById('d-dp-end'), { required: true, labelledBy: 'd-lbl-end', min: () => editStart.value });
+  editStart = new DatePicker(document.getElementById('d-dp-start'), {
+    required: true,
+    labelledBy: 'd-lbl-start',
+    onChange: (v) => { if (v && (!editEnd.value || editEnd.value < v)) editEnd.set(v, { silent: true }); },
+  });
+  document.getElementById('d-save').addEventListener('click', () => {
+    const err = document.getElementById('d-edit-error');
+    const name = document.getElementById('d-edit-name').value.trim();
+    const start = editStart.value;
+    const end = editEnd.value;
+    const fail = (msg) => { err.textContent = msg; err.hidden = false; };
+    if (!name) return fail('Ad boş olamaz.');
+    if (!start || !end) return fail('Başlangıç ve bitiş tarihini seç.');
+    if (end < start) return fail('Bitiş tarihi başlangıçtan önce olamaz.');
+    const i = selected.findIndex((s) => s.id === detailId);
+    if (i === -1) return;
+    selected[i] = { ...selected[i], name, start, end, location: document.getElementById('d-edit-location').value.trim() };
+    save();
+    document.getElementById('detail').close();
+    renderAll();
+    goTo(parse(start));
+  });
   document.getElementById('d-remove').addEventListener('click', () => {
     document.getElementById('detail').close();
     if (detailId) removeCompetition(detailId);
   });
   document.getElementById('detail').addEventListener('click', (e) => {
-    if (e.target === e.currentTarget) e.currentTarget.close(); // click on backdrop
+    // close on a click on the backdrop only (the dialog's own padding is part of the dialog)
+    if (e.target !== e.currentTarget) return;
+    const r = e.currentTarget.getBoundingClientRect();
+    if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) e.currentTarget.close();
   });
 
   document.getElementById('export-ics').addEventListener('click', exportIcs);

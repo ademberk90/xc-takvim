@@ -484,3 +484,11 @@ select { cursor: pointer; }
 .ms-item .lb-label { flex: 1; }
 .ms-meta { font-size: 12.5px; color: var(--v2-ink-muted); font-variant-numeric: tabular-nums; }
 .ms-foot { display: flex; align-items: center; justify-content: space-between; margin-top: 4px; padding: 8px 8px 4px; border-top: 1px solid var(--v2-line-soft); font-size: 12.5px; color: var(--v2-ink-muted); }
+
+/* edit form inside the detail dialog; the date popovers may hang below the dialog */
+.detail { overflow: visible; }
+.d-edit { margin-top: .9rem; }
+.d-edit .row2 { gap: 10px; }
+.detail-actions { gap: 8px; }
+.detail-actions .btn.primary { width: auto; padding: .5rem 1.1rem; }
+@media (max-width: 480px) { .d-edit .row2 { grid-template-columns: 1fr; gap: 0; } }

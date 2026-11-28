@@ -88,6 +88,7 @@ class DatePicker {
     this.grid.addEventListener('keydown', (e) => this.onGridKey(e));
     root.addEventListener('keydown', (e) => {
       if (e.key === 'Escape' && !this.pop.hidden) {
+        e.preventDefault(); // inside a <dialog>, Escape would close the whole dialog
         e.stopPropagation();
         this.close();
         this.trigger.focus();
@@ -238,6 +239,7 @@ class Listbox {
     this.list.addEventListener('keydown', (e) => this.onKey(e));
     root.addEventListener('keydown', (e) => {
       if (e.key === 'Escape' && !this.pop.hidden) {
+        e.preventDefault(); // inside a <dialog>, Escape would close the whole dialog
         e.stopPropagation();
         this.close();
         this.trigger.focus();
@@ -392,6 +394,7 @@ class MultiSelect {
     });
     root.addEventListener('keydown', (e) => {
       if (e.key === 'Escape' && !this.pop.hidden) {
+        e.preventDefault(); // inside a <dialog>, Escape would close the whole dialog
         e.stopPropagation();
         this.close();
         this.trigger.focus();
