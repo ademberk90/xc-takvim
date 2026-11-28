@@ -1,0 +1,1376 @@
+{
+ "generatedAt": "2026-11-28T18:52:42.590Z",
+ "sources": {
+  "civl": {
+   "ok": true,
+   "count": 48
+  },
+  "airtribune": {
+   "ok": true,
+   "count": 24
+  },
+  "pwca": {
+   "ok": true,
+   "count": 19
+  }
+ },
+ "competitions": [
+  {
+   "id": "at:2786",
+   "ids": [
+    "at:2786"
+   ],
+   "name": "FM Punjab Cup Pakistan 26",
+   "start": "2026-11-25",
+   "end": "2026-11-29",
+   "location": "Punjab Chakral, Pakistan",
+   "country": "PAK",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "AirTribune",
+     "url": "https://airtribune.com/fm-punjab-cup-pakistan-26/"
+    }
+   ]
+  },
+  {
+   "id": "civl:19421",
+   "ids": [
+    "civl:19421"
+   ],
+   "name": "5th Stage of the 2026 Santa Catarina / Paranaense Championship - Tangará SC",
+   "start": "2026-11-28",
+   "end": "2026-11-29",
+   "location": "Morro Agudo, Tangará, BRA",
+   "country": "BRA",
+   "category": "Cat2",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/santa-catarina-championship-tangara-sc"
+    }
+   ]
+  },
+  {
+   "id": "civl:20067",
+   "ids": [
+    "civl:20067",
+    "at:2780"
+   ],
+   "name": "III Etapa do Campeonato Gaúcho de Parapente",
+   "start": "2026-11-28",
+   "end": "2026-11-29",
+   "location": "Encantado, BRA",
+   "country": "BRA",
+   "category": "Cat2",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/iii-etapa-do-campeonato-gaucho-de-parapente"
+    },
+    {
+     "name": "AirTribune",
+     "url": "https://airtribune.com/rs-paragliding-championship-encantado/"
+    }
+   ]
+  },
+  {
+   "id": "civl:19539",
+   "ids": [
+    "civl:19539",
+    "pwca:2026-2026-spanish-pre-world-cup-tenerife"
+   ],
+   "name": "IV OPEN Tenerife XPO 2026",
+   "start": "2026-12-04",
+   "end": "2026-12-08",
+   "location": "Adeje, ESP",
+   "country": "ESP",
+   "category": "Cat2",
+   "type": "PrePWC",
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/Pre-Pwc-tenerife-xpo-2026"
+    },
+    {
+     "name": "PWCA",
+     "url": "https://pwca.org/events/2026-2026-spanish-pre-world-cup-tenerife"
+    }
+   ]
+  },
+  {
+   "id": "civl:19869",
+   "ids": [
+    "civl:19869"
+   ],
+   "name": "AFA Asian XC League 2026, Thailand - Grand Final",
+   "start": "2026-12-07",
+   "end": "2026-12-12",
+   "location": "Phu Thap Boek, Phetchabun, THA",
+   "country": "THA",
+   "category": "Cat2",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/afa-asian-xc-league-2026-thailand-grand-final"
+    }
+   ]
+  },
+  {
+   "id": "civl:20096",
+   "ids": [
+    "civl:20096",
+    "at:2775"
+   ],
+   "name": "4ª Etapa Gaucho de Parapente 2026 - Sapiranga - RS",
+   "start": "2026-12-11",
+   "end": "2026-12-13",
+   "location": "Sapiranga, BRA",
+   "country": "BRA",
+   "category": "Cat2",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/4%C2%AA-etapa-gaucho-de-parapente-2026-sapiranga-rs"
+    },
+    {
+     "name": "AirTribune",
+     "url": "https://airtribune.com/rs-paragliding-championship-final-sapiranga/"
+    }
+   ]
+  },
+  {
+   "id": "civl:20009",
+   "ids": [
+    "civl:20009",
+    "at:2752",
+    "pwca:2026-2026-south-african-pre-world-cup-porterville"
+   ],
+   "name": "Porterville Paragliding Open 2026, South Africa PWC",
+   "start": "2026-12-13",
+   "end": "2026-12-19",
+   "location": "Porterville, RSA",
+   "country": "ZAF",
+   "category": "Cat2",
+   "type": "PrePWC",
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/porterville-paragliding-open-2026-south-africa-pwc"
+    },
+    {
+     "name": "AirTribune",
+     "url": "https://airtribune.com/porterville-open-2026/"
+    },
+    {
+     "name": "PWCA",
+     "url": "https://pwca.org/events/2026-2026-south-african-pre-world-cup-porterville"
+    }
+   ]
+  },
+  {
+   "id": "civl:19777",
+   "ids": [
+    "civl:19777"
+   ],
+   "name": "Club Peñón Open 2026",
+   "start": "2026-12-14",
+   "end": "2026-12-19",
+   "location": "Valle De Bravo, MEX",
+   "country": "MEX",
+   "category": "Cat2",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/club-penon-open-2026"
+    }
+   ]
+  },
+  {
+   "id": "civl:20093",
+   "ids": [
+    "civl:20093"
+   ],
+   "name": "Hangar Open 2027",
+   "start": "2027-01-03",
+   "end": "2027-01-09",
+   "location": "VALLE DE BRAVO, MEX",
+   "country": "MEX",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/hangar-open-2027"
+    }
+   ]
+  },
+  {
+   "id": "civl:20048",
+   "ids": [
+    "civl:20048"
+   ],
+   "name": "Andes Open 2027 – FAI Category 2 & National Championship",
+   "start": "2027-01-05",
+   "end": "2027-01-09",
+   "location": "Loma De Los Angeles, Merida, VEN",
+   "country": "VEN",
+   "category": "Cat2",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/andes-open-2027-fai-category-2-national-championship"
+    }
+   ]
+  },
+  {
+   "id": "at:2776",
+   "ids": [
+    "at:2776"
+   ],
+   "name": "Open distance challenge Apia 2027",
+   "start": "2027-01-09",
+   "end": "2027-01-13",
+   "location": "Apía, Colombia",
+   "country": "COL",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "AirTribune",
+     "url": "https://airtribune.com/records-en-el-horizonte/"
+    }
+   ]
+  },
+  {
+   "id": "civl:19708",
+   "ids": [
+    "civl:19708"
+   ],
+   "name": "22th Monarca Paragliding Open 2027",
+   "start": "2027-01-10",
+   "end": "2027-01-16",
+   "location": "Valle De Bravo, MEX",
+   "country": "MEX",
+   "category": "Cat2",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/22th-monarca-paragliding-open-2027"
+    }
+   ]
+  },
+  {
+   "id": "civl:19783",
+   "ids": [
+    "civl:19783",
+    "at:2748"
+   ],
+   "name": "PRIMERA VALIDA NACIONAL OPEN ROLDANILLO 2027",
+   "start": "2027-01-19",
+   "end": "2027-01-26",
+   "location": "Roldanillo, COL",
+   "country": "COL",
+   "category": "Cat2",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/primera-valida-nacional-open-roldanillo-2027"
+    },
+    {
+     "name": "AirTribune",
+     "url": "https://airtribune.com/opennacional2027/"
+    }
+   ]
+  },
+  {
+   "id": "civl:20000",
+   "ids": [
+    "civl:20000",
+    "at:2750"
+   ],
+   "name": "Copa Niviuk 2027 IV Edition",
+   "start": "2027-01-27",
+   "end": "2027-02-03",
+   "location": "Roldanillo, COL",
+   "country": "COL",
+   "category": "Cat2",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/copa-niviuk-2027-iv-edition"
+    },
+    {
+     "name": "AirTribune",
+     "url": "https://airtribune.com/copa-niviuk-2027-iv-edicion/"
+    }
+   ]
+  },
+  {
+   "id": "civl:19972",
+   "ids": [
+    "civl:19972"
+   ],
+   "name": "Jerai International Paragliding XC Championship 2027",
+   "start": "2027-01-27",
+   "end": "2027-01-31",
+   "location": "Yan, Kedah, MAS",
+   "country": "MYS",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/jerai-international-paragliding-xc-championship-2027"
+    }
+   ]
+  },
+  {
+   "id": "at:2769",
+   "ids": [
+    "at:2769"
+   ],
+   "name": "Manilla Pg Sports TDD 2027",
+   "start": "2027-01-31",
+   "end": "2027-02-06",
+   "location": "Manilla NSW, Australia",
+   "country": "AUS",
+   "category": "Cat2",
+   "type": null,
+   "sources": [
+    {
+     "name": "AirTribune",
+     "url": "https://airtribune.com/manilla-pg-sports-tdd-2027/"
+    }
+   ]
+  },
+  {
+   "id": "civl:19804",
+   "ids": [
+    "civl:19804",
+    "at:2754"
+   ],
+   "name": "Copa de las Americas Roldanillo 2027",
+   "start": "2027-02-04",
+   "end": "2027-02-11",
+   "location": "Roldanillo, COL",
+   "country": "COL",
+   "category": "Cat2",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/copa-de-las-americas-roldanillo-2027"
+    },
+    {
+     "name": "AirTribune",
+     "url": "https://airtribune.com/copadelasamericas2027/"
+    }
+   ]
+  },
+  {
+   "id": "pwca:2026-pwca-asian-tour-india-panchgani-2027-season-2026",
+   "ids": [
+    "pwca:2026-pwca-asian-tour-india-panchgani-2027-season-2026"
+   ],
+   "name": "PWCA Asian Tour India Panchgani 2027 - Season 2026",
+   "start": "2027-02-06",
+   "end": "2027-02-12",
+   "location": "India, Panchgani",
+   "country": "",
+   "category": "Cat2",
+   "type": "PWC",
+   "sources": [
+    {
+     "name": "PWCA",
+     "url": "https://pwca.org/events/2026-pwca-asian-tour-india-panchgani-2027-season-2026"
+    }
+   ]
+  },
+  {
+   "id": "civl:19939",
+   "ids": [
+    "civl:19939",
+    "at:2756"
+   ],
+   "name": "2nd CUP DEDALO´S - PIEDECHINCHE 2027",
+   "start": "2027-02-13",
+   "end": "2027-02-19",
+   "location": "Piedechinche, COL",
+   "country": "COL",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/2nd-cup-dedalo-s-piedechinche-2027"
+    },
+    {
+     "name": "AirTribune",
+     "url": "https://airtribune.com/2nd-copa-dedalos-piedechinche-2027-powered-sup-air/"
+    }
+   ]
+  },
+  {
+   "id": "civl:20008",
+   "ids": [
+    "civl:20008",
+    "at:2749"
+   ],
+   "name": "Bright Open 2027",
+   "start": "2027-02-13",
+   "end": "2027-02-19",
+   "location": "Bright, AUS",
+   "country": "AUS",
+   "category": "Cat2",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/brigth-open-2027"
+    },
+    {
+     "name": "AirTribune",
+     "url": "https://airtribune.com/bright-open-2027/"
+    }
+   ]
+  },
+  {
+   "id": "pwca:2026-paragliding-world-cup-india-panchgani-2027-season-2026",
+   "ids": [
+    "pwca:2026-paragliding-world-cup-india-panchgani-2027-season-2026"
+   ],
+   "name": "Paragliding World Cup India Panchgani 2027 - Season 2026",
+   "start": "2027-02-14",
+   "end": "2027-02-21",
+   "location": "India, Panchgani",
+   "country": "",
+   "category": "Cat2",
+   "type": "PWC",
+   "sources": [
+    {
+     "name": "PWCA",
+     "url": "https://pwca.org/events/2026-paragliding-world-cup-india-panchgani-2027-season-2026"
+    }
+   ]
+  },
+  {
+   "id": "civl:19947",
+   "ids": [
+    "civl:19947",
+    "at:2757"
+   ],
+   "name": "Corryong PG Open 2027",
+   "start": "2027-02-21",
+   "end": "2027-02-27",
+   "location": "Corryong , AUS",
+   "country": "AUS",
+   "category": "Cat2",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/corryong-pg-open-2027"
+    },
+    {
+     "name": "AirTribune",
+     "url": "https://airtribune.com/corryong-pg-open-2027/"
+    }
+   ]
+  },
+  {
+   "id": "at:2771",
+   "ids": [
+    "at:2771"
+   ],
+   "name": "8th British Winter Open",
+   "start": "2027-02-23",
+   "end": "2027-03-02",
+   "location": "Panchgani, India",
+   "country": "IND",
+   "category": "Cat2",
+   "type": null,
+   "sources": [
+    {
+     "name": "AirTribune",
+     "url": "https://airtribune.com/bwo2027/"
+    }
+   ]
+  },
+  {
+   "id": "at:2770",
+   "ids": [
+    "at:2770"
+   ],
+   "name": "Open Paragliding Costa Rica 2027",
+   "start": "2027-02-25",
+   "end": "2027-02-28",
+   "location": "San Isidro Perez zeledon SJ CRC, Costa Rica",
+   "country": "CRC",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "AirTribune",
+     "url": "https://airtribune.com/open-paragliding-costa-rica-2027/"
+    }
+   ]
+  },
+  {
+   "id": "civl:20059",
+   "ids": [
+    "civl:20059"
+   ],
+   "name": "+ 7 Campeonato Argentino de Parapente",
+   "start": "2027-03-10",
+   "end": "2027-03-14",
+   "location": "Villa De Merlo, ARG",
+   "country": "ARG",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/CopaDesafioMas7"
+    }
+   ]
+  },
+  {
+   "id": "civl:20065",
+   "ids": [
+    "civl:20065",
+    "at:2785"
+   ],
+   "name": "Vipava Valley Open 2027",
+   "start": "2027-03-10",
+   "end": "2027-03-14",
+   "location": "Lijak Nova Gorica, SLO",
+   "country": "SVN",
+   "category": "Cat2",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/vipava-valley-open-2027"
+    },
+    {
+     "name": "AirTribune",
+     "url": "https://airtribune.com/vv-open-2027/"
+    }
+   ]
+  },
+  {
+   "id": "civl:19974",
+   "ids": [
+    "civl:19974",
+    "at:2758"
+   ],
+   "name": "Corryong Sports Cup 2027",
+   "start": "2027-03-13",
+   "end": "2027-03-20",
+   "location": "Corryong , AUS",
+   "country": "AUS",
+   "category": "Cat2",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/corryong-sports-cup-20272"
+    },
+    {
+     "name": "AirTribune",
+     "url": "https://airtribune.com/corryong-sports-cup-2027/"
+    }
+   ]
+  },
+  {
+   "id": "at:2779",
+   "ids": [
+    "at:2779"
+   ],
+   "name": "SRS Slovenia 2027",
+   "start": "2027-03-15",
+   "end": "2027-03-21",
+   "location": "Nova Gorica, Lijak, Slovenia",
+   "country": "SLO",
+   "category": "Cat2",
+   "type": null,
+   "sources": [
+    {
+     "name": "AirTribune",
+     "url": "https://airtribune.com/srs-2027-1/"
+    }
+   ]
+  },
+  {
+   "id": "civl:20074",
+   "ids": [
+    "civl:20074"
+   ],
+   "name": "Staufen Cup 2027",
+   "start": "2027-04-08",
+   "end": "2027-04-11",
+   "location": "Obere 688, 6870 Bezau, AUT",
+   "country": "AUT",
+   "category": "Cat2",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/staufen-cup-2027"
+    }
+   ]
+  },
+  {
+   "id": "civl:20068",
+   "ids": [
+    "civl:20068"
+   ],
+   "name": "Dobrča Open 2027",
+   "start": "2027-04-15",
+   "end": "2027-04-18",
+   "location": "Begunje Na Gorenjskem, SLO",
+   "country": "SVN",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/dobrca-open-2027"
+    }
+   ]
+  },
+  {
+   "id": "pwca:2026-paragliding-world-cup-spain-pegalajar-2027-season-2026",
+   "ids": [
+    "pwca:2026-paragliding-world-cup-spain-pegalajar-2027-season-2026"
+   ],
+   "name": "Paragliding World Cup Spain Pegalajar 2027 - Season 2026",
+   "start": "2027-04-17",
+   "end": "2027-04-24",
+   "location": "Spain, Pegalajar",
+   "country": "",
+   "category": "Cat2",
+   "type": "PWC",
+   "sources": [
+    {
+     "name": "PWCA",
+     "url": "https://pwca.org/events/2026-paragliding-world-cup-spain-pegalajar-2027-season-2026"
+    }
+   ]
+  },
+  {
+   "id": "at:2778",
+   "ids": [
+    "at:2778"
+   ],
+   "name": "Glencoe Scottish National 2027",
+   "start": "2027-05-01",
+   "end": "2027-05-02",
+   "location": "Glencoe, United Kingdom",
+   "country": "GBR",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "AirTribune",
+     "url": "https://airtribune.com/glencoe-scottish-national-2027/"
+    }
+   ]
+  },
+  {
+   "id": "pwca:2026-16th-paragliding-world-cup-superfinal-2026-switzerland-grindelwald-interlaken",
+   "ids": [
+    "pwca:2026-16th-paragliding-world-cup-superfinal-2026-switzerland-grindelwald-interlaken"
+   ],
+   "name": "16th Paragliding World Cup Superfinal 2026 Switzerland, Grindelwald-Interlaken",
+   "start": "2027-05-04",
+   "end": "2027-05-15",
+   "location": "Switzerland, Grindelwald / Interlaken",
+   "country": "",
+   "category": "Cat2",
+   "type": "Superfinal",
+   "sources": [
+    {
+     "name": "PWCA",
+     "url": "https://pwca.org/events/2026-16th-paragliding-world-cup-superfinal-2026-switzerland-grindelwald-interlaken"
+    }
+   ]
+  },
+  {
+   "id": "civl:20033",
+   "ids": [
+    "civl:20033"
+   ],
+   "name": "Liga Nacional Boi 2027",
+   "start": "2027-05-12",
+   "end": "2027-05-16",
+   "location": "Barruera, ESP",
+   "country": "ESP",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/liga-nacional-boi-2027"
+    }
+   ]
+  },
+  {
+   "id": "civl:20057",
+   "ids": [
+    "civl:20057"
+   ],
+   "name": "Level Up Open 2027",
+   "start": "2027-05-22",
+   "end": "2027-05-28",
+   "location": "Trevegnin, FRA",
+   "country": "FRA",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/level-up-open-2027"
+    }
+   ]
+  },
+  {
+   "id": "civl:20032",
+   "ids": [
+    "civl:20032"
+   ],
+   "name": "Liga Nacional Huéscar 2027",
+   "start": "2027-06-02",
+   "end": "2027-06-06",
+   "location": "Huéscar, ESP",
+   "country": "ESP",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/liga-nacional-huescar-2027"
+    }
+   ]
+  },
+  {
+   "id": "civl:20109",
+   "ids": [
+    "civl:20109"
+   ],
+   "name": "Vrsac Open 2027",
+   "start": "2027-06-03",
+   "end": "2027-06-06",
+   "location": "Vrsac, SRB",
+   "country": "SRB",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/vrsac-open-2027"
+    }
+   ]
+  },
+  {
+   "id": "at:2777",
+   "ids": [
+    "at:2777"
+   ],
+   "name": "11th Naviter Open 2027",
+   "start": "2027-06-05",
+   "end": "2027-06-11",
+   "location": "Gabrje, Tolmin, Slovenia",
+   "country": "SLO",
+   "category": "Cat2",
+   "type": null,
+   "sources": [
+    {
+     "name": "AirTribune",
+     "url": "https://airtribune.com/no2027/"
+    }
+   ]
+  },
+  {
+   "id": "civl:19921",
+   "ids": [
+    "civl:19921"
+   ],
+   "name": "Barberton Paragliding Open 2027",
+   "start": "2027-06-13",
+   "end": "2027-06-19",
+   "location": "Barberton, South Africa, RSA",
+   "country": "ZAF",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/barberton-paragliding-open-2027"
+    }
+   ]
+  },
+  {
+   "id": "civl:20034",
+   "ids": [
+    "civl:20034"
+   ],
+   "name": "Campeonato de España distancia libre Zarzacapilla 2027",
+   "start": "2027-06-13",
+   "end": "2027-06-17",
+   "location": "Zarza-Capilla, ESP",
+   "country": "ESP",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/campeonato-de-espana-distancia-libre-zarzacapilla-2027"
+    }
+   ]
+  },
+  {
+   "id": "pwca:2027-paragliding-world-cup-spain-pedro-bernardo-2027",
+   "ids": [
+    "pwca:2027-paragliding-world-cup-spain-pedro-bernardo-2027"
+   ],
+   "name": "Paragliding World Cup Spain, Pedro Bernardo, 2027",
+   "start": "2027-06-19",
+   "end": "2027-06-26",
+   "location": "Spain, Pedro Bernardo",
+   "country": "",
+   "category": "Cat2",
+   "type": "PWC",
+   "sources": [
+    {
+     "name": "PWCA",
+     "url": "https://pwca.org/events/2027-paragliding-world-cup-spain-pedro-bernardo-2027"
+    }
+   ]
+  },
+  {
+   "id": "at:2781",
+   "ids": [
+    "at:2781"
+   ],
+   "name": "SRS France, Montclar 2027",
+   "start": "2027-06-20",
+   "end": "2027-06-27",
+   "location": "Montclar, France",
+   "country": "FRA",
+   "category": "Cat2",
+   "type": null,
+   "sources": [
+    {
+     "name": "AirTribune",
+     "url": "https://airtribune.com/srs-2027-2/"
+    }
+   ]
+  },
+  {
+   "id": "civl:20121",
+   "ids": [
+    "civl:20121"
+   ],
+   "name": "Rajac Open 2027",
+   "start": "2027-06-24",
+   "end": "2027-07-04",
+   "location": "Rajac Ljig, SRB",
+   "country": "SRB",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/rajac-open-2027"
+    }
+   ]
+  },
+  {
+   "id": "civl:20133",
+   "ids": [
+    "civl:20133"
+   ],
+   "name": "Brazilian Paragliding Nationals Open",
+   "start": "2027-06-25",
+   "end": "2027-07-03",
+   "location": "Jaraguá, Goias, BRA",
+   "country": "BRA",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/brazilian-paragliding-nationals-open"
+    }
+   ]
+  },
+  {
+   "id": "at:2788",
+   "ids": [
+    "at:2788"
+   ],
+   "name": "Ozone Chabre Open 2027",
+   "start": "2027-06-26",
+   "end": "2027-07-02",
+   "location": "Laragne-Montéglin, France",
+   "country": "FRA",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "AirTribune",
+     "url": "https://airtribune.com/oco2027/"
+    }
+   ]
+  },
+  {
+   "id": "civl:19973",
+   "ids": [
+    "civl:19973"
+   ],
+   "name": "10a COPA OPEN VERANO ROLDANILLO FAI 2",
+   "start": "2027-07-01",
+   "end": "2027-07-05",
+   "location": "Roldanillo, COL",
+   "country": "COL",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/10a-copa-open-verano-roldanillo-fai-2"
+    }
+   ]
+  },
+  {
+   "id": "civl:20035",
+   "ids": [
+    "civl:20035"
+   ],
+   "name": "Campeonato de España de Parapente Pitolero 2027",
+   "start": "2027-07-03",
+   "end": "2027-07-10",
+   "location": "Cabezabellosa, ESP",
+   "country": "ESP",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/campeonato-de-espana-parapente-2027"
+    }
+   ]
+  },
+  {
+   "id": "pwca:2027-paragliding-world-cup-france-targasonne-2027",
+   "ids": [
+    "pwca:2027-paragliding-world-cup-france-targasonne-2027"
+   ],
+   "name": "Paragliding World Cup France, Targasonne, 2027",
+   "start": "2027-07-03",
+   "end": "2027-07-10",
+   "location": "France, Targasonne",
+   "country": "",
+   "category": "Cat2",
+   "type": "PWC",
+   "sources": [
+    {
+     "name": "PWCA",
+     "url": "https://pwca.org/events/2027-paragliding-world-cup-france-targasonne-2027"
+    }
+   ]
+  },
+  {
+   "id": "civl:20001",
+   "ids": [
+    "civl:20001"
+   ],
+   "name": "Flymaster Open - Croatian, Macedonian & Serbian Nationals 2027",
+   "start": "2027-07-11",
+   "end": "2027-07-17",
+   "location": "Krushevo, MKD",
+   "country": "MKD",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/flymaster-open-2027"
+    }
+   ]
+  },
+  {
+   "id": "at:2772",
+   "ids": [
+    "at:2772"
+   ],
+   "name": "1st SRS World Sports Final",
+   "start": "2027-07-17",
+   "end": "2027-07-24",
+   "location": "Gemona, Italy",
+   "country": "ITA",
+   "category": "Cat2",
+   "type": null,
+   "sources": [
+    {
+     "name": "AirTribune",
+     "url": "https://airtribune.com/srs-2027-wsf/"
+    }
+   ]
+  },
+  {
+   "id": "civl:19151",
+   "ids": [
+    "civl:19151"
+   ],
+   "name": "20th FAI World Paragliding Championships",
+   "start": "2027-07-26",
+   "end": "2027-08-07",
+   "location": "PANTELEJ-NIŠ, SRB",
+   "country": "SRB",
+   "category": "Cat1",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/pg-worlds-2027"
+    }
+   ]
+  },
+  {
+   "id": "civl:20036",
+   "ids": [
+    "civl:20036"
+   ],
+   "name": "Campeonato de España Biplaza, Sport y Cat. B Piedrahíta 2027",
+   "start": "2027-08-01",
+   "end": "2027-08-07",
+   "location": "Piedrahíta, ESP",
+   "country": "ESP",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/campeonato-de-espana-biplaza-sport-y-B-2027"
+    }
+   ]
+  },
+  {
+   "id": "civl:20069",
+   "ids": [
+    "civl:20069"
+   ],
+   "name": "German Flatlands Paragliding 2027",
+   "start": "2027-08-02",
+   "end": "2027-08-06",
+   "location": "Altes Lager, GER",
+   "country": "DEU",
+   "category": "Cat2",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/german-flatlands-paragliding-2027"
+    }
+   ]
+  },
+  {
+   "id": "civl:20002",
+   "ids": [
+    "civl:20002"
+   ],
+   "name": "Gin Performance 2027",
+   "start": "2027-08-15",
+   "end": "2027-08-21",
+   "location": "Krushevo, MKD",
+   "country": "MKD",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/gin-performance-2027"
+    }
+   ]
+  },
+  {
+   "id": "at:2782",
+   "ids": [
+    "at:2782"
+   ],
+   "name": "SRS North Macedonia 2027",
+   "start": "2027-08-22",
+   "end": "2027-08-29",
+   "location": "Krushevo, North Macedonia",
+   "country": "MKD",
+   "category": "Cat2",
+   "type": null,
+   "sources": [
+    {
+     "name": "AirTribune",
+     "url": "https://airtribune.com/srs-2027-3/"
+    }
+   ]
+  },
+  {
+   "id": "civl:20061",
+   "ids": [
+    "civl:20061"
+   ],
+   "name": "Nordic Paragliding Open Yelmo 2027",
+   "start": "2027-08-28",
+   "end": "2027-09-03",
+   "location": "Segura De La Sierra, ESP",
+   "country": "ESP",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/Nordic-paragliding-open-yelmo-2027"
+    }
+   ]
+  },
+  {
+   "id": "pwca:2027-paragliding-world-cup-greece-siatista-2027",
+   "ids": [
+    "pwca:2027-paragliding-world-cup-greece-siatista-2027"
+   ],
+   "name": "Paragliding World Cup Greece, Siatista, 2027",
+   "start": "2027-08-28",
+   "end": "2027-09-04",
+   "location": "Greece, Siatista",
+   "country": "",
+   "category": "Cat2",
+   "type": "PWC",
+   "sources": [
+    {
+     "name": "PWCA",
+     "url": "https://pwca.org/events/2027-paragliding-world-cup-greece-siatista-2027"
+    }
+   ]
+  },
+  {
+   "id": "civl:20094",
+   "ids": [
+    "civl:20094"
+   ],
+   "name": "Tribalj Open 2027",
+   "start": "2027-09-03",
+   "end": "2027-09-05",
+   "location": "Tribalj, CRO",
+   "country": "HRV",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/tribalj-open-2027"
+    }
+   ]
+  },
+  {
+   "id": "civl:20046",
+   "ids": [
+    "civl:20046"
+   ],
+   "name": "German OPEN - Sierra de Cádiz - Algodonales 2027",
+   "start": "2027-09-12",
+   "end": "2027-09-18",
+   "location": "Algodonales, ESP",
+   "country": "ESP",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/GermanOpenAlgodonales2027"
+    }
+   ]
+  },
+  {
+   "id": "at:2783",
+   "ids": [
+    "at:2783"
+   ],
+   "name": "SRS St. Andre Les Alpes 2027",
+   "start": "2027-09-12",
+   "end": "2027-09-19",
+   "location": "ST. Andre Les Alpes, France",
+   "country": "FRA",
+   "category": "Cat2",
+   "type": null,
+   "sources": [
+    {
+     "name": "AirTribune",
+     "url": "https://airtribune.com/srs-2027-4/"
+    }
+   ]
+  },
+  {
+   "id": "civl:20075",
+   "ids": [
+    "civl:20075"
+   ],
+   "name": "Niviuk Red Rocks Wide Open, SRS, PRE PWC 2027",
+   "start": "2027-09-18",
+   "end": "2027-09-25",
+   "location": "Monroe, USA",
+   "country": "USA",
+   "category": "NoCat",
+   "type": "PrePWC",
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/niviuk-red-rocks-wide-open-srs-Pre-PWC-2027"
+    }
+   ]
+  },
+  {
+   "id": "civl:20060",
+   "ids": [
+    "civl:20060"
+   ],
+   "name": "CAP La Rioja 2027",
+   "start": "2027-10-09",
+   "end": "2027-10-16",
+   "location": "LA RIOJA, ARG",
+   "country": "ARG",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/cap-la-rioja-2027"
+    }
+   ]
+  },
+  {
+   "id": "civl:18805",
+   "ids": [
+    "civl:18805"
+   ],
+   "name": "Sicily open",
+   "start": "2027-10-28",
+   "end": "2027-11-01",
+   "location": "Piana Dégli Albanesi, ITA",
+   "country": "ITA",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/sicily-open-Hallowen-Cup"
+    }
+   ]
+  },
+  {
+   "id": "civl:20037",
+   "ids": [
+    "civl:20037"
+   ],
+   "name": "Liga Nacional Tenerife 2027",
+   "start": "2027-12-04",
+   "end": "2027-12-08",
+   "location": "Adeje, ESP",
+   "country": "ESP",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/liga-nacional-tenerife-2027"
+    }
+   ]
+  },
+  {
+   "id": "civl:20038",
+   "ids": [
+    "civl:20038"
+   ],
+   "name": "Tenerife XPO 2027",
+   "start": "2027-12-10",
+   "end": "2027-12-14",
+   "location": "Adeje, ESP",
+   "country": "ESP",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/tenerife-xpo-2027"
+    }
+   ]
+  },
+  {
+   "id": "civl:19816",
+   "ids": [
+    "civl:19816"
+   ],
+   "name": "3rd FAI Junior World Paragliding Championships",
+   "start": "2028-05-14",
+   "end": "2028-05-22",
+   "location": "Pegalajar, ESP",
+   "country": "ESP",
+   "category": "Cat1",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/junior-pg-worlds-2028"
+    }
+   ]
+  },
+  {
+   "id": "civl:19817",
+   "ids": [
+    "civl:19817"
+   ],
+   "name": "19th FAI European Paragliding Championships",
+   "start": "2028-07-22",
+   "end": "2028-08-04",
+   "location": "Montalegre, POR",
+   "country": "PRT",
+   "category": "Cat1",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/pg-euro-2028"
+    }
+   ]
+  },
+  {
+   "id": "civl:19819",
+   "ids": [
+    "civl:19819"
+   ],
+   "name": "8th FAI Pan American Paragliding Championships",
+   "start": "2028-11-11",
+   "end": "2028-11-19",
+   "location": "Tapalpa - Jalisco, MEX",
+   "country": "MEX",
+   "category": "Cat1",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/pg-panam-2028"
+    }
+   ]
+  }
+ ]
+}

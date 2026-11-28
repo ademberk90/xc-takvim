@@ -1,0 +1,35 @@
+name: Yarışma listesini güncelle
+
+on:
+  schedule:
+    - cron: '17 4 * * *' # her gün 04:17 UTC
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-competitions
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch CIVL, AirTribune, PWCA
+        run: node scripts/fetch.mjs
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet -I '"generatedAt"'; then
+            echo "No competition changes."
+          else
+            git commit -m "data: yarışma listesi güncellendi"
+            git push
+          fi

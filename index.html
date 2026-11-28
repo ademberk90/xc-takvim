@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>XC Yarışma Takvimi</title>
+  <meta name="description" content="Yamaç paraşütü mesafe (XC) yarışmalarını CIVL, AirTribune ve PWCA'dan çekip kendi sezon takviminizi planlayın.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪂</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <h1>🪂 XC Yarışma Takvimi</h1>
+      <p id="data-status" class="muted small">Veriler yükleniyor…</p>
+    </div>
+  </header>
+
+  <main class="wrap layout">
+    <section class="panel picker" aria-labelledby="picker-title">
+      <h2 id="picker-title">Yarışma ekle</h2>
+
+      <div class="chips" id="filter-chips" role="group" aria-label="Türe göre filtrele"></div>
+
+      <label class="field">
+        <span>Ara</span>
+        <input id="search" type="search" placeholder="Ad, yer veya ülke…" autocomplete="off">
+      </label>
+
+      <label class="field">
+        <span>Yarışma <span id="option-count" class="muted"></span></span>
+        <select id="comp-select"></select>
+      </label>
+
+      <details class="manual" id="manual">
+        <summary>Kendi yarışmanı ekle</summary>
+        <form id="manual-form" class="manual-form">
+          <label class="field"><span>Ad</span><input name="name" required maxlength="120"></label>
+          <div class="row2">
+            <label class="field"><span>Başlangıç</span><input name="start" type="date" required></label>
+            <label class="field"><span>Bitiş</span><input name="end" type="date" required></label>
+          </div>
+          <label class="field"><span>Yer <span class="muted">(isteğe bağlı)</span></span><input name="location" maxlength="120"></label>
+          <p class="error" id="manual-error" hidden></p>
+          <button type="submit" class="btn primary">Takvime ekle</button>
+        </form>
+      </details>
+
+      <h2 class="mt">Seçtiklerim <span id="selected-count" class="muted"></span></h2>
+      <ul id="selected-list" class="selected-list"></ul>
+      <p id="selected-empty" class="muted small">Henüz yarışma seçmedin. Yukarıdaki listeden seç, takvime eklensin.</p>
+
+      <div class="actions">
+        <button type="button" class="btn" id="export-ics">Takvim dosyası (.ics)</button>
+        <button type="button" class="btn" id="export-json">Yedekle</button>
+        <label class="btn">Yedeği yükle<input type="file" id="import-json" accept="application/json" hidden></label>
+      </div>
+    </section>
+
+    <section class="panel cal" aria-labelledby="month-title">
+      <div class="cal-head">
+        <button type="button" class="btn icon" id="prev" aria-label="Önceki ay">‹</button>
+        <h2 id="month-title" aria-live="polite"></h2>
+        <button type="button" class="btn icon" id="next" aria-label="Sonraki ay">›</button>
+        <button type="button" class="btn" id="today">Bugün</button>
+      </div>
+      <div class="dow" aria-hidden="true">
+        <span>Pzt</span><span>Sal</span><span>Çar</span><span>Per</span><span>Cum</span><span>Cmt</span><span>Paz</span>
+      </div>
+      <div id="weeks" class="weeks"></div>
+      <div class="legend" id="legend"></div>
+    </section>
+  </main>
+
+  <dialog id="detail" class="detail">
+    <form method="dialog">
+      <div class="detail-head">
+        <h3 id="d-name"></h3>
+        <button class="btn icon" value="close" aria-label="Kapat">✕</button>
+      </div>
+      <p id="d-dates"></p>
+      <p id="d-location" class="muted"></p>
+      <p id="d-tags" class="tags"></p>
+      <p id="d-sources" class="sources"></p>
+      <p id="d-conflict" class="warn" hidden></p>
+      <div class="detail-actions">
+        <button type="button" class="btn danger" id="d-remove">Takvimden kaldır</button>
+      </div>
+    </form>
+  </dialog>
+
+  <footer class="wrap foot muted small">
+    Kaynaklar: <a href="https://civlcomps.org/events/paragliding-xc" target="_blank" rel="noopener">CIVL</a> ·
+    <a href="https://airtribune.com/events/" target="_blank" rel="noopener">AirTribune</a> ·
+    <a href="https://pwca.org/events" target="_blank" rel="noopener">PWCA</a>.
+    Liste her gün otomatik güncellenir. Seçimlerin bu tarayıcıda saklanır.
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
