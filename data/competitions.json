@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-11-28T19:31:58.318Z",
+ "generatedAt": "2026-11-28T19:38:57.030Z",
  "sources": {
   "civl": {
    "ok": true,
-   "count": 48
+   "count": 52
   },
   "airtribune": {
    "ok": true,
@@ -636,7 +636,7 @@
    "ids": [
     "civl:20068"
    ],
-   "name": "Dobrča Open 2027",
+   "name": "Dobrča Open 2027 – Slovenian National Championship",
    "start": "2027-04-15",
    "end": "2027-04-18",
    "location": "Begunje Na Gorenjskem, SLO",
@@ -666,6 +666,25 @@
     {
      "name": "PWCA",
      "url": "https://pwca.org/events/2026-paragliding-world-cup-spain-pegalajar-2027-season-2026"
+    }
+   ]
+  },
+  {
+   "id": "civl:19833",
+   "ids": [
+    "civl:19833"
+   ],
+   "name": "Test event of the 3rd FAI Junior World Paragliding Championships OPEN Jaén Paraíso Interior Pre-PWC",
+   "start": "2027-04-26",
+   "end": "2027-04-30",
+   "location": "Pegalajar, ESP",
+   "country": "ESP",
+   "category": "Cat2",
+   "type": "PrePWC",
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/test-event-of-the-3rd-fai-junior-world-paragliding-champions"
     }
    ]
   },
@@ -799,6 +818,25 @@
     {
      "name": "AirTribune",
      "url": "https://airtribune.com/no2027/"
+    }
+   ]
+  },
+  {
+   "id": "civl:20131",
+   "ids": [
+    "civl:20131"
+   ],
+   "name": "Test event of 4th FAI Asian Oceanic Paragliding Championships",
+   "start": "2027-06-06",
+   "end": "2027-06-12",
+   "location": "Tekeli, KAZ",
+   "country": "KAZ",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/test-event-of-4th-fai-asian-oceanic-paragliding-championship"
     }
    ]
   },
@@ -1008,6 +1046,25 @@
     {
      "name": "CIVL",
      "url": "https://civlcomps.org/event/flymaster-open-2027"
+    }
+   ]
+  },
+  {
+   "id": "civl:19824",
+   "ids": [
+    "civl:19824"
+   ],
+   "name": "Test event for 19th FAI European PG Championships - Portuguese PG Championship 2027",
+   "start": "2027-07-11",
+   "end": "2027-07-18",
+   "location": "SERRA DO LAROUCO, POR",
+   "country": "PRT",
+   "category": "Cat2",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/test-pg-euro-2028"
     }
    ]
   },
@@ -1274,6 +1331,25 @@
     {
      "name": "CIVL",
      "url": "https://civlcomps.org/event/sicily-open-Hallowen-Cup"
+    }
+   ]
+  },
+  {
+   "id": "civl:19818",
+   "ids": [
+    "civl:19818"
+   ],
+   "name": "Test event of the 8th FAI Pan American Paragliding Championships",
+   "start": "2027-11-06",
+   "end": "2027-11-13",
+   "location": "Tapalpa - Jalisco, MEX",
+   "country": "MEX",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/test-pg-panam-2028"
     }
    ]
   },

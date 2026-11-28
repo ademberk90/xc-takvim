@@ -254,7 +254,7 @@
  {
   "id": "civl:20068",
   "source": "CIVL",
-  "name": "Dobrča Open 2027",
+  "name": "Dobrča Open 2027 – Slovenian National Championship",
   "start": "2027-04-15",
   "end": "2027-04-18",
   "location": "Begunje Na Gorenjskem, SLO",
@@ -262,6 +262,18 @@
   "category": "NoCat",
   "type": null,
   "url": "https://civlcomps.org/event/dobrca-open-2027"
+ },
+ {
+  "id": "civl:19833",
+  "source": "CIVL",
+  "name": "Test event of the 3rd FAI Junior World Paragliding Championships OPEN Jaén Paraíso Interior Pre-PWC",
+  "start": "2027-04-26",
+  "end": "2027-04-30",
+  "location": "Pegalajar, ESP",
+  "country": "ESP",
+  "category": "Cat2",
+  "type": "PrePWC",
+  "url": "https://civlcomps.org/event/test-event-of-the-3rd-fai-junior-world-paragliding-champions"
  },
  {
   "id": "civl:20033",
@@ -310,6 +322,18 @@
   "category": "NoCat",
   "type": null,
   "url": "https://civlcomps.org/event/vrsac-open-2027"
+ },
+ {
+  "id": "civl:20131",
+  "source": "CIVL",
+  "name": "Test event of 4th FAI Asian Oceanic Paragliding Championships",
+  "start": "2027-06-06",
+  "end": "2027-06-12",
+  "location": "Tekeli, KAZ",
+  "country": "KAZ",
+  "category": "NoCat",
+  "type": null,
+  "url": "https://civlcomps.org/event/test-event-of-4th-fai-asian-oceanic-paragliding-championship"
  },
  {
   "id": "civl:20034",
@@ -394,6 +418,18 @@
   "category": "NoCat",
   "type": null,
   "url": "https://civlcomps.org/event/flymaster-open-2027"
+ },
+ {
+  "id": "civl:19824",
+  "source": "CIVL",
+  "name": "Test event for 19th FAI European PG Championships - Portuguese PG Championship 2027",
+  "start": "2027-07-11",
+  "end": "2027-07-18",
+  "location": "SERRA DO LAROUCO, POR",
+  "country": "PRT",
+  "category": "Cat2",
+  "type": null,
+  "url": "https://civlcomps.org/event/test-pg-euro-2028"
  },
  {
   "id": "civl:19151",
@@ -514,6 +550,18 @@
   "category": "NoCat",
   "type": null,
   "url": "https://civlcomps.org/event/sicily-open-Hallowen-Cup"
+ },
+ {
+  "id": "civl:19818",
+  "source": "CIVL",
+  "name": "Test event of the 8th FAI Pan American Paragliding Championships",
+  "start": "2027-11-06",
+  "end": "2027-11-13",
+  "location": "Tapalpa - Jalisco, MEX",
+  "country": "MEX",
+  "category": "NoCat",
+  "type": null,
+  "url": "https://civlcomps.org/event/test-pg-panam-2028"
  },
  {
   "id": "civl:20037",

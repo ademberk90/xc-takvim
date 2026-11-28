@@ -50,8 +50,9 @@ function typeFromTitle(title) {
   return null;
 }
 
-// Not distance (XC) events, even though some platforms list them under paragliding.
-const NOT_XC = /acro|aerobatic|accuracy|precision|hike\s*(&|and|n)?\s*fly|h&f|x-?alps|membership|club flights|speed arms|boot ?camp|battle|test ?event|training/i;
+// Not distance (XC) events that AirTribune lists under paragliding. CIVL is queried for the XC
+// discipline only, so it is not keyword-filtered (championship "Test event"s are real XC comps).
+const NOT_XC = /acro|aerobatic|accuracy|precision|hike\s*(&|and|n)?\s*fly|h&f|x-?alps|membership|club flights|speed arms|boot ?camp|battle|training/i;
 
 // ---------- sources ----------
 
@@ -62,7 +63,6 @@ async function fetchCivl() {
     const json = await (await get(url, { 'X-Requested-With': 'XMLHttpRequest', Accept: 'application/json' })).json();
     for (const e of json.events || []) {
       if (e.primaryDiscipline !== 'paragliding-xc') continue;
-      if (NOT_XC.test(e.eventTitle)) continue;
       out.push({
         id: `civl:${e.id}`,
         source: 'CIVL',
