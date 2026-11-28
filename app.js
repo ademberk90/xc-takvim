@@ -498,18 +498,18 @@ function exportIcs() {
   download('xc-yarismalarim.ics', 'text/calendar', lines.filter(Boolean).join('\r\n') + '\r\n');
 }
 
-// Excel export: SheetJS is loaded only when the button is pressed
-let xlsxLib = null;
-function loadXlsx() {
-  if (window.XLSX) return Promise.resolve(window.XLSX);
-  xlsxLib ??= new Promise((resolve, reject) => {
+// Excel export: ExcelJS is loaded only when the button is pressed
+let excelLib = null;
+function loadExcel() {
+  if (window.ExcelJS) return Promise.resolve(window.ExcelJS);
+  excelLib ??= new Promise((resolve, reject) => {
     const sc = document.createElement('script');
-    sc.src = 'https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js';
-    sc.onload = () => resolve(window.XLSX);
-    sc.onerror = () => { xlsxLib = null; reject(new Error('xlsx')); };
+    sc.src = 'https://cdnjs.cloudflare.com/ajax/libs/exceljs/4.4.0/exceljs.min.js';
+    sc.onload = () => resolve(window.ExcelJS);
+    sc.onerror = () => { excelLib = null; reject(new Error('exceljs')); };
     document.head.append(sc);
   });
-  return xlsxLib;
+  return excelLib;
 }
 
 // weekdays in the range that are not public holidays (half days count as half)
@@ -524,48 +524,238 @@ function leaveDays(c) {
   return n;
 }
 
+const XL = {
+  type: { Superfinal: 'C27C0E', PWC: '2456D6', PrePWC: '0F8F9F', Cat1: 'C8174A', Cat2: '52627A', NoCat: '8D97A8', Manual: '7C3AED' },
+  weekendFill: 'E2EFDA', weekendInk: '375623',
+  holidayFill: 'FFD966', holidayInk: '7F6000',
+  halfFill: 'FFF2CC',
+  headFill: 'F3F4F6', line: 'D9D9D9', ink: '1F2937', muted: '6B7280',
+};
+const DOW_TR = ['Pzr', 'Pzt', 'Sal', 'Çar', 'Per', 'Cum', 'Cmt'];
+const fill = (hex) => ({ type: 'pattern', pattern: 'solid', fgColor: { argb: 'FF' + hex } });
+const thin = { style: 'thin', color: { argb: 'FF' + XL.line } };
+const box = { top: thin, left: thin, bottom: thin, right: thin };
+
+// consecutive holiday days with the same base name -> "30 Mart - 01 Nisan  Ramazan Bayramı"
+function holidayRanges(from, to) {
+  const fmt = new Intl.DateTimeFormat('tr-TR', { day: '2-digit', month: 'long' });
+  const out = [];
+  for (const [d, hol] of [...holidays].sort((a, b) => a[0].localeCompare(b[0]))) {
+    if (d < from || d > to) continue;
+    for (const part of hol.name.split(' · ')) {
+      const base = part.replace(/\s*\d+\.\s*Gün/, '').replace(/\s*\((tahmini|yarım gün)\)/g, '').trim();
+      const last = out.find((r) => r.base === base && addDays(r.end, 1) === d);
+      if (last) last.end = d;
+      else out.push({ base, start: d, end: d, tentative: /tahmini/.test(part), half: /yarım gün/.test(part) });
+    }
+  }
+  return out
+    .sort((a, b) => a.start.localeCompare(b.start))
+    .map((r) => ({
+      when: r.start === r.end ? fmt.format(parse(r.start)) : `${fmt.format(parse(r.start))} - ${fmt.format(parse(r.end))}`,
+      name: r.base + (r.half ? ' (yarım gün)' : '') + (r.tentative ? ' (tahmini)' : ''),
+    }));
+}
+
+// shorter label for the timeline bars: drop years, "Season 2026", trailing separators
+function shortName(name) {
+  return (
+    name
+      .replace(/[-–,]?\s*season\s+\d{4}/gi, '')
+      .replace(/\b(19|20)\d{2}\b/g, '')
+      .replace(/\s*[,\-–]\s*(?=[,\-–]|$)/g, '')
+      .replace(/\s{2,}/g, ' ')
+      .replace(/^[\s,\-–]+|[\s,\-–]+$/g, '')
+      .trim() || name
+  );
+}
+
+function buildTimelineSheet(wb, list) {
+  const ws = wb.addWorksheet('Takvim', {
+    views: [{ showGridLines: false }],
+    pageSetup: { orientation: 'landscape', fitToPage: true, fitToWidth: 1, fitToHeight: 0, paperSize: 9 },
+  });
+  ws.properties.defaultRowHeight = 18;
+  ws.getColumn(1).width = 14;
+  for (let c = 2; c <= 32; c++) ws.getColumn(c).width = 6.2;
+  const base = { name: 'Calibri', size: 10, color: { argb: 'FF' + XL.ink } };
+  const center = { horizontal: 'center', vertical: 'middle' };
+
+  const first = monthStart(parse(list[0].start));
+  const lastEnd = list.reduce((m, c) => (c.end > m ? c.end : m), list[0].end);
+  const last = monthStart(parse(lastEnd));
+  const usedKeys = new Set();
+  let r = 1;
+
+  const title = ws.getCell(r, 1);
+  title.value = 'XC Yarışma Takvimi';
+  title.font = { ...base, size: 14, bold: true };
+  ws.getCell(r, 8).value = `Oluşturuldu: ${fmtDayY.format(new Date())}`;
+  ws.getCell(r, 8).font = { ...base, color: { argb: 'FF' + XL.muted } };
+  r += 2;
+
+  for (let m = first; m <= last; m = new Date(m.getFullYear(), m.getMonth() + 1, 1)) {
+    const daysInMonth = new Date(m.getFullYear(), m.getMonth() + 1, 0).getDate();
+    const mFirst = iso(m);
+    const mLast = iso(new Date(m.getFullYear(), m.getMonth(), daysInMonth));
+    const dowRow = r;
+    const numRow = r + 1;
+
+    ws.mergeCells(dowRow, 1, numRow, 1);
+    const label = ws.getCell(dowRow, 1);
+    label.value = fmtMonth.format(m).replace(/^./, (ch) => ch.toLocaleUpperCase('tr'));
+    label.font = { ...base, bold: true, size: 11 };
+    label.alignment = { vertical: 'middle', horizontal: 'left' };
+
+    for (let day = 1; day <= daysInMonth; day++) {
+      const d = iso(new Date(m.getFullYear(), m.getMonth(), day));
+      const wd = parse(d).getDay();
+      const weekend = wd === 0 || wd === 6;
+      const hol = holidays.get(d);
+      const col = day + 1;
+
+      const dc = ws.getCell(dowRow, col);
+      dc.value = DOW_TR[wd];
+      dc.alignment = center;
+      dc.border = box;
+      dc.font = { ...base, size: 9, color: { argb: 'FF' + (weekend ? XL.weekendInk : XL.muted) }, bold: weekend };
+      dc.fill = fill(weekend ? XL.weekendFill : XL.headFill);
+
+      const nc = ws.getCell(numRow, col);
+      nc.value = day;
+      nc.alignment = center;
+      nc.border = box;
+      nc.font = { ...base, bold: !!hol, color: { argb: 'FF' + (hol ? XL.holidayInk : XL.ink) } };
+      if (hol) {
+        nc.fill = fill(hol.half ? XL.halfFill : XL.holidayFill);
+        nc.note = hol.name;
+      } else if (weekend) nc.fill = fill(XL.weekendFill);
+    }
+
+    // competitions of this month, clipped to it and packed into lanes
+    const events = list
+      .filter((c) => c.start <= mLast && c.end >= mFirst)
+      .sort((a, b) => a.start.localeCompare(b.start) || b.end.localeCompare(a.end));
+    const laneEnds = [];
+    for (const c of events) {
+      const s = c.start < mFirst ? mFirst : c.start;
+      const e = c.end > mLast ? mLast : c.end;
+      let lane = laneEnds.findIndex((end) => end < s);
+      if (lane === -1) lane = laneEnds.length;
+      laneEnds[lane] = e;
+      const row = numRow + 1 + lane;
+      const c1 = parse(s).getDate() + 1;
+      const c2 = parse(e).getDate() + 1;
+      if (c2 > c1) ws.mergeCells(row, c1, row, c2);
+      const cell = ws.getCell(row, c1);
+      const key = keyOf(c);
+      usedKeys.add(key);
+      cell.value = shortName(c.name);
+      cell.font = { ...base, bold: true, color: { argb: 'FFFFFFFF' } };
+      cell.fill = fill(XL.type[key] || XL.type.NoCat);
+      cell.alignment = { ...center, shrinkToFit: true };
+      cell.border = { top: { style: 'thin', color: { argb: 'FFFFFFFF' } }, bottom: { style: 'thin', color: { argb: 'FFFFFFFF' } } };
+      cell.note = [c.name, range(c), c.location, LABELS[key]].filter(Boolean).join('\n');
+    }
+    r = numRow + 1 + Math.max(laneEnds.length, 1) + 1; // lanes + one empty spacer row
+  }
+
+  // legend
+  r += 1;
+  ws.getCell(r, 1).value = 'Renkler';
+  ws.getCell(r, 1).font = { ...base, bold: true };
+  r += 1;
+  const legend = [
+    ...[...KEYS, 'Manual'].filter((k) => usedKeys.has(k)).map((k) => [XL.type[k], LEGEND_EXTRA[k] || LABELS[k]]),
+    [XL.weekendFill, 'Hafta sonu'],
+    [XL.holidayFill, 'Resmi tatil'],
+    [XL.halfFill, 'Yarım gün (arife)'],
+  ];
+  for (const [hex, text] of legend) {
+    ws.mergeCells(r, 2, r, 3);
+    ws.getCell(r, 2).fill = fill(hex);
+    ws.getCell(r, 2).border = box;
+    ws.getCell(r, 4).value = text;
+    ws.getCell(r, 4).font = base;
+    r += 1;
+  }
+
+  // holidays in the period
+  const hols = holidayRanges(iso(first), iso(new Date(last.getFullYear(), last.getMonth() + 1, 0)));
+  if (hols.length) {
+    r += 1;
+    ws.getCell(r, 1).value = 'Resmi tatiller';
+    ws.getCell(r, 1).font = { ...base, bold: true };
+    r += 1;
+    for (const h of hols) {
+      ws.mergeCells(r, 2, r, 5);
+      ws.getCell(r, 2).value = h.when;
+      ws.getCell(r, 2).font = base;
+      ws.mergeCells(r, 6, r, 14);
+      ws.getCell(r, 6).value = h.name;
+      ws.getCell(r, 6).font = base;
+      r += 1;
+    }
+  }
+}
+
+function buildListSheet(wb, list) {
+  const ws = wb.addWorksheet('Liste', { views: [{ state: 'frozen', ySplit: 1 }] });
+  ws.columns = [
+    { header: 'Yarışma', key: 'name', width: 46 },
+    { header: 'Başlangıç', key: 'start', width: 12, style: { numFmt: 'dd.mm.yyyy' } },
+    { header: 'Bitiş', key: 'end', width: 12, style: { numFmt: 'dd.mm.yyyy' } },
+    { header: 'Gün', key: 'days', width: 6 },
+    { header: 'İzin (iş günü)', key: 'leave', width: 13 },
+    { header: 'Yer', key: 'location', width: 30 },
+    { header: 'Ülke', key: 'country', width: 7 },
+    { header: 'Tür', key: 'type', width: 15 },
+    { header: 'Kategori', key: 'category', width: 11 },
+    { header: 'Çakışan seçimler', key: 'clash', width: 34 },
+    { header: 'Denk gelen resmi tatiller', key: 'hols', width: 44 },
+    { header: 'Link', key: 'link', width: 44 },
+  ];
+  for (const c of list) {
+    const hols = [];
+    for (let d = c.start; d <= c.end; d = addDays(d, 1)) if (holidays.has(d)) hols.push(`${fmtDay.format(parse(d))}: ${holidays.get(d).name}`);
+    const url = (c.sources || [])[0]?.url;
+    const row = ws.addRow({
+      name: c.name,
+      // ExcelJS writes Dates as UTC; build them at UTC midnight so the day doesn't shift
+      start: new Date(`${c.start}T00:00:00Z`),
+      end: new Date(`${c.end}T00:00:00Z`),
+      days: Math.round((parse(c.end) - parse(c.start)) / 864e5) + 1,
+      leave: leaveDays(c),
+      location: c.location || '',
+      country: c.country || '',
+      type: LABELS[keyOf(c)],
+      category: c.manual ? '' : LABELS[c.category] || '',
+      clash: clashesOf(c).map((x) => x.name).join(', '),
+      hols: hols.join(' · '),
+      link: url ? { text: url, hyperlink: url } : '',
+    });
+    row.getCell('type').font = { bold: true, color: { argb: 'FF' + (XL.type[keyOf(c)] || XL.type.NoCat) } };
+    if (url) row.getCell('link').font = { color: { argb: 'FF2563EB' }, underline: true };
+  }
+  const head = ws.getRow(1);
+  head.font = { bold: true, color: { argb: 'FF' + XL.ink } };
+  head.eachCell((cell) => { cell.fill = fill(XL.headFill); cell.border = { bottom: thin }; });
+  ws.autoFilter = { from: 'A1', to: 'L1' };
+}
+
 async function exportXlsx() {
   if (!selected.length) return alert('Önce takvime yarışma ekle.');
   const btn = document.getElementById('export-xlsx');
   btn.disabled = true;
   try {
-    const XLSX = await loadXlsx();
-    const rows = [...selected]
-      .sort((a, b) => a.start.localeCompare(b.start))
-      .map((c) => {
-        const hols = [];
-        for (let d = c.start; d <= c.end; d = addDays(d, 1)) if (holidays.has(d)) hols.push(`${fmtDay.format(parse(d))}: ${holidays.get(d).name}`);
-        return {
-          'Yarışma': c.name,
-          'Başlangıç': parse(c.start),
-          'Bitiş': parse(c.end),
-          'Gün': Math.round((parse(c.end) - parse(c.start)) / 864e5) + 1,
-          'İzin (iş günü)': leaveDays(c),
-          'Yer': c.location || '',
-          'Ülke': c.country || '',
-          'Tür': LABELS[keyOf(c)],
-          'Kategori': c.manual ? '' : LABELS[c.category] || '',
-          'Çakışan seçimler': clashesOf(c).map((x) => x.name).join(', '),
-          'Denk gelen resmi tatiller': hols.join(' · '),
-          'Link': (c.sources || [])[0]?.url || '',
-          'Diğer kaynaklar': (c.sources || []).slice(1).map((s) => s.url).join(' '),
-        };
-      });
-    const ws = XLSX.utils.json_to_sheet(rows, { cellDates: true });
-    const range = XLSX.utils.decode_range(ws['!ref']);
-    for (let r = 1; r <= range.e.r; r++) {
-      for (const col of [1, 2]) {
-        const cell = ws[XLSX.utils.encode_cell({ r, c: col })];
-        if (cell) cell.z = 'dd.mm.yyyy';
-      }
-      const link = ws[XLSX.utils.encode_cell({ r, c: 11 })];
-      if (link && link.v) link.l = { Target: link.v };
-    }
-    ws['!cols'] = [44, 12, 12, 6, 12, 30, 7, 15, 12, 34, 44, 44, 44].map((wch) => ({ wch }));
-    ws['!autofilter'] = { ref: ws['!ref'] };
-    const wb = XLSX.utils.book_new();
-    XLSX.utils.book_append_sheet(wb, ws, 'Yarışmalarım');
-    XLSX.writeFile(wb, `xc-yarismalarim-${todayIso}.xlsx`, { cellDates: true });
+    const ExcelJS = await loadExcel();
+    const list = [...selected].sort((a, b) => a.start.localeCompare(b.start));
+    const wb = new ExcelJS.Workbook();
+    wb.creator = 'XC Yarışma Takvimi';
+    buildTimelineSheet(wb, list);
+    buildListSheet(wb, list);
+    const buf = await wb.xlsx.writeBuffer();
+    download(`xc-yarismalarim-${todayIso}.xlsx`, 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', buf);
   } catch (err) {
     console.error(err);
     alert('Excel dosyası oluşturulamadı. İnternet bağlantını kontrol edip tekrar dene.');
