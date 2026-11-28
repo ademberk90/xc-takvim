@@ -428,8 +428,21 @@ select { cursor: pointer; }
 /* dropdown list: exactly under the field and as wide */
 .lb-pop { left: 0; right: 0; padding: 4px; }
 .lb-list { list-style: none; margin: 0; padding: 0; max-height: min(380px, 60vh); overflow-y: auto; outline: none; overscroll-behavior: contain; }
-.lb-group { padding: 10px 12px 4px; font-size: 12px; font-weight: 600; color: var(--v2-ink-muted); }
-.lb-group:first-child { padding-top: 6px; }
+/* month separators: a sticky band, so the month in view stays visible while scrolling */
+.lb-group {
+  position: sticky; top: 0; z-index: 1;
+  display: flex; align-items: center; justify-content: space-between;
+  margin: 6px 0 2px; padding: 7px 12px;
+  font-size: 12px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase;
+  color: var(--v2-ink); background: var(--v2-muted);
+  border: 1px solid var(--v2-line); border-radius: 8px;
+}
+.lb-group:first-child { margin-top: 0; }
+.lb-group-n {
+  min-width: 22px; padding: 1px 7px; border-radius: 999px;
+  font-size: 11px; font-weight: 600; letter-spacing: 0; text-align: center;
+  color: var(--v2-ink-muted); background: var(--v2-surface); border: 1px solid var(--v2-line);
+}
 .lb-item {
   position: relative; display: flex; align-items: flex-start; gap: 10px;
   min-height: 40px; padding: 8px 36px 8px 12px; border-radius: 8px;

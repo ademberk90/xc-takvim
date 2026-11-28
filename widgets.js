@@ -280,10 +280,12 @@ class Listbox {
     }
     let html = '';
     let group = null;
+    const sizes = new Map();
+    for (const o of this.options) if (o.group) sizes.set(o.group, (sizes.get(o.group) || 0) + 1);
     this.options.forEach((o, i) => {
       if (o.group && o.group !== group) {
         group = o.group;
-        html += `<li class="lb-group" role="presentation">${esc(group)}</li>`;
+        html += `<li class="lb-group" role="presentation"><span>${esc(group)}</span><span class="lb-group-n">${sizes.get(group)}</span></li>`;
       }
       html +=
         `<li role="option" id="${this.uid}-${i}" data-index="${i}" class="lb-item${o.checked ? ' checked' : ''}"` +
