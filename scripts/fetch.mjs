@@ -13,6 +13,19 @@ const DATA = join(ROOT, 'data');
 const UA = 'Mozilla/5.0 (compatible; xc-takvim/1.0; +https://github.com)';
 const today = new Date().toISOString().slice(0, 10);
 
+// every country as ISO 3166 alpha-2: CIVL gives alpha-3, AirTribune alpha-2, PWCA an English name
+const ISO3 = JSON.parse(await readFile(join(ROOT, 'scripts', 'iso3-to-iso2.json'), 'utf8'));
+const EN = new Intl.DisplayNames('en', { type: 'region' });
+const BY_NAME = new Map();
+for (const a2 of Object.values(ISO3)) {
+  try {
+    BY_NAME.set(EN.of(a2).toLowerCase(), a2);
+  } catch {}
+}
+for (const [alias, a2] of Object.entries({ usa: 'US', 'united states of america': 'US', uk: 'GB', 'great britain': 'GB', 'south korea': 'KR', russia: 'RU', 'bosnia and herzegovina': 'BA', 'bosnia & herzegovina': 'BA', 'north macedonia': 'MK', macedonia: 'MK', kosovo: 'XK', turkey: 'TR', türkiye: 'TR', 'czech republic': 'CZ', czechia: 'CZ' }))
+  BY_NAME.set(alias, a2);
+const countryFromName = (name) => BY_NAME.get(String(name || '').trim().toLowerCase()) || '';
+
 // ---------- helpers ----------
 
 async function get(url, headers = {}) {
@@ -70,7 +83,7 @@ async function fetchCivl() {
         start: civlDate(e.start),
         end: civlDate(e.end),
         location: [e.cityTitle, e.countryTitle].filter(Boolean).join(', ').replace(/(,\s*)+/g, ', '),
-        country: (e.countryIso3 || '').toUpperCase(),
+        country: ISO3[(e.countryIso3 || '').toUpperCase()] || '',
         category: e.faiCategory === 1 ? 'Cat1' : e.faiCategory === 2 ? 'Cat2' : 'NoCat',
         type: typeFromTitle(e.eventTitle),
         url: e.eventLink,
@@ -99,7 +112,7 @@ async function fetchAirtribune() {
       start: e.start_date,
       end: e.end_date,
       location: e.place || e.country?.name || '',
-      country: e.country?.ioc_code || '',
+      country: (e.country?.code || '').toUpperCase(),
       category: e.fai_category === 1 ? 'Cat1' : e.fai_category === 2 ? 'Cat2' : 'NoCat',
       type: typeFromTitle(e.title),
       url: `https://airtribune.com${e.url}`,
@@ -136,7 +149,7 @@ async function fetchPwca() {
       start: dmy(s),
       end,
       location: loc ? decode(loc) : [title.split(/\s+-\s+/).slice(1).join(' - '), flag].filter(Boolean).join(', '),
-      country: '',
+      country: countryFromName(flag) || countryFromName((loc ? decode(loc) : '').split(',')[0]),
       category: 'Cat2', // PWC events are FAI Cat2; CIVL data overrides this when merged
       type: typeFromTitle(title) || (/asian tour/i.test(title) ? 'PWC' : 'PWC'),
       url,

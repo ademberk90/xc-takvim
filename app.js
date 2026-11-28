@@ -13,7 +13,7 @@ const LABELS = {
   Manual: 'Manuel',
 };
 const LEGEND_EXTRA = { Cat1: 'Cat 1 (Dünya/Kıta şampiyonası)' };
-const STORE = { selected: 'xc.selected.v1', filters: 'xc.filters.v1', holidays: 'xc.holidays.v1', view: 'xc.view.v1' };
+const STORE = { selected: 'xc.selected.v1', filters: 'xc.filters.v1', holidays: 'xc.holidays.v1', view: 'xc.view.v1', countries: 'xc.countries.v1' };
 
 const fmtMonth = new Intl.DateTimeFormat('tr-TR', { month: 'long', year: 'numeric' });
 const fmtDay = new Intl.DateTimeFormat('tr-TR', { day: 'numeric', month: 'short' });
@@ -26,6 +26,14 @@ let feed = []; // competitions from data/competitions.json
 let byAlias = new Map(); // any source id -> feed competition
 let selected = load(STORE.selected, []); // snapshots, so past/removed events still show
 let filters = new Set(load(STORE.filters, KEYS));
+let countries = new Set(load(STORE.countries, [])); // ISO alpha-2; empty = every country
+
+const regionNames = new Intl.DisplayNames('tr', { type: 'region' });
+const countryName = (cc) => {
+  if (!/^[A-Z]{2}$/.test(cc || '')) return cc || '';
+  try { return regionNames.of(cc); } catch { return cc; }
+};
+const flag = (cc) => (/^[A-Z]{2}$/.test(cc || '') ? String.fromCodePoint(...[...cc].map((ch) => 0x1f1a5 + ch.charCodeAt(0))) : '');
 let cursor = monthStart(new Date());
 let holidays = new Map(); // YYYY-MM-DD -> { name, half }
 let showHolidays = load(STORE.holidays, true);
@@ -43,6 +51,7 @@ function save() {
   try {
     localStorage.setItem(STORE.selected, JSON.stringify(selected));
     localStorage.setItem(STORE.filters, JSON.stringify([...filters]));
+    localStorage.setItem(STORE.countries, JSON.stringify([...countries]));
     localStorage.setItem(STORE.holidays, JSON.stringify(showHolidays));
     localStorage.setItem(STORE.view, JSON.stringify(view));
   } catch {
@@ -176,42 +185,44 @@ function renderChips() {
   );
 }
 
+let compPicker = null; // Listbox, created in wire()
+let countryPicker = null; // MultiSelect, created in wire()
+
+// the countries that have competitions, with how many
+function renderCountries() {
+  const counts = new Map();
+  for (const c of feed) if (c.country) counts.set(c.country, (counts.get(c.country) || 0) + 1);
+  // drop remembered countries that no longer have any competition
+  countries = new Set([...countries].filter((cc) => counts.has(cc)));
+  const options = [...counts]
+    .map(([cc, n]) => ({ value: cc, label: countryName(cc), icon: flag(cc), meta: String(n) }))
+    .sort((a, b) => a.label.localeCompare(b.label, 'tr'));
+  countryPicker?.setOptions(options, countries);
+}
+
 function renderSelect() {
   const q = document.getElementById('search').value.trim().toLocaleLowerCase('tr');
   const list = feed.filter(
     (c) =>
       filters.has(keyOf(c)) &&
-      (!q || `${c.name} ${c.location} ${c.country}`.toLocaleLowerCase('tr').includes(q)),
+      (!countries.size || countries.has(c.country)) &&
+      (!q || `${c.name} ${c.location} ${countryName(c.country)}`.toLocaleLowerCase('tr').includes(q)),
   );
-  const sel = document.getElementById('comp-select');
-  const groups = new Map();
-  for (const c of list) {
-    const label = fmtMonth.format(parse(c.start));
-    if (!groups.has(label)) groups.set(label, []);
-    groups.get(label).push(c);
-  }
-  const placeholder = h(
-    'option',
-    { value: '', selected: true },
+  const options = list.map((c) => {
+    const added = isSelected(c);
+    return {
+      value: c.id,
+      label: c.name,
+      meta: [range(c), c.location, LABELS[keyOf(c)] + (c.type && c.category ? ` · ${LABELS[c.category]}` : '')].filter(Boolean).join(' · ') + (added ? ' · eklendi' : ''),
+      group: fmtMonth.format(parse(c.start)).replace(/^./, (ch) => ch.toLocaleUpperCase('tr')),
+      color: `k-${keyOf(c)}`,
+      disabled: added,
+      checked: added,
+    };
+  });
+  compPicker?.setOptions(
+    options,
     list.length ? 'Takvime eklemek için seç…' : feed.length ? 'Filtreye uyan yarışma yok' : 'Liste boş',
-  );
-  sel.replaceChildren(
-    placeholder,
-    ...[...groups].map(([label, cs]) =>
-      h(
-        'optgroup',
-        { label },
-        cs.map((c) => {
-          const added = isSelected(c);
-          const tag = c.type ? ` [${LABELS[c.type]}]` : ` [${LABELS[c.category]}]`;
-          return h(
-            'option',
-            { value: c.id, disabled: added },
-            `${added ? '✓ ' : ''}${range(c)} · ${c.name}${c.location ? ' — ' + c.location : ''}${tag}`,
-          );
-        }),
-      ),
-    ),
   );
   document.getElementById('option-count').textContent = `(${list.length})`;
 }
@@ -445,7 +456,7 @@ function openDetail(c) {
   const dlg = document.getElementById('detail');
   document.getElementById('d-name').textContent = c.name;
   document.getElementById('d-dates').textContent = range(c);
-  document.getElementById('d-location').textContent = [c.location, c.country && !c.location?.includes(c.country) ? c.country : ''].filter(Boolean).join(' · ');
+  document.getElementById('d-location').textContent = [c.location, c.country ? `${flag(c.country)} ${countryName(c.country)}` : ''].filter(Boolean).join(' · ');
   const tags = [];
   if (c.manual) tags.push('Manual');
   else {
@@ -727,7 +738,7 @@ function buildListSheet(wb, list) {
       days: Math.round((parse(c.end) - parse(c.start)) / 864e5) + 1,
       leave: leaveDays(c),
       location: c.location || '',
-      country: c.country || '',
+      country: countryName(c.country),
       type: LABELS[keyOf(c)],
       category: c.manual ? '' : LABELS[c.category] || '',
       clash: clashesOf(c).map((x) => x.name).join(', '),
@@ -802,9 +813,22 @@ function wire() {
     renderLegend();
     renderCalendar();
   });
-  document.getElementById('comp-select').addEventListener('change', (e) => {
-    const c = feed.find((x) => x.id === e.target.value);
-    if (c) addCompetition(c);
+  countryPicker = new MultiSelect(document.getElementById('country-select'), {
+    placeholder: 'Tüm ülkeler',
+    labelledBy: 'country-label',
+    onChange: (v) => {
+      countries = v;
+      save();
+      renderSelect();
+    },
+  });
+  compPicker = new Listbox(document.getElementById('comp-select'), {
+    labelledBy: 'comp-label',
+    emptyText: 'Filtreye uyan yarışma yok',
+    onSelect: (id) => {
+      const c = feed.find((x) => x.id === id);
+      if (c) addCompetition(c);
+    },
   });
 
   document.getElementById('prev').addEventListener('click', () => goTo(addMonths(cursor, -1)));
@@ -813,28 +837,34 @@ function wire() {
   document.getElementById('weeks').addEventListener('scroll', onCalendarScroll, { passive: true });
   for (const b of document.querySelectorAll('.view-toggle button')) b.addEventListener('click', () => setView(b.dataset.view));
   document.addEventListener('keydown', (e) => {
-    if (document.querySelector('dialog[open]') || /INPUT|SELECT|TEXTAREA/.test(document.activeElement?.tagName)) return;
+    if (document.querySelector('dialog[open]') || /INPUT|SELECT|TEXTAREA/.test(document.activeElement?.tagName) || document.activeElement?.closest('.dp, .lb')) return;
     if (e.key === 'ArrowLeft') document.getElementById('prev').click();
     if (e.key === 'ArrowRight') document.getElementById('next').click();
   });
 
   const form = document.getElementById('manual-form');
   const err = document.getElementById('manual-error');
-  form.start.addEventListener('change', () => { if (!form.end.value || form.end.value < form.start.value) form.end.value = form.start.value; });
+  const dpEnd = new DatePicker(document.getElementById('dp-end'), { required: true, labelledBy: 'lbl-end', min: () => dpStart.value });
+  const dpStart = new DatePicker(document.getElementById('dp-start'), {
+    required: true,
+    labelledBy: 'lbl-start',
+    // the end follows the start until it is set later than it
+    onChange: (v) => { if (v && (!dpEnd.value || dpEnd.value < v)) dpEnd.set(v, { silent: true }); },
+  });
   form.addEventListener('submit', (e) => {
     e.preventDefault();
     const name = form.name.value.trim();
-    const start = form.start.value;
-    const end = form.end.value;
-    if (!name || !start || !end) return;
-    if (end < start) {
-      err.textContent = 'Bitiş tarihi başlangıçtan önce olamaz.';
-      err.hidden = false;
-      return;
-    }
+    const start = dpStart.value;
+    const end = dpEnd.value;
+    const fail = (msg) => { err.textContent = msg; err.hidden = false; };
+    if (!name) return form.name.focus();
+    if (!start || !end) return fail('Başlangıç ve bitiş tarihini seç.');
+    if (end < start) return fail('Bitiş tarihi başlangıçtan önce olamaz.');
     err.hidden = true;
     addCompetition({ id: `manual:${Date.now()}`, manual: true, name, start, end, location: form.location.value.trim(), category: null, type: null, sources: [] });
     form.reset();
+    dpStart.set('', { silent: true });
+    dpEnd.set('', { silent: true });
   });
 
   document.getElementById('d-remove').addEventListener('click', () => {
@@ -860,6 +890,7 @@ function wire() {
   renderAll();
   await Promise.all([loadFeed(), loadHolidays()]);
   renderChips();
+  renderCountries();
   renderAll();
   if (view === 'scroll') goTo(cursor, false);
 })();

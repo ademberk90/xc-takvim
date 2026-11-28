@@ -6,7 +6,7 @@
   "start": "2027-02-14",
   "end": "2027-02-21",
   "location": "India, Panchgani",
-  "country": "",
+  "country": "IN",
   "category": "Cat2",
   "type": "PWC",
   "url": "https://pwca.org/events/2026-paragliding-world-cup-india-panchgani-2027-season-2026"
@@ -18,7 +18,7 @@
   "start": "2027-04-17",
   "end": "2027-04-24",
   "location": "Spain, Pegalajar",
-  "country": "",
+  "country": "ES",
   "category": "Cat2",
   "type": "PWC",
   "url": "https://pwca.org/events/2026-paragliding-world-cup-spain-pegalajar-2027-season-2026"
@@ -30,7 +30,7 @@
   "start": "2027-05-04",
   "end": "2027-05-15",
   "location": "Switzerland, Grindelwald / Interlaken",
-  "country": "",
+  "country": "CH",
   "category": "Cat2",
   "type": "Superfinal",
   "url": "https://pwca.org/events/2026-16th-paragliding-world-cup-superfinal-2026-switzerland-grindelwald-interlaken"
@@ -42,7 +42,7 @@
   "start": "2027-02-06",
   "end": "2027-02-12",
   "location": "India, Panchgani",
-  "country": "",
+  "country": "IN",
   "category": "Cat2",
   "type": "PWC",
   "url": "https://pwca.org/events/2026-pwca-asian-tour-india-panchgani-2027-season-2026"
@@ -54,7 +54,7 @@
   "start": "2027-06-19",
   "end": "2027-06-26",
   "location": "Spain, Pedro Bernardo",
-  "country": "",
+  "country": "ES",
   "category": "Cat2",
   "type": "PWC",
   "url": "https://pwca.org/events/2027-paragliding-world-cup-spain-pedro-bernardo-2027"
@@ -66,7 +66,7 @@
   "start": "2027-07-03",
   "end": "2027-07-10",
   "location": "France, Targasonne",
-  "country": "",
+  "country": "FR",
   "category": "Cat2",
   "type": "PWC",
   "url": "https://pwca.org/events/2027-paragliding-world-cup-france-targasonne-2027"
@@ -78,7 +78,7 @@
   "start": "2027-08-28",
   "end": "2027-09-04",
   "location": "Greece, Siatista",
-  "country": "",
+  "country": "GR",
   "category": "Cat2",
   "type": "PWC",
   "url": "https://pwca.org/events/2027-paragliding-world-cup-greece-siatista-2027"
@@ -90,7 +90,7 @@
   "start": "2026-12-13",
   "end": "2026-12-19",
   "location": "Porterville, South Africa",
-  "country": "",
+  "country": "ZA",
   "category": "Cat2",
   "type": "PrePWC",
   "url": "https://pwca.org/events/2026-2026-south-african-pre-world-cup-porterville"
@@ -102,7 +102,7 @@
   "start": "2026-12-04",
   "end": "2026-12-08",
   "location": "Tenerife, Spain",
-  "country": "",
+  "country": "ES",
   "category": "Cat2",
   "type": "PrePWC",
   "url": "https://pwca.org/events/2026-2026-spanish-pre-world-cup-tenerife"
@@ -114,7 +114,7 @@
   "start": "2026-10-18",
   "end": "2026-10-24",
   "location": "Reunion Island, France",
-  "country": "",
+  "country": "FR",
   "category": "Cat2",
   "type": "PrePWC",
   "url": "https://pwca.org/events/2026-2026-french-pre-world-cup-reunion-island"
@@ -126,7 +126,7 @@
   "start": "2026-09-20",
   "end": "2026-09-26",
   "location": "Monroe, United States of America",
-  "country": "",
+  "country": "US",
   "category": "Cat2",
   "type": "PrePWC",
   "url": "https://pwca.org/events/2026-2026-us-pre-world-cup-monroe"
@@ -150,7 +150,7 @@
   "start": "2026-08-03",
   "end": "2026-08-08",
   "location": "Disentis, Switzerland",
-  "country": "",
+  "country": "CH",
   "category": "Cat2",
   "type": "PrePWC",
   "url": "https://pwca.org/events/2026-2026-swiss-pre-world-cup-disentis"
@@ -162,7 +162,7 @@
   "start": "2026-07-14",
   "end": "2026-07-18",
   "location": "Pitolero, Spain",
-  "country": "",
+  "country": "ES",
   "category": "Cat2",
   "type": "PrePWC",
   "url": "https://pwca.org/events/2026-2026-spanish-pre-world-cup-pitolero"
@@ -174,7 +174,7 @@
   "start": "2026-07-06",
   "end": "2026-07-10",
   "location": "Gurri i Livadhit, Kosovo",
-  "country": "",
+  "country": "XK",
   "category": "Cat2",
   "type": "PrePWC",
   "url": "https://pwca.org/events/2026-2026-kosovar-pre-world-cup-gurri-i-livadhit"
@@ -186,7 +186,7 @@
   "start": "2026-07-06",
   "end": "2026-07-11",
   "location": "Brasov, Romania",
-  "country": "",
+  "country": "RO",
   "category": "Cat2",
   "type": "PrePWC",
   "url": "https://pwca.org/events/2026-2026-romanian-pre-world-cup-brasov"
@@ -198,7 +198,7 @@
   "start": "2026-06-22",
   "end": "2026-06-27",
   "location": "Millau, France",
-  "country": "",
+  "country": "FR",
   "category": "Cat2",
   "type": "PrePWC",
   "url": "https://pwca.org/events/2026-2026-french-pre-world-cup-millau"
@@ -210,7 +210,7 @@
   "start": "2026-06-02",
   "end": "2026-06-06",
   "location": "Yelmo, Spain",
-  "country": "",
+  "country": "ES",
   "category": "Cat2",
   "type": "PrePWC",
   "url": "https://pwca.org/events/2026-2026-spanish-pre-world-cup-yelmo"
@@ -222,7 +222,7 @@
   "start": "2026-05-05",
   "end": "2026-05-09",
   "location": "Pegalajar, Spain",
-  "country": "",
+  "country": "ES",
   "category": "Cat2",
   "type": "PrePWC",
   "url": "https://pwca.org/events/2026-2026-spanish-pre-world-cup-pegalajar"

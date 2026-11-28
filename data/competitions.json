@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T19:38:57.030Z",
+ "generatedAt": "2026-11-28T19:56:07.781Z",
  "sources": {
   "civl": {
    "ok": true,
@@ -24,7 +24,7 @@
    "start": "2026-11-25",
    "end": "2026-11-29",
    "location": "Punjab Chakral, Pakistan",
-   "country": "PAK",
+   "country": "PK",
    "category": "NoCat",
    "type": null,
    "sources": [
@@ -43,7 +43,7 @@
    "start": "2026-11-28",
    "end": "2026-11-29",
    "location": "Morro Agudo, Tangará, BRA",
-   "country": "BRA",
+   "country": "BR",
    "category": "Cat2",
    "type": null,
    "sources": [
@@ -63,7 +63,7 @@
    "start": "2026-11-28",
    "end": "2026-11-29",
    "location": "Encantado, BRA",
-   "country": "BRA",
+   "country": "BR",
    "category": "Cat2",
    "type": null,
    "sources": [
@@ -87,7 +87,7 @@
    "start": "2026-12-04",
    "end": "2026-12-08",
    "location": "Adeje, ESP",
-   "country": "ESP",
+   "country": "ES",
    "category": "Cat2",
    "type": "PrePWC",
    "sources": [
@@ -110,7 +110,7 @@
    "start": "2026-12-07",
    "end": "2026-12-12",
    "location": "Phu Thap Boek, Phetchabun, THA",
-   "country": "THA",
+   "country": "TH",
    "category": "Cat2",
    "type": null,
    "sources": [
@@ -130,7 +130,7 @@
    "start": "2026-12-11",
    "end": "2026-12-13",
    "location": "Sapiranga, BRA",
-   "country": "BRA",
+   "country": "BR",
    "category": "Cat2",
    "type": null,
    "sources": [
@@ -155,7 +155,7 @@
    "start": "2026-12-13",
    "end": "2026-12-19",
    "location": "Porterville, RSA",
-   "country": "ZAF",
+   "country": "ZA",
    "category": "Cat2",
    "type": "PrePWC",
    "sources": [
@@ -182,7 +182,7 @@
    "start": "2026-12-14",
    "end": "2026-12-19",
    "location": "Valle De Bravo, MEX",
-   "country": "MEX",
+   "country": "MX",
    "category": "Cat2",
    "type": null,
    "sources": [
@@ -201,7 +201,7 @@
    "start": "2027-01-03",
    "end": "2027-01-09",
    "location": "VALLE DE BRAVO, MEX",
-   "country": "MEX",
+   "country": "MX",
    "category": "NoCat",
    "type": null,
    "sources": [
@@ -220,7 +220,7 @@
    "start": "2027-01-05",
    "end": "2027-01-09",
    "location": "Loma De Los Angeles, Merida, VEN",
-   "country": "VEN",
+   "country": "VE",
    "category": "Cat2",
    "type": null,
    "sources": [
@@ -239,7 +239,7 @@
    "start": "2027-01-09",
    "end": "2027-01-13",
    "location": "Apía, Colombia",
-   "country": "COL",
+   "country": "CO",
    "category": "NoCat",
    "type": null,
    "sources": [
@@ -258,7 +258,7 @@
    "start": "2027-01-10",
    "end": "2027-01-16",
    "location": "Valle De Bravo, MEX",
-   "country": "MEX",
+   "country": "MX",
    "category": "Cat2",
    "type": null,
    "sources": [
@@ -278,7 +278,7 @@
    "start": "2027-01-19",
    "end": "2027-01-26",
    "location": "Roldanillo, COL",
-   "country": "COL",
+   "country": "CO",
    "category": "Cat2",
    "type": null,
    "sources": [
@@ -302,7 +302,7 @@
    "start": "2027-01-27",
    "end": "2027-02-03",
    "location": "Roldanillo, COL",
-   "country": "COL",
+   "country": "CO",
    "category": "Cat2",
    "type": null,
    "sources": [
@@ -325,7 +325,7 @@
    "start": "2027-01-27",
    "end": "2027-01-31",
    "location": "Yan, Kedah, MAS",
-   "country": "MYS",
+   "country": "MY",
    "category": "NoCat",
    "type": null,
    "sources": [
@@ -344,7 +344,7 @@
    "start": "2027-01-31",
    "end": "2027-02-06",
    "location": "Manilla NSW, Australia",
-   "country": "AUS",
+   "country": "AU",
    "category": "Cat2",
    "type": null,
    "sources": [
@@ -364,7 +364,7 @@
    "start": "2027-02-04",
    "end": "2027-02-11",
    "location": "Roldanillo, COL",
-   "country": "COL",
+   "country": "CO",
    "category": "Cat2",
    "type": null,
    "sources": [
@@ -387,7 +387,7 @@
    "start": "2027-02-06",
    "end": "2027-02-12",
    "location": "India, Panchgani",
-   "country": "",
+   "country": "IN",
    "category": "Cat2",
    "type": "PWC",
    "sources": [
@@ -407,7 +407,7 @@
    "start": "2027-02-13",
    "end": "2027-02-19",
    "location": "Piedechinche, COL",
-   "country": "COL",
+   "country": "CO",
    "category": "NoCat",
    "type": null,
    "sources": [
@@ -431,7 +431,7 @@
    "start": "2027-02-13",
    "end": "2027-02-19",
    "location": "Bright, AUS",
-   "country": "AUS",
+   "country": "AU",
    "category": "Cat2",
    "type": null,
    "sources": [
@@ -454,7 +454,7 @@
    "start": "2027-02-14",
    "end": "2027-02-21",
    "location": "India, Panchgani",
-   "country": "",
+   "country": "IN",
    "category": "Cat2",
    "type": "PWC",
    "sources": [
@@ -474,7 +474,7 @@
    "start": "2027-02-21",
    "end": "2027-02-27",
    "location": "Corryong , AUS",
-   "country": "AUS",
+   "country": "AU",
    "category": "Cat2",
    "type": null,
    "sources": [
@@ -497,7 +497,7 @@
    "start": "2027-02-23",
    "end": "2027-03-02",
    "location": "Panchgani, India",
-   "country": "IND",
+   "country": "IN",
    "category": "Cat2",
    "type": null,
    "sources": [
@@ -516,7 +516,7 @@
    "start": "2027-02-25",
    "end": "2027-02-28",
    "location": "San Isidro Perez zeledon SJ CRC, Costa Rica",
-   "country": "CRC",
+   "country": "CR",
    "category": "NoCat",
    "type": null,
    "sources": [
@@ -535,7 +535,7 @@
    "start": "2027-03-10",
    "end": "2027-03-14",
    "location": "Villa De Merlo, ARG",
-   "country": "ARG",
+   "country": "AR",
    "category": "NoCat",
    "type": null,
    "sources": [
@@ -555,7 +555,7 @@
    "start": "2027-03-10",
    "end": "2027-03-14",
    "location": "Lijak Nova Gorica, SLO",
-   "country": "SVN",
+   "country": "SI",
    "category": "Cat2",
    "type": null,
    "sources": [
@@ -579,7 +579,7 @@
    "start": "2027-03-13",
    "end": "2027-03-20",
    "location": "Corryong , AUS",
-   "country": "AUS",
+   "country": "AU",
    "category": "Cat2",
    "type": null,
    "sources": [
@@ -602,7 +602,7 @@
    "start": "2027-03-15",
    "end": "2027-03-21",
    "location": "Nova Gorica, Lijak, Slovenia",
-   "country": "SLO",
+   "country": "SI",
    "category": "Cat2",
    "type": null,
    "sources": [
@@ -621,7 +621,7 @@
    "start": "2027-04-08",
    "end": "2027-04-11",
    "location": "Obere 688, 6870 Bezau, AUT",
-   "country": "AUT",
+   "country": "AT",
    "category": "Cat2",
    "type": null,
    "sources": [
@@ -640,7 +640,7 @@
    "start": "2027-04-15",
    "end": "2027-04-18",
    "location": "Begunje Na Gorenjskem, SLO",
-   "country": "SVN",
+   "country": "SI",
    "category": "NoCat",
    "type": null,
    "sources": [
@@ -659,7 +659,7 @@
    "start": "2027-04-17",
    "end": "2027-04-24",
    "location": "Spain, Pegalajar",
-   "country": "",
+   "country": "ES",
    "category": "Cat2",
    "type": "PWC",
    "sources": [
@@ -678,7 +678,7 @@
    "start": "2027-04-26",
    "end": "2027-04-30",
    "location": "Pegalajar, ESP",
-   "country": "ESP",
+   "country": "ES",
    "category": "Cat2",
    "type": "PrePWC",
    "sources": [
@@ -697,7 +697,7 @@
    "start": "2027-05-01",
    "end": "2027-05-02",
    "location": "Glencoe, United Kingdom",
-   "country": "GBR",
+   "country": "GB",
    "category": "NoCat",
    "type": null,
    "sources": [
@@ -716,7 +716,7 @@
    "start": "2027-05-04",
    "end": "2027-05-15",
    "location": "Switzerland, Grindelwald / Interlaken",
-   "country": "",
+   "country": "CH",
    "category": "Cat2",
    "type": "Superfinal",
    "sources": [
@@ -735,7 +735,7 @@
    "start": "2027-05-12",
    "end": "2027-05-16",
    "location": "Barruera, ESP",
-   "country": "ESP",
+   "country": "ES",
    "category": "NoCat",
    "type": null,
    "sources": [
@@ -754,7 +754,7 @@
    "start": "2027-05-22",
    "end": "2027-05-28",
    "location": "Trevegnin, FRA",
-   "country": "FRA",
+   "country": "FR",
    "category": "NoCat",
    "type": null,
    "sources": [
@@ -773,7 +773,7 @@
    "start": "2027-06-02",
    "end": "2027-06-06",
    "location": "Huéscar, ESP",
-   "country": "ESP",
+   "country": "ES",
    "category": "NoCat",
    "type": null,
    "sources": [
@@ -792,7 +792,7 @@
    "start": "2027-06-03",
    "end": "2027-06-06",
    "location": "Vrsac, SRB",
-   "country": "SRB",
+   "country": "RS",
    "category": "NoCat",
    "type": null,
    "sources": [
@@ -811,7 +811,7 @@
    "start": "2027-06-05",
    "end": "2027-06-11",
    "location": "Gabrje, Tolmin, Slovenia",
-   "country": "SLO",
+   "country": "SI",
    "category": "Cat2",
    "type": null,
    "sources": [
@@ -830,7 +830,7 @@
    "start": "2027-06-06",
    "end": "2027-06-12",
    "location": "Tekeli, KAZ",
-   "country": "KAZ",
+   "country": "KZ",
    "category": "NoCat",
    "type": null,
    "sources": [
@@ -849,7 +849,7 @@
    "start": "2027-06-13",
    "end": "2027-06-19",
    "location": "Barberton, South Africa, RSA",
-   "country": "ZAF",
+   "country": "ZA",
    "category": "NoCat",
    "type": null,
    "sources": [
@@ -868,7 +868,7 @@
    "start": "2027-06-13",
    "end": "2027-06-17",
    "location": "Zarza-Capilla, ESP",
-   "country": "ESP",
+   "country": "ES",
    "category": "NoCat",
    "type": null,
    "sources": [
@@ -887,7 +887,7 @@
    "start": "2027-06-19",
    "end": "2027-06-26",
    "location": "Spain, Pedro Bernardo",
-   "country": "",
+   "country": "ES",
    "category": "Cat2",
    "type": "PWC",
    "sources": [
@@ -906,7 +906,7 @@
    "start": "2027-06-20",
    "end": "2027-06-27",
    "location": "Montclar, France",
-   "country": "FRA",
+   "country": "FR",
    "category": "Cat2",
    "type": null,
    "sources": [
@@ -925,7 +925,7 @@
    "start": "2027-06-24",
    "end": "2027-07-04",
    "location": "Rajac Ljig, SRB",
-   "country": "SRB",
+   "country": "RS",
    "category": "NoCat",
    "type": null,
    "sources": [
@@ -944,7 +944,7 @@
    "start": "2027-06-25",
    "end": "2027-07-03",
    "location": "Jaraguá, Goias, BRA",
-   "country": "BRA",
+   "country": "BR",
    "category": "NoCat",
    "type": null,
    "sources": [
@@ -963,7 +963,7 @@
    "start": "2027-06-26",
    "end": "2027-07-02",
    "location": "Laragne-Montéglin, France",
-   "country": "FRA",
+   "country": "FR",
    "category": "NoCat",
    "type": null,
    "sources": [
@@ -982,7 +982,7 @@
    "start": "2027-07-01",
    "end": "2027-07-05",
    "location": "Roldanillo, COL",
-   "country": "COL",
+   "country": "CO",
    "category": "NoCat",
    "type": null,
    "sources": [
@@ -1001,7 +1001,7 @@
    "start": "2027-07-03",
    "end": "2027-07-10",
    "location": "Cabezabellosa, ESP",
-   "country": "ESP",
+   "country": "ES",
    "category": "NoCat",
    "type": null,
    "sources": [
@@ -1020,7 +1020,7 @@
    "start": "2027-07-03",
    "end": "2027-07-10",
    "location": "France, Targasonne",
-   "country": "",
+   "country": "FR",
    "category": "Cat2",
    "type": "PWC",
    "sources": [
@@ -1039,7 +1039,7 @@
    "start": "2027-07-11",
    "end": "2027-07-17",
    "location": "Krushevo, MKD",
-   "country": "MKD",
+   "country": "MK",
    "category": "NoCat",
    "type": null,
    "sources": [
@@ -1058,7 +1058,7 @@
    "start": "2027-07-11",
    "end": "2027-07-18",
    "location": "SERRA DO LAROUCO, POR",
-   "country": "PRT",
+   "country": "PT",
    "category": "Cat2",
    "type": null,
    "sources": [
@@ -1077,7 +1077,7 @@
    "start": "2027-07-17",
    "end": "2027-07-24",
    "location": "Gemona, Italy",
-   "country": "ITA",
+   "country": "IT",
    "category": "Cat2",
    "type": null,
    "sources": [
@@ -1096,7 +1096,7 @@
    "start": "2027-07-26",
    "end": "2027-08-07",
    "location": "PANTELEJ-NIŠ, SRB",
-   "country": "SRB",
+   "country": "RS",
    "category": "Cat1",
    "type": null,
    "sources": [
@@ -1115,7 +1115,7 @@
    "start": "2027-08-01",
    "end": "2027-08-07",
    "location": "Piedrahíta, ESP",
-   "country": "ESP",
+   "country": "ES",
    "category": "NoCat",
    "type": null,
    "sources": [
@@ -1134,7 +1134,7 @@
    "start": "2027-08-02",
    "end": "2027-08-06",
    "location": "Altes Lager, GER",
-   "country": "DEU",
+   "country": "DE",
    "category": "Cat2",
    "type": null,
    "sources": [
@@ -1153,7 +1153,7 @@
    "start": "2027-08-15",
    "end": "2027-08-21",
    "location": "Krushevo, MKD",
-   "country": "MKD",
+   "country": "MK",
    "category": "NoCat",
    "type": null,
    "sources": [
@@ -1172,7 +1172,7 @@
    "start": "2027-08-22",
    "end": "2027-08-29",
    "location": "Krushevo, North Macedonia",
-   "country": "MKD",
+   "country": "MK",
    "category": "Cat2",
    "type": null,
    "sources": [
@@ -1191,7 +1191,7 @@
    "start": "2027-08-28",
    "end": "2027-09-03",
    "location": "Segura De La Sierra, ESP",
-   "country": "ESP",
+   "country": "ES",
    "category": "NoCat",
    "type": null,
    "sources": [
@@ -1210,7 +1210,7 @@
    "start": "2027-08-28",
    "end": "2027-09-04",
    "location": "Greece, Siatista",
-   "country": "",
+   "country": "GR",
    "category": "Cat2",
    "type": "PWC",
    "sources": [
@@ -1229,7 +1229,7 @@
    "start": "2027-09-03",
    "end": "2027-09-05",
    "location": "Tribalj, CRO",
-   "country": "HRV",
+   "country": "HR",
    "category": "NoCat",
    "type": null,
    "sources": [
@@ -1248,7 +1248,7 @@
    "start": "2027-09-12",
    "end": "2027-09-18",
    "location": "Algodonales, ESP",
-   "country": "ESP",
+   "country": "ES",
    "category": "NoCat",
    "type": null,
    "sources": [
@@ -1267,7 +1267,7 @@
    "start": "2027-09-12",
    "end": "2027-09-19",
    "location": "ST. Andre Les Alpes, France",
-   "country": "FRA",
+   "country": "FR",
    "category": "Cat2",
    "type": null,
    "sources": [
@@ -1286,7 +1286,7 @@
    "start": "2027-09-18",
    "end": "2027-09-25",
    "location": "Monroe, USA",
-   "country": "USA",
+   "country": "US",
    "category": "NoCat",
    "type": "PrePWC",
    "sources": [
@@ -1305,7 +1305,7 @@
    "start": "2027-10-09",
    "end": "2027-10-16",
    "location": "LA RIOJA, ARG",
-   "country": "ARG",
+   "country": "AR",
    "category": "NoCat",
    "type": null,
    "sources": [
@@ -1324,7 +1324,7 @@
    "start": "2027-10-28",
    "end": "2027-11-01",
    "location": "Piana Dégli Albanesi, ITA",
-   "country": "ITA",
+   "country": "IT",
    "category": "NoCat",
    "type": null,
    "sources": [
@@ -1343,7 +1343,7 @@
    "start": "2027-11-06",
    "end": "2027-11-13",
    "location": "Tapalpa - Jalisco, MEX",
-   "country": "MEX",
+   "country": "MX",
    "category": "NoCat",
    "type": null,
    "sources": [
@@ -1362,7 +1362,7 @@
    "start": "2027-12-04",
    "end": "2027-12-08",
    "location": "Adeje, ESP",
-   "country": "ESP",
+   "country": "ES",
    "category": "NoCat",
    "type": null,
    "sources": [
@@ -1381,7 +1381,7 @@
    "start": "2027-12-10",
    "end": "2027-12-14",
    "location": "Adeje, ESP",
-   "country": "ESP",
+   "country": "ES",
    "category": "NoCat",
    "type": null,
    "sources": [
@@ -1400,7 +1400,7 @@
    "start": "2028-05-14",
    "end": "2028-05-22",
    "location": "Pegalajar, ESP",
-   "country": "ESP",
+   "country": "ES",
    "category": "Cat1",
    "type": null,
    "sources": [
@@ -1419,7 +1419,7 @@
    "start": "2028-07-22",
    "end": "2028-08-04",
    "location": "Montalegre, POR",
-   "country": "PRT",
+   "country": "PT",
    "category": "Cat1",
    "type": null,
    "sources": [
@@ -1438,7 +1438,7 @@
    "start": "2028-11-11",
    "end": "2028-11-19",
    "location": "Tapalpa - Jalisco, MEX",
-   "country": "MEX",
+   "country": "MX",
    "category": "Cat1",
    "type": null,
    "sources": [
