@@ -1,29 +1,5 @@
 [
  {
-  "id": "civl:19421",
-  "source": "CIVL",
-  "name": "5th Stage of the 2026 Santa Catarina / Paranaense Championship - Tangará SC",
-  "start": "2026-11-28",
-  "end": "2026-11-29",
-  "location": "Morro Agudo, Tangará, BRA",
-  "country": "BR",
-  "category": "Cat2",
-  "type": null,
-  "url": "https://civlcomps.org/event/santa-catarina-championship-tangara-sc"
- },
- {
-  "id": "civl:20067",
-  "source": "CIVL",
-  "name": "III Etapa do Campeonato Gaúcho de Parapente",
-  "start": "2026-11-28",
-  "end": "2026-11-29",
-  "location": "Encantado, BRA",
-  "country": "BR",
-  "category": "Cat2",
-  "type": null,
-  "url": "https://civlcomps.org/event/iii-etapa-do-campeonato-gaucho-de-parapente"
- },
- {
   "id": "civl:19539",
   "source": "CIVL",
   "name": "IV OPEN Tenerife XPO 2026",

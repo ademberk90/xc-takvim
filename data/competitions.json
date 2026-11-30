@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-11-28T19:56:07.781Z",
+ "generatedAt": "2026-11-30T15:39:24.078Z",
  "sources": {
   "civl": {
    "ok": true,
-   "count": 52
+   "count": 50
   },
   "airtribune": {
    "ok": true,
-   "count": 24
+   "count": 22
   },
   "pwca": {
    "ok": true,
@@ -15,68 +15,6 @@
   }
  },
  "competitions": [
-  {
-   "id": "at:2786",
-   "ids": [
-    "at:2786"
-   ],
-   "name": "FM Punjab Cup Pakistan 26",
-   "start": "2026-11-25",
-   "end": "2026-11-29",
-   "location": "Punjab Chakral, Pakistan",
-   "country": "PK",
-   "category": "NoCat",
-   "type": null,
-   "sources": [
-    {
-     "name": "AirTribune",
-     "url": "https://airtribune.com/fm-punjab-cup-pakistan-26/"
-    }
-   ]
-  },
-  {
-   "id": "civl:19421",
-   "ids": [
-    "civl:19421"
-   ],
-   "name": "5th Stage of the 2026 Santa Catarina / Paranaense Championship - Tangará SC",
-   "start": "2026-11-28",
-   "end": "2026-11-29",
-   "location": "Morro Agudo, Tangará, BRA",
-   "country": "BR",
-   "category": "Cat2",
-   "type": null,
-   "sources": [
-    {
-     "name": "CIVL",
-     "url": "https://civlcomps.org/event/santa-catarina-championship-tangara-sc"
-    }
-   ]
-  },
-  {
-   "id": "civl:20067",
-   "ids": [
-    "civl:20067",
-    "at:2780"
-   ],
-   "name": "III Etapa do Campeonato Gaúcho de Parapente",
-   "start": "2026-11-28",
-   "end": "2026-11-29",
-   "location": "Encantado, BRA",
-   "country": "BR",
-   "category": "Cat2",
-   "type": null,
-   "sources": [
-    {
-     "name": "CIVL",
-     "url": "https://civlcomps.org/event/iii-etapa-do-campeonato-gaucho-de-parapente"
-    },
-    {
-     "name": "AirTribune",
-     "url": "https://airtribune.com/rs-paragliding-championship-encantado/"
-    }
-   ]
-  },
   {
    "id": "civl:19539",
    "ids": [

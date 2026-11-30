@@ -1,29 +1,5 @@
 [
  {
-  "id": "at:2780",
-  "source": "AirTribune",
-  "name": "RS Paragliding Championship Encantado",
-  "start": "2026-11-28",
-  "end": "2026-11-29",
-  "location": "Encantado, Brazil",
-  "country": "BR",
-  "category": "Cat2",
-  "type": null,
-  "url": "https://airtribune.com/rs-paragliding-championship-encantado/"
- },
- {
-  "id": "at:2786",
-  "source": "AirTribune",
-  "name": "FM Punjab Cup Pakistan 26",
-  "start": "2026-11-25",
-  "end": "2026-11-29",
-  "location": "Punjab Chakral, Pakistan",
-  "country": "PK",
-  "category": "NoCat",
-  "type": null,
-  "url": "https://airtribune.com/fm-punjab-cup-pakistan-26/"
- },
- {
   "id": "at:2775",
   "source": "AirTribune",
   "name": "RS Paragliding Championship Final Sapiranga",
