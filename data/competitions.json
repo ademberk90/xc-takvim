@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-11-30T15:39:24.078Z",
+ "generatedAt": "2026-12-01T22:46:17.474Z",
  "sources": {
   "civl": {
    "ok": true,
-   "count": 50
+   "count": 52
   },
   "airtribune": {
    "ok": true,
-   "count": 22
+   "count": 24
   },
   "pwca": {
    "ok": true,
@@ -317,18 +317,23 @@
    ]
   },
   {
-   "id": "pwca:2026-pwca-asian-tour-india-panchgani-2027-season-2026",
+   "id": "civl:20152",
    "ids": [
+    "civl:20152",
     "pwca:2026-pwca-asian-tour-india-panchgani-2027-season-2026"
    ],
-   "name": "PWCA Asian Tour India Panchgani 2027 - Season 2026",
+   "name": "Paragliding World Cup Asian Tour India Panchgani 2027 (2026 Season)",
    "start": "2027-02-06",
    "end": "2027-02-12",
-   "location": "India, Panchgani",
+   "location": "Panchgani , IND",
    "country": "IN",
-   "category": "Cat2",
+   "category": "NoCat",
    "type": "PWC",
    "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/paragliding-world-cup-asian-tour-india-panchgani-2027-2026-s2"
+    },
     {
      "name": "PWCA",
      "url": "https://pwca.org/events/2026-pwca-asian-tour-india-panchgani-2027-season-2026"
@@ -665,6 +670,25 @@
    ]
   },
   {
+   "id": "civl:20135",
+   "ids": [
+    "civl:20135"
+   ],
+   "name": "Mosel Trophy 2027",
+   "start": "2027-05-06",
+   "end": "2027-05-09",
+   "location": "Veldenz, GER",
+   "country": "DE",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/mosel-trophy-2027"
+    }
+   ]
+  },
+  {
    "id": "civl:20033",
    "ids": [
     "civl:20033"
@@ -817,6 +841,25 @@
    ]
   },
   {
+   "id": "at:2793",
+   "ids": [
+    "at:2793"
+   ],
+   "name": "Ozone Chelan Open 2027",
+   "start": "2027-06-13",
+   "end": "2027-06-18",
+   "location": "",
+   "country": "",
+   "category": "Cat2",
+   "type": null,
+   "sources": [
+    {
+     "name": "AirTribune",
+     "url": "https://airtribune.com/ozone-chelan-open-2027/"
+    }
+   ]
+  },
+  {
    "id": "pwca:2027-paragliding-world-cup-spain-pedro-bernardo-2027",
    "ids": [
     "pwca:2027-paragliding-world-cup-spain-pedro-bernardo-2027"
@@ -851,6 +894,25 @@
     {
      "name": "AirTribune",
      "url": "https://airtribune.com/srs-2027-2/"
+    }
+   ]
+  },
+  {
+   "id": "at:2792",
+   "ids": [
+    "at:2792"
+   ],
+   "name": "US Open of Paragliding 2027",
+   "start": "2027-06-20",
+   "end": "2027-06-26",
+   "location": "Chelan , United States",
+   "country": "US",
+   "category": "Cat2",
+   "type": null,
+   "sources": [
+    {
+     "name": "AirTribune",
+     "url": "https://airtribune.com/us-open-paragliding-2027/"
     }
    ]
   },

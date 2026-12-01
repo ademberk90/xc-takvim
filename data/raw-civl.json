@@ -144,6 +144,18 @@
   "url": "https://civlcomps.org/event/copa-de-las-americas-roldanillo-2027"
  },
  {
+  "id": "civl:20152",
+  "source": "CIVL",
+  "name": "Paragliding World Cup Asian Tour India Panchgani 2027 (2026 Season)",
+  "start": "2027-02-06",
+  "end": "2027-02-12",
+  "location": "Panchgani , IND",
+  "country": "IN",
+  "category": "NoCat",
+  "type": "PWC",
+  "url": "https://civlcomps.org/event/paragliding-world-cup-asian-tour-india-panchgani-2027-2026-s2"
+ },
+ {
   "id": "civl:19939",
   "source": "CIVL",
   "name": "2nd CUP DEDALO´S - PIEDECHINCHE 2027",
@@ -250,6 +262,18 @@
   "category": "Cat2",
   "type": "PrePWC",
   "url": "https://civlcomps.org/event/test-event-of-the-3rd-fai-junior-world-paragliding-champions"
+ },
+ {
+  "id": "civl:20135",
+  "source": "CIVL",
+  "name": "Mosel Trophy 2027",
+  "start": "2027-05-06",
+  "end": "2027-05-09",
+  "location": "Veldenz, GER",
+  "country": "DE",
+  "category": "NoCat",
+  "type": null,
+  "url": "https://civlcomps.org/event/mosel-trophy-2027"
  },
  {
   "id": "civl:20033",

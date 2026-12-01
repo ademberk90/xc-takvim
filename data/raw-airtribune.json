@@ -84,18 +84,6 @@
   "url": "https://airtribune.com/copadelasamericas2027/"
  },
  {
-  "id": "at:2756",
-  "source": "AirTribune",
-  "name": "2nd Copa Dedalo´s - Piedechinche 2027 powered By Sup Air",
-  "start": "2027-02-13",
-  "end": "2027-02-19",
-  "location": "Palmira, Colombia",
-  "country": "CO",
-  "category": "Cat2",
-  "type": null,
-  "url": "https://airtribune.com/2nd-copa-dedalos-piedechinche-2027-powered-sup-air/"
- },
- {
   "id": "at:2749",
   "source": "AirTribune",
   "name": "Bright Open 2027",
@@ -106,6 +94,18 @@
   "category": "Cat2",
   "type": null,
   "url": "https://airtribune.com/bright-open-2027/"
+ },
+ {
+  "id": "at:2756",
+  "source": "AirTribune",
+  "name": "2nd Copa Dedalo´s - Piedechinche 2027 powered By Sup Air",
+  "start": "2027-02-13",
+  "end": "2027-02-19",
+  "location": "Palmira, Colombia",
+  "country": "CO",
+  "category": "Cat2",
+  "type": null,
+  "url": "https://airtribune.com/2nd-copa-dedalos-piedechinche-2027-powered-sup-air/"
  },
  {
   "id": "at:2757",
@@ -204,6 +204,18 @@
   "url": "https://airtribune.com/no2027/"
  },
  {
+  "id": "at:2793",
+  "source": "AirTribune",
+  "name": "Ozone Chelan Open 2027",
+  "start": "2027-06-13",
+  "end": "2027-06-18",
+  "location": "",
+  "country": "",
+  "category": "Cat2",
+  "type": null,
+  "url": "https://airtribune.com/ozone-chelan-open-2027/"
+ },
+ {
   "id": "at:2781",
   "source": "AirTribune",
   "name": "SRS France, Montclar 2027",
@@ -214,6 +226,18 @@
   "category": "Cat2",
   "type": null,
   "url": "https://airtribune.com/srs-2027-2/"
+ },
+ {
+  "id": "at:2792",
+  "source": "AirTribune",
+  "name": "US Open of Paragliding 2027",
+  "start": "2027-06-20",
+  "end": "2027-06-26",
+  "location": "Chelan , United States",
+  "country": "US",
+  "category": "Cat2",
+  "type": null,
+  "url": "https://airtribune.com/us-open-paragliding-2027/"
  },
  {
   "id": "at:2788",
