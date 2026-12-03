@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T22:46:17.474Z",
+ "generatedAt": "2026-12-03T03:57:13.167Z",
  "sources": {
   "civl": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "airtribune": {
    "ok": true,
-   "count": 24
+   "count": 25
   },
   "pwca": {
    "ok": true,
@@ -803,6 +803,25 @@
    ]
   },
   {
+   "id": "at:2790",
+   "ids": [
+    "at:2790"
+   ],
+   "name": "7th British & Irish Sports Trophy",
+   "start": "2027-06-12",
+   "end": "2027-06-18",
+   "location": "Gabrje, Tolmin, Slovenia",
+   "country": "SI",
+   "category": "Cat2",
+   "type": null,
+   "sources": [
+    {
+     "name": "AirTribune",
+     "url": "https://airtribune.com/bst2027/"
+    }
+   ]
+  },
+  {
    "id": "civl:19921",
    "ids": [
     "civl:19921"
@@ -1016,7 +1035,7 @@
    "ids": [
     "pwca:2027-paragliding-world-cup-france-targasonne-2027"
    ],
-   "name": "Paragliding World Cup France, Targasonne, 2027",
+   "name": "Paragliding World Cup France, Targasonne, 2027 - CANCELED",
    "start": "2027-07-03",
    "end": "2027-07-10",
    "location": "France, Targasonne",

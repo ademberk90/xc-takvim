@@ -204,6 +204,18 @@
   "url": "https://airtribune.com/no2027/"
  },
  {
+  "id": "at:2790",
+  "source": "AirTribune",
+  "name": "7th British & Irish Sports Trophy",
+  "start": "2027-06-12",
+  "end": "2027-06-18",
+  "location": "Gabrje, Tolmin, Slovenia",
+  "country": "SI",
+  "category": "Cat2",
+  "type": null,
+  "url": "https://airtribune.com/bst2027/"
+ },
+ {
   "id": "at:2793",
   "source": "AirTribune",
   "name": "Ozone Chelan Open 2027",
