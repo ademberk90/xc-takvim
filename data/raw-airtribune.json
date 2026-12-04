@@ -192,6 +192,18 @@
   "url": "https://airtribune.com/glencoe-scottish-national-2027/"
  },
  {
+  "id": "at:2795",
+  "source": "AirTribune",
+  "name": "Mosel Trophy 2027",
+  "start": "2027-05-06",
+  "end": "2027-05-09",
+  "location": "Veldenz, Germany",
+  "country": "DE",
+  "category": "Cat2",
+  "type": null,
+  "url": "https://airtribune.com/mosel-trophy-2027/"
+ },
+ {
   "id": "at:2777",
   "source": "AirTribune",
   "name": "11th Naviter Open 2027",
@@ -228,18 +240,6 @@
   "url": "https://airtribune.com/ozone-chelan-open-2027/"
  },
  {
-  "id": "at:2781",
-  "source": "AirTribune",
-  "name": "SRS France, Montclar 2027",
-  "start": "2027-06-20",
-  "end": "2027-06-27",
-  "location": "Montclar, France",
-  "country": "FR",
-  "category": "Cat2",
-  "type": null,
-  "url": "https://airtribune.com/srs-2027-2/"
- },
- {
   "id": "at:2792",
   "source": "AirTribune",
   "name": "US Open of Paragliding 2027",
@@ -250,6 +250,18 @@
   "category": "Cat2",
   "type": null,
   "url": "https://airtribune.com/us-open-paragliding-2027/"
+ },
+ {
+  "id": "at:2781",
+  "source": "AirTribune",
+  "name": "SRS France, Montclar 2027",
+  "start": "2027-06-20",
+  "end": "2027-06-27",
+  "location": "Montclar, France",
+  "country": "FR",
+  "category": "Cat2",
+  "type": null,
+  "url": "https://airtribune.com/srs-2027-2/"
  },
  {
   "id": "at:2788",
@@ -274,6 +286,18 @@
   "category": "Cat2",
   "type": null,
   "url": "https://airtribune.com/srs-2027-wsf/"
+ },
+ {
+  "id": "at:2794",
+  "source": "AirTribune",
+  "name": "Palz-Alsace-Open 2027",
+  "start": "2027-07-28",
+  "end": "2027-08-01",
+  "location": "Fellering, France",
+  "country": "FR",
+  "category": "NoCat",
+  "type": null,
+  "url": "https://airtribune.com/pao2027/"
  },
  {
   "id": "at:2782",

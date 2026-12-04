@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T03:57:13.167Z",
+ "generatedAt": "2026-12-04T05:19:53.243Z",
  "sources": {
   "civl": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "airtribune": {
    "ok": true,
-   "count": 25
+   "count": 27
   },
   "pwca": {
    "ok": true,
@@ -672,7 +672,8 @@
   {
    "id": "civl:20135",
    "ids": [
-    "civl:20135"
+    "civl:20135",
+    "at:2795"
    ],
    "name": "Mosel Trophy 2027",
    "start": "2027-05-06",
@@ -685,6 +686,10 @@
     {
      "name": "CIVL",
      "url": "https://civlcomps.org/event/mosel-trophy-2027"
+    },
+    {
+     "name": "AirTribune",
+     "url": "https://airtribune.com/mosel-trophy-2027/"
     }
    ]
   },
@@ -1122,6 +1127,25 @@
     {
      "name": "CIVL",
      "url": "https://civlcomps.org/event/pg-worlds-2027"
+    }
+   ]
+  },
+  {
+   "id": "at:2794",
+   "ids": [
+    "at:2794"
+   ],
+   "name": "Palz-Alsace-Open 2027",
+   "start": "2027-07-28",
+   "end": "2027-08-01",
+   "location": "Fellering, France",
+   "country": "FR",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "AirTribune",
+     "url": "https://airtribune.com/pao2027/"
     }
    ]
   },
