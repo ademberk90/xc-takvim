@@ -480,6 +480,18 @@
   "url": "https://civlcomps.org/event/gin-performance-2027"
  },
  {
+  "id": "civl:20154",
+  "source": "CIVL",
+  "name": "DHV Newcomer- and Ladies-Challenge & 51. Hessenmeisterschaft",
+  "start": "2027-08-21",
+  "end": "2027-08-24",
+  "location": "Fliegercamp Greifenburg, AUT",
+  "country": "AT",
+  "category": "NoCat",
+  "type": null,
+  "url": "https://civlcomps.org/event/dhv-newcomer-and-ladies-challenge-51-hessenmeisterschaft"
+ },
+ {
   "id": "civl:20061",
   "source": "CIVL",
   "name": "Nordic Paragliding Open Yelmo 2027",

@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-04T05:19:53.243Z",
+ "generatedAt": "2026-12-05T13:27:39.419Z",
  "sources": {
   "civl": {
    "ok": true,
-   "count": 52
+   "count": 53
   },
   "airtribune": {
    "ok": true,
-   "count": 27
+   "count": 28
   },
   "pwca": {
    "ok": true,
@@ -651,6 +651,25 @@
    ]
   },
   {
+   "id": "at:2787",
+   "ids": [
+    "at:2787"
+   ],
+   "name": "NRW CUP 4.0 Sauerland 2027",
+   "start": "2027-05-01",
+   "end": "2027-05-04",
+   "location": "Germany",
+   "country": "DE",
+   "category": "Cat2",
+   "type": null,
+   "sources": [
+    {
+     "name": "AirTribune",
+     "url": "https://airtribune.com/nrw-cup-4-sauerland-2027/"
+    }
+   ]
+  },
+  {
    "id": "pwca:2026-16th-paragliding-world-cup-superfinal-2026-switzerland-grindelwald-interlaken",
    "ids": [
     "pwca:2026-16th-paragliding-world-cup-superfinal-2026-switzerland-grindelwald-interlaken"
@@ -1203,6 +1222,25 @@
     {
      "name": "CIVL",
      "url": "https://civlcomps.org/event/gin-performance-2027"
+    }
+   ]
+  },
+  {
+   "id": "civl:20154",
+   "ids": [
+    "civl:20154"
+   ],
+   "name": "DHV Newcomer- and Ladies-Challenge & 51. Hessenmeisterschaft",
+   "start": "2027-08-21",
+   "end": "2027-08-24",
+   "location": "Fliegercamp Greifenburg, AUT",
+   "country": "AT",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/dhv-newcomer-and-ladies-challenge-51-hessenmeisterschaft"
     }
    ]
   },

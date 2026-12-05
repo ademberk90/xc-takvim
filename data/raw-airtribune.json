@@ -84,18 +84,6 @@
   "url": "https://airtribune.com/copadelasamericas2027/"
  },
  {
-  "id": "at:2749",
-  "source": "AirTribune",
-  "name": "Bright Open 2027",
-  "start": "2027-02-13",
-  "end": "2027-02-19",
-  "location": "Bright, Australia",
-  "country": "AU",
-  "category": "Cat2",
-  "type": null,
-  "url": "https://airtribune.com/bright-open-2027/"
- },
- {
   "id": "at:2756",
   "source": "AirTribune",
   "name": "2nd Copa Dedalo´s - Piedechinche 2027 powered By Sup Air",
@@ -106,6 +94,18 @@
   "category": "Cat2",
   "type": null,
   "url": "https://airtribune.com/2nd-copa-dedalos-piedechinche-2027-powered-sup-air/"
+ },
+ {
+  "id": "at:2749",
+  "source": "AirTribune",
+  "name": "Bright Open 2027",
+  "start": "2027-02-13",
+  "end": "2027-02-19",
+  "location": "Bright, Australia",
+  "country": "AU",
+  "category": "Cat2",
+  "type": null,
+  "url": "https://airtribune.com/bright-open-2027/"
  },
  {
   "id": "at:2757",
@@ -190,6 +190,18 @@
   "category": "NoCat",
   "type": null,
   "url": "https://airtribune.com/glencoe-scottish-national-2027/"
+ },
+ {
+  "id": "at:2787",
+  "source": "AirTribune",
+  "name": "NRW CUP 4.0 Sauerland 2027",
+  "start": "2027-05-01",
+  "end": "2027-05-04",
+  "location": "Germany",
+  "country": "DE",
+  "category": "Cat2",
+  "type": null,
+  "url": "https://airtribune.com/nrw-cup-4-sauerland-2027/"
  },
  {
   "id": "at:2795",
