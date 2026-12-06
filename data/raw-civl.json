@@ -480,6 +480,18 @@
   "url": "https://civlcomps.org/event/gin-performance-2027"
  },
  {
+  "id": "civl:20159",
+  "source": "CIVL",
+  "name": "Desant na Drvar 2027",
+  "start": "2027-08-15",
+  "end": "2027-08-21",
+  "location": "Drvar, BIH",
+  "country": "BA",
+  "category": "NoCat",
+  "type": null,
+  "url": "https://civlcomps.org/event/desant-na-drvar-2027"
+ },
+ {
   "id": "civl:20154",
   "source": "CIVL",
   "name": "DHV Newcomer- and Ladies-Challenge & 51. Hessenmeisterschaft",

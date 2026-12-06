@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-05T13:27:39.419Z",
+ "generatedAt": "2026-12-06T13:38:02.306Z",
  "sources": {
   "civl": {
    "ok": true,
-   "count": 53
+   "count": 54
   },
   "airtribune": {
    "ok": true,
@@ -1203,6 +1203,25 @@
     {
      "name": "CIVL",
      "url": "https://civlcomps.org/event/german-flatlands-paragliding-2027"
+    }
+   ]
+  },
+  {
+   "id": "civl:20159",
+   "ids": [
+    "civl:20159"
+   ],
+   "name": "Desant na Drvar 2027",
+   "start": "2027-08-15",
+   "end": "2027-08-21",
+   "location": "Drvar, BIH",
+   "country": "BA",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/desant-na-drvar-2027"
     }
    ]
   },
