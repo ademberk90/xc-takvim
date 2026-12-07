@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-06T13:38:02.306Z",
+ "generatedAt": "2026-12-07T15:36:49.653Z",
  "sources": {
   "civl": {
    "ok": true,
-   "count": 54
+   "count": 63
   },
   "airtribune": {
    "ok": true,
@@ -613,6 +613,25 @@
    ]
   },
   {
+   "id": "civl:20139",
+   "ids": [
+    "civl:20139"
+   ],
+   "name": "Latvian XC cup 2027 (1st stage from 6 stages)",
+   "start": "2027-04-24",
+   "end": "2027-04-25",
+   "location": "Krustpils Lidlauks, LAT",
+   "country": "LV",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/latvian-xc-cup-2027-1st-stage"
+    }
+   ]
+  },
+  {
    "id": "civl:19833",
    "ids": [
     "civl:19833"
@@ -713,6 +732,25 @@
    ]
   },
   {
+   "id": "civl:20140",
+   "ids": [
+    "civl:20140"
+   ],
+   "name": "Latvian XC cup 2027 (2nd stage from 6 stages)",
+   "start": "2027-05-08",
+   "end": "2027-05-09",
+   "location": "Krustpils Lidlauks, LAT",
+   "country": "LV",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/latvian-xc-cup-2027-2nd-stage"
+    }
+   ]
+  },
+  {
    "id": "civl:20033",
    "ids": [
     "civl:20033"
@@ -747,6 +785,44 @@
     {
      "name": "CIVL",
      "url": "https://civlcomps.org/event/level-up-open-2027"
+    }
+   ]
+  },
+  {
+   "id": "civl:20145",
+   "ids": [
+    "civl:20145"
+   ],
+   "name": "Latvian Open XC Cup 2027",
+   "start": "2027-05-26",
+   "end": "2027-05-30",
+   "location": "Krustpils Lidlauks, LAT",
+   "country": "LV",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/latvian-open-xc-cup-2027"
+    }
+   ]
+  },
+  {
+   "id": "civl:20141",
+   "ids": [
+    "civl:20141"
+   ],
+   "name": "Latvian XC cup 2027 (3rd stage from 6 stages)",
+   "start": "2027-05-29",
+   "end": "2027-05-30",
+   "location": "Krustpils Lidlauks, LAT",
+   "country": "LV",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/latvian-xc-cup-2027-3rd-stage"
     }
    ]
   },
@@ -842,6 +918,25 @@
     {
      "name": "AirTribune",
      "url": "https://airtribune.com/bst2027/"
+    }
+   ]
+  },
+  {
+   "id": "civl:20143",
+   "ids": [
+    "civl:20143"
+   ],
+   "name": "Latvian XC cup 2027 (4th stage from 6 stages)",
+   "start": "2027-06-12",
+   "end": "2027-06-13",
+   "location": "Krustpils Lidlauks, LAT",
+   "country": "LV",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/latvian-xc-cup-2027-4th-stage"
     }
    ]
   },
@@ -1055,6 +1150,25 @@
    ]
   },
   {
+   "id": "civl:20142",
+   "ids": [
+    "civl:20142"
+   ],
+   "name": "Latvian XC cup 2027 (5th stage from 6 stages)",
+   "start": "2027-07-03",
+   "end": "2027-07-04",
+   "location": "Krustpils Lidlauks, LAT",
+   "country": "LV",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/latvian-xc-cup-2027-5th-stage"
+    }
+   ]
+  },
+  {
    "id": "pwca:2027-paragliding-world-cup-france-targasonne-2027",
    "ids": [
     "pwca:2027-paragliding-world-cup-france-targasonne-2027"
@@ -1127,6 +1241,25 @@
     {
      "name": "AirTribune",
      "url": "https://airtribune.com/srs-2027-wsf/"
+    }
+   ]
+  },
+  {
+   "id": "civl:20144",
+   "ids": [
+    "civl:20144"
+   ],
+   "name": "Latvian XC cup 2027 (6th stage from 6 stages)",
+   "start": "2027-07-24",
+   "end": "2027-07-25",
+   "location": "Krustpils Lidlauks, LAT",
+   "country": "LV",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/latvian-xc-cup-2027-6th-stage"
     }
    ]
   },
@@ -1321,6 +1454,25 @@
    ]
   },
   {
+   "id": "civl:20146",
+   "ids": [
+    "civl:20146"
+   ],
+   "name": "Prezidenta Kauss 2027",
+   "start": "2027-08-28",
+   "end": "2027-08-29",
+   "location": "Krustpils Lidlauks, LAT",
+   "country": "LV",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/prezidenta-kauss-2027"
+    }
+   ]
+  },
+  {
    "id": "civl:20094",
    "ids": [
     "civl:20094"
@@ -1393,6 +1545,25 @@
     {
      "name": "CIVL",
      "url": "https://civlcomps.org/event/niviuk-red-rocks-wide-open-srs-Pre-PWC-2027"
+    }
+   ]
+  },
+  {
+   "id": "civl:20147",
+   "ids": [
+    "civl:20147"
+   ],
+   "name": "X-Jurkalne 2027",
+   "start": "2027-10-01",
+   "end": "2027-10-02",
+   "location": "Jurkalne, LAT",
+   "country": "LV",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/x-jurkalne-2027"
     }
    ]
   },

@@ -252,6 +252,18 @@
   "url": "https://civlcomps.org/event/dobrca-open-2027"
  },
  {
+  "id": "civl:20139",
+  "source": "CIVL",
+  "name": "Latvian XC cup 2027 (1st stage from 6 stages)",
+  "start": "2027-04-24",
+  "end": "2027-04-25",
+  "location": "Krustpils Lidlauks, LAT",
+  "country": "LV",
+  "category": "NoCat",
+  "type": null,
+  "url": "https://civlcomps.org/event/latvian-xc-cup-2027-1st-stage"
+ },
+ {
   "id": "civl:19833",
   "source": "CIVL",
   "name": "Test event of the 3rd FAI Junior World Paragliding Championships OPEN Jaén Paraíso Interior Pre-PWC",
@@ -276,6 +288,18 @@
   "url": "https://civlcomps.org/event/mosel-trophy-2027"
  },
  {
+  "id": "civl:20140",
+  "source": "CIVL",
+  "name": "Latvian XC cup 2027 (2nd stage from 6 stages)",
+  "start": "2027-05-08",
+  "end": "2027-05-09",
+  "location": "Krustpils Lidlauks, LAT",
+  "country": "LV",
+  "category": "NoCat",
+  "type": null,
+  "url": "https://civlcomps.org/event/latvian-xc-cup-2027-2nd-stage"
+ },
+ {
   "id": "civl:20033",
   "source": "CIVL",
   "name": "Liga Nacional Boi 2027",
@@ -298,6 +322,30 @@
   "category": "NoCat",
   "type": null,
   "url": "https://civlcomps.org/event/level-up-open-2027"
+ },
+ {
+  "id": "civl:20145",
+  "source": "CIVL",
+  "name": "Latvian Open XC Cup 2027",
+  "start": "2027-05-26",
+  "end": "2027-05-30",
+  "location": "Krustpils Lidlauks, LAT",
+  "country": "LV",
+  "category": "NoCat",
+  "type": null,
+  "url": "https://civlcomps.org/event/latvian-open-xc-cup-2027"
+ },
+ {
+  "id": "civl:20141",
+  "source": "CIVL",
+  "name": "Latvian XC cup 2027 (3rd stage from 6 stages)",
+  "start": "2027-05-29",
+  "end": "2027-05-30",
+  "location": "Krustpils Lidlauks, LAT",
+  "country": "LV",
+  "category": "NoCat",
+  "type": null,
+  "url": "https://civlcomps.org/event/latvian-xc-cup-2027-3rd-stage"
  },
  {
   "id": "civl:20032",
@@ -334,6 +382,18 @@
   "category": "NoCat",
   "type": null,
   "url": "https://civlcomps.org/event/test-event-of-4th-fai-asian-oceanic-paragliding-championship"
+ },
+ {
+  "id": "civl:20143",
+  "source": "CIVL",
+  "name": "Latvian XC cup 2027 (4th stage from 6 stages)",
+  "start": "2027-06-12",
+  "end": "2027-06-13",
+  "location": "Krustpils Lidlauks, LAT",
+  "country": "LV",
+  "category": "NoCat",
+  "type": null,
+  "url": "https://civlcomps.org/event/latvian-xc-cup-2027-4th-stage"
  },
  {
   "id": "civl:20034",
@@ -396,6 +456,18 @@
   "url": "https://civlcomps.org/event/10a-copa-open-verano-roldanillo-fai-2"
  },
  {
+  "id": "civl:20142",
+  "source": "CIVL",
+  "name": "Latvian XC cup 2027 (5th stage from 6 stages)",
+  "start": "2027-07-03",
+  "end": "2027-07-04",
+  "location": "Krustpils Lidlauks, LAT",
+  "country": "LV",
+  "category": "NoCat",
+  "type": null,
+  "url": "https://civlcomps.org/event/latvian-xc-cup-2027-5th-stage"
+ },
+ {
   "id": "civl:20035",
   "source": "CIVL",
   "name": "Campeonato de España de Parapente Pitolero 2027",
@@ -430,6 +502,18 @@
   "category": "Cat2",
   "type": null,
   "url": "https://civlcomps.org/event/test-pg-euro-2028"
+ },
+ {
+  "id": "civl:20144",
+  "source": "CIVL",
+  "name": "Latvian XC cup 2027 (6th stage from 6 stages)",
+  "start": "2027-07-24",
+  "end": "2027-07-25",
+  "location": "Krustpils Lidlauks, LAT",
+  "country": "LV",
+  "category": "NoCat",
+  "type": null,
+  "url": "https://civlcomps.org/event/latvian-xc-cup-2027-6th-stage"
  },
  {
   "id": "civl:19151",
@@ -504,6 +588,18 @@
   "url": "https://civlcomps.org/event/dhv-newcomer-and-ladies-challenge-51-hessenmeisterschaft"
  },
  {
+  "id": "civl:20146",
+  "source": "CIVL",
+  "name": "Prezidenta Kauss 2027",
+  "start": "2027-08-28",
+  "end": "2027-08-29",
+  "location": "Krustpils Lidlauks, LAT",
+  "country": "LV",
+  "category": "NoCat",
+  "type": null,
+  "url": "https://civlcomps.org/event/prezidenta-kauss-2027"
+ },
+ {
   "id": "civl:20061",
   "source": "CIVL",
   "name": "Nordic Paragliding Open Yelmo 2027",
@@ -550,6 +646,18 @@
   "category": "NoCat",
   "type": "PrePWC",
   "url": "https://civlcomps.org/event/niviuk-red-rocks-wide-open-srs-Pre-PWC-2027"
+ },
+ {
+  "id": "civl:20147",
+  "source": "CIVL",
+  "name": "X-Jurkalne 2027",
+  "start": "2027-10-01",
+  "end": "2027-10-02",
+  "location": "Jurkalne, LAT",
+  "country": "LV",
+  "category": "NoCat",
+  "type": null,
+  "url": "https://civlcomps.org/event/x-jurkalne-2027"
  },
  {
   "id": "civl:20060",
