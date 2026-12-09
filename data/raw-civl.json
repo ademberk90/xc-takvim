@@ -1,17 +1,5 @@
 [
  {
-  "id": "civl:19539",
-  "source": "CIVL",
-  "name": "IV OPEN Tenerife XPO 2026",
-  "start": "2026-12-04",
-  "end": "2026-12-08",
-  "location": "Adeje, ESP",
-  "country": "ES",
-  "category": "Cat2",
-  "type": null,
-  "url": "https://civlcomps.org/event/Pre-Pwc-tenerife-xpo-2026"
- },
- {
   "id": "civl:19869",
   "source": "CIVL",
   "name": "AFA Asian XC League 2026, Thailand - Grand Final",
@@ -247,7 +235,7 @@
   "end": "2027-04-18",
   "location": "Begunje Na Gorenjskem, SLO",
   "country": "SI",
-  "category": "NoCat",
+  "category": "Cat2",
   "type": null,
   "url": "https://civlcomps.org/event/dobrca-open-2027"
  },
@@ -334,6 +322,18 @@
   "category": "NoCat",
   "type": null,
   "url": "https://civlcomps.org/event/latvian-open-xc-cup-2027"
+ },
+ {
+  "id": "civl:20162",
+  "source": "CIVL",
+  "name": "Campeonato Paulista de Parapente - Sto Antonio Alegria",
+  "start": "2027-05-27",
+  "end": "2027-05-30",
+  "location": "Santo Antônio Da Alegria, BRA",
+  "country": "BR",
+  "category": "NoCat",
+  "type": null,
+  "url": "https://civlcomps.org/event/campeonato-paulista-de-parapente-sto-antonio-alegria"
  },
  {
   "id": "civl:20141",
@@ -622,6 +622,18 @@
   "category": "NoCat",
   "type": null,
   "url": "https://civlcomps.org/event/tribalj-open-2027"
+ },
+ {
+  "id": "civl:20163",
+  "source": "CIVL",
+  "name": "Campeonato Paulista de Parapente 2027 - Andradas",
+  "start": "2027-09-04",
+  "end": "2027-09-07",
+  "location": "ANDRADAS , BRA",
+  "country": "BR",
+  "category": "NoCat",
+  "type": null,
+  "url": "https://civlcomps.org/event/campeonato-paulista-de-parapente-2027-andradas"
  },
  {
   "id": "civl:20046",

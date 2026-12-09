@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-08T15:38:14.913Z",
+ "generatedAt": "2026-12-09T17:59:33.166Z",
  "sources": {
   "civl": {
    "ok": true,
-   "count": 63
+   "count": 64
   },
   "airtribune": {
    "ok": true,
@@ -15,30 +15,6 @@
   }
  },
  "competitions": [
-  {
-   "id": "civl:19539",
-   "ids": [
-    "civl:19539",
-    "pwca:2026-2026-spanish-pre-world-cup-tenerife"
-   ],
-   "name": "IV OPEN Tenerife XPO 2026",
-   "start": "2026-12-04",
-   "end": "2026-12-08",
-   "location": "Adeje, ESP",
-   "country": "ES",
-   "category": "Cat2",
-   "type": "PrePWC",
-   "sources": [
-    {
-     "name": "CIVL",
-     "url": "https://civlcomps.org/event/Pre-Pwc-tenerife-xpo-2026"
-    },
-    {
-     "name": "PWCA",
-     "url": "https://pwca.org/events/2026-2026-spanish-pre-world-cup-tenerife"
-    }
-   ]
-  },
   {
    "id": "civl:19869",
    "ids": [
@@ -584,7 +560,7 @@
    "end": "2027-04-18",
    "location": "Begunje Na Gorenjskem, SLO",
    "country": "SI",
-   "category": "NoCat",
+   "category": "Cat2",
    "type": null,
    "sources": [
     {
@@ -804,6 +780,25 @@
     {
      "name": "CIVL",
      "url": "https://civlcomps.org/event/latvian-open-xc-cup-2027"
+    }
+   ]
+  },
+  {
+   "id": "civl:20162",
+   "ids": [
+    "civl:20162"
+   ],
+   "name": "Campeonato Paulista de Parapente - Sto Antonio Alegria",
+   "start": "2027-05-27",
+   "end": "2027-05-30",
+   "location": "Santo Antônio Da Alegria, BRA",
+   "country": "BR",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/campeonato-paulista-de-parapente-sto-antonio-alegria"
     }
    ]
   },
@@ -1488,6 +1483,25 @@
     {
      "name": "CIVL",
      "url": "https://civlcomps.org/event/tribalj-open-2027"
+    }
+   ]
+  },
+  {
+   "id": "civl:20163",
+   "ids": [
+    "civl:20163"
+   ],
+   "name": "Campeonato Paulista de Parapente 2027 - Andradas",
+   "start": "2027-09-04",
+   "end": "2027-09-07",
+   "location": "ANDRADAS , BRA",
+   "country": "BR",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/campeonato-paulista-de-parapente-2027-andradas"
     }
    ]
   },
