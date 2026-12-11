@@ -216,6 +216,18 @@
   "url": "https://airtribune.com/mosel-trophy-2027/"
  },
  {
+  "id": "at:2797",
+  "source": "AirTribune",
+  "name": "Rhön Open 2027",
+  "start": "2027-05-27",
+  "end": "2027-05-30",
+  "location": "Poppenhausen / Gersfeld, Germany",
+  "country": "DE",
+  "category": "Cat2",
+  "type": null,
+  "url": "https://airtribune.com/rhoen-open-2027/"
+ },
+ {
   "id": "at:2777",
   "source": "AirTribune",
   "name": "11th Naviter Open 2027",
@@ -245,23 +257,11 @@
   "name": "Ozone Chelan Open 2027",
   "start": "2027-06-13",
   "end": "2027-06-18",
-  "location": "",
-  "country": "",
-  "category": "Cat2",
-  "type": null,
-  "url": "https://airtribune.com/ozone-chelan-open-2027/"
- },
- {
-  "id": "at:2792",
-  "source": "AirTribune",
-  "name": "US Open of Paragliding 2027",
-  "start": "2027-06-20",
-  "end": "2027-06-26",
-  "location": "Chelan , United States",
+  "location": "United States",
   "country": "US",
   "category": "Cat2",
   "type": null,
-  "url": "https://airtribune.com/us-open-paragliding-2027/"
+  "url": "https://airtribune.com/ozone-chelan-open-2027/"
  },
  {
   "id": "at:2781",
@@ -274,6 +274,18 @@
   "category": "Cat2",
   "type": null,
   "url": "https://airtribune.com/srs-2027-2/"
+ },
+ {
+  "id": "at:2792",
+  "source": "AirTribune",
+  "name": "US Open of Paragliding 2027",
+  "start": "2027-06-20",
+  "end": "2027-06-26",
+  "location": "Chelan , United States",
+  "country": "US",
+  "category": "Cat2",
+  "type": null,
+  "url": "https://airtribune.com/us-open-paragliding-2027/"
  },
  {
   "id": "at:2788",
