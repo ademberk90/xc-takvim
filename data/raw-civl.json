@@ -24,6 +24,18 @@
   "url": "https://civlcomps.org/event/4%C2%AA-etapa-gaucho-de-parapente-2026-sapiranga-rs"
  },
  {
+  "id": "civl:19777",
+  "source": "CIVL",
+  "name": "Club Peñón Open 2026",
+  "start": "2026-12-13",
+  "end": "2026-12-19",
+  "location": "Valle De Bravo, MEX",
+  "country": "MX",
+  "category": "Cat2",
+  "type": null,
+  "url": "https://civlcomps.org/event/club-penon-open-2026"
+ },
+ {
   "id": "civl:20009",
   "source": "CIVL",
   "name": "Porterville Paragliding Open 2026, South Africa PWC",
@@ -34,18 +46,6 @@
   "category": "Cat2",
   "type": "PWC",
   "url": "https://civlcomps.org/event/porterville-paragliding-open-2026-south-africa-pwc"
- },
- {
-  "id": "civl:19777",
-  "source": "CIVL",
-  "name": "Club Peñón Open 2026",
-  "start": "2026-12-14",
-  "end": "2026-12-19",
-  "location": "Valle De Bravo, MEX",
-  "country": "MX",
-  "category": "Cat2",
-  "type": null,
-  "url": "https://civlcomps.org/event/club-penon-open-2026"
  },
  {
   "id": "civl:20093",

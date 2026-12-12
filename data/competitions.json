@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T20:59:54.662Z",
+ "generatedAt": "2026-12-12T19:46:04.352Z",
  "sources": {
   "civl": {
    "ok": true,
@@ -59,6 +59,25 @@
    ]
   },
   {
+   "id": "civl:19777",
+   "ids": [
+    "civl:19777"
+   ],
+   "name": "Club Peñón Open 2026",
+   "start": "2026-12-13",
+   "end": "2026-12-19",
+   "location": "Valle De Bravo, MEX",
+   "country": "MX",
+   "category": "Cat2",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/club-penon-open-2026"
+    }
+   ]
+  },
+  {
    "id": "civl:20009",
    "ids": [
     "civl:20009",
@@ -84,25 +103,6 @@
     {
      "name": "PWCA",
      "url": "https://pwca.org/events/2026-2026-south-african-pre-world-cup-porterville"
-    }
-   ]
-  },
-  {
-   "id": "civl:19777",
-   "ids": [
-    "civl:19777"
-   ],
-   "name": "Club Peñón Open 2026",
-   "start": "2026-12-14",
-   "end": "2026-12-19",
-   "location": "Valle De Bravo, MEX",
-   "country": "MX",
-   "category": "Cat2",
-   "type": null,
-   "sources": [
-    {
-     "name": "CIVL",
-     "url": "https://civlcomps.org/event/club-penon-open-2026"
     }
    ]
   },
