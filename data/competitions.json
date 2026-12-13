@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-12T19:46:04.352Z",
+ "generatedAt": "2026-12-13T19:12:34.411Z",
  "sources": {
   "civl": {
    "ok": true,
-   "count": 64
+   "count": 66
   },
   "airtribune": {
    "ok": true,
@@ -15,25 +15,6 @@
   }
  },
  "competitions": [
-  {
-   "id": "civl:19869",
-   "ids": [
-    "civl:19869"
-   ],
-   "name": "AFA Asian XC League 2026, Thailand - Grand Final",
-   "start": "2026-12-07",
-   "end": "2026-12-12",
-   "location": "Phu Thap Boek, Phetchabun, THA",
-   "country": "TH",
-   "category": "Cat2",
-   "type": null,
-   "sources": [
-    {
-     "name": "CIVL",
-     "url": "https://civlcomps.org/event/afa-asian-xc-league-2026-thailand-grand-final"
-    }
-   ]
-  },
   {
    "id": "civl:20096",
    "ids": [
@@ -179,6 +160,25 @@
     {
      "name": "CIVL",
      "url": "https://civlcomps.org/event/22th-monarca-paragliding-open-2027"
+    }
+   ]
+  },
+  {
+   "id": "civl:20168",
+   "ids": [
+    "civl:20168"
+   ],
+   "name": "1ª Etapa Camp. Gaucho de Parapente 2027 - Igrejinha",
+   "start": "2027-01-16",
+   "end": "2027-01-17",
+   "location": "Igrejinha, BRA",
+   "country": "BR",
+   "category": "Cat2",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/1%C2%AA-etapa-camp-gaucho-de-parapente-2027-igrejinha"
     }
    ]
   },
@@ -627,6 +627,30 @@
    ]
   },
   {
+   "id": "civl:20169",
+   "ids": [
+    "civl:20169",
+    "at:2787"
+   ],
+   "name": "4th NRW-CUP Sauerland 2027",
+   "start": "2027-05-01",
+   "end": "2027-05-04",
+   "location": "Winterberg-Elpe, GER",
+   "country": "DE",
+   "category": "Cat2",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/4th-nrw-cup-sauerland-2027"
+    },
+    {
+     "name": "AirTribune",
+     "url": "https://airtribune.com/nrw-cup-4-sauerland-2027/"
+    }
+   ]
+  },
+  {
    "id": "at:2778",
    "ids": [
     "at:2778"
@@ -642,25 +666,6 @@
     {
      "name": "AirTribune",
      "url": "https://airtribune.com/glencoe-scottish-national-2027/"
-    }
-   ]
-  },
-  {
-   "id": "at:2787",
-   "ids": [
-    "at:2787"
-   ],
-   "name": "NRW CUP 4.0 Sauerland 2027",
-   "start": "2027-05-01",
-   "end": "2027-05-04",
-   "location": "Germany",
-   "country": "DE",
-   "category": "Cat2",
-   "type": null,
-   "sources": [
-    {
-     "name": "AirTribune",
-     "url": "https://airtribune.com/nrw-cup-4-sauerland-2027/"
     }
    ]
   },
@@ -694,7 +699,7 @@
    "end": "2027-05-09",
    "location": "Veldenz, GER",
    "country": "DE",
-   "category": "NoCat",
+   "category": "Cat2",
    "type": null,
    "sources": [
     {
@@ -1255,6 +1260,25 @@
     {
      "name": "AirTribune",
      "url": "https://airtribune.com/srs-2027-wsf/"
+    }
+   ]
+  },
+  {
+   "id": "civl:19994",
+   "ids": [
+    "civl:19994"
+   ],
+   "name": "Flymaster XC Challenge 2027",
+   "start": "2027-07-17",
+   "end": "2027-07-23",
+   "location": "Laragne-Montéglin, FRA",
+   "country": "FR",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/flymaster-xc-challenge-2027"
     }
    ]
   },

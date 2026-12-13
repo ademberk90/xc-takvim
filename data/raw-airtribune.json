@@ -1,17 +1,5 @@
 [
  {
-  "id": "at:2775",
-  "source": "AirTribune",
-  "name": "RS Paragliding Championship Final Sapiranga",
-  "start": "2026-12-11",
-  "end": "2026-12-13",
-  "location": "Sapiranga, Brazil",
-  "country": "BR",
-  "category": "Cat2",
-  "type": null,
-  "url": "https://airtribune.com/rs-paragliding-championship-final-sapiranga/"
- },
- {
   "id": "at:2752",
   "source": "AirTribune",
   "name": "Porterville Paragliding Open 2026 South African Pre-PWC",
@@ -22,6 +10,18 @@
   "category": "Cat2",
   "type": "PrePWC",
   "url": "https://airtribune.com/porterville-open-2026/"
+ },
+ {
+  "id": "at:2775",
+  "source": "AirTribune",
+  "name": "RS Paragliding Championship Final Sapiranga",
+  "start": "2026-12-11",
+  "end": "2026-12-13",
+  "location": "Sapiranga, Brazil",
+  "country": "BR",
+  "category": "Cat2",
+  "type": null,
+  "url": "https://airtribune.com/rs-paragliding-championship-final-sapiranga/"
  },
  {
   "id": "at:2776",
@@ -264,18 +264,6 @@
   "url": "https://airtribune.com/ozone-chelan-open-2027/"
  },
  {
-  "id": "at:2781",
-  "source": "AirTribune",
-  "name": "SRS France, Montclar 2027",
-  "start": "2027-06-20",
-  "end": "2027-06-27",
-  "location": "Montclar, France",
-  "country": "FR",
-  "category": "Cat2",
-  "type": null,
-  "url": "https://airtribune.com/srs-2027-2/"
- },
- {
   "id": "at:2792",
   "source": "AirTribune",
   "name": "US Open of Paragliding 2027",
@@ -286,6 +274,18 @@
   "category": "Cat2",
   "type": null,
   "url": "https://airtribune.com/us-open-paragliding-2027/"
+ },
+ {
+  "id": "at:2781",
+  "source": "AirTribune",
+  "name": "SRS France, Montclar 2027",
+  "start": "2027-06-20",
+  "end": "2027-06-27",
+  "location": "Montclar, France",
+  "country": "FR",
+  "category": "Cat2",
+  "type": null,
+  "url": "https://airtribune.com/srs-2027-2/"
  },
  {
   "id": "at:2788",

@@ -1,17 +1,5 @@
 [
  {
-  "id": "civl:19869",
-  "source": "CIVL",
-  "name": "AFA Asian XC League 2026, Thailand - Grand Final",
-  "start": "2026-12-07",
-  "end": "2026-12-12",
-  "location": "Phu Thap Boek, Phetchabun, THA",
-  "country": "TH",
-  "category": "Cat2",
-  "type": null,
-  "url": "https://civlcomps.org/event/afa-asian-xc-league-2026-thailand-grand-final"
- },
- {
   "id": "civl:20096",
   "source": "CIVL",
   "name": "4ª Etapa Gaucho de Parapente 2026 - Sapiranga - RS",
@@ -82,6 +70,18 @@
   "category": "Cat2",
   "type": null,
   "url": "https://civlcomps.org/event/22th-monarca-paragliding-open-2027"
+ },
+ {
+  "id": "civl:20168",
+  "source": "CIVL",
+  "name": "1ª Etapa Camp. Gaucho de Parapente 2027 - Igrejinha",
+  "start": "2027-01-16",
+  "end": "2027-01-17",
+  "location": "Igrejinha, BRA",
+  "country": "BR",
+  "category": "Cat2",
+  "type": null,
+  "url": "https://civlcomps.org/event/1%C2%AA-etapa-camp-gaucho-de-parapente-2027-igrejinha"
  },
  {
   "id": "civl:19783",
@@ -264,6 +264,18 @@
   "url": "https://civlcomps.org/event/test-event-of-the-3rd-fai-junior-world-paragliding-champions"
  },
  {
+  "id": "civl:20169",
+  "source": "CIVL",
+  "name": "4th NRW-CUP Sauerland 2027",
+  "start": "2027-05-01",
+  "end": "2027-05-04",
+  "location": "Winterberg-Elpe, GER",
+  "country": "DE",
+  "category": "Cat2",
+  "type": null,
+  "url": "https://civlcomps.org/event/4th-nrw-cup-sauerland-2027"
+ },
+ {
   "id": "civl:20135",
   "source": "CIVL",
   "name": "Mosel Trophy 2027",
@@ -271,7 +283,7 @@
   "end": "2027-05-09",
   "location": "Veldenz, GER",
   "country": "DE",
-  "category": "NoCat",
+  "category": "Cat2",
   "type": null,
   "url": "https://civlcomps.org/event/mosel-trophy-2027"
  },
@@ -502,6 +514,18 @@
   "category": "Cat2",
   "type": null,
   "url": "https://civlcomps.org/event/test-pg-euro-2028"
+ },
+ {
+  "id": "civl:19994",
+  "source": "CIVL",
+  "name": "Flymaster XC Challenge 2027",
+  "start": "2027-07-17",
+  "end": "2027-07-23",
+  "location": "Laragne-Montéglin, FRA",
+  "country": "FR",
+  "category": "NoCat",
+  "type": null,
+  "url": "https://civlcomps.org/event/flymaster-xc-challenge-2027"
  },
  {
   "id": "civl:20144",
