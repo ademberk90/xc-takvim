@@ -12,18 +12,6 @@
   "url": "https://airtribune.com/porterville-open-2026/"
  },
  {
-  "id": "at:2775",
-  "source": "AirTribune",
-  "name": "RS Paragliding Championship Final Sapiranga",
-  "start": "2026-12-11",
-  "end": "2026-12-13",
-  "location": "Sapiranga, Brazil",
-  "country": "BR",
-  "category": "Cat2",
-  "type": null,
-  "url": "https://airtribune.com/rs-paragliding-championship-final-sapiranga/"
- },
- {
   "id": "at:2776",
   "source": "AirTribune",
   "name": "Open distance challenge Apia 2027",
@@ -84,18 +72,6 @@
   "url": "https://airtribune.com/copadelasamericas2027/"
  },
  {
-  "id": "at:2756",
-  "source": "AirTribune",
-  "name": "2nd Copa Dedalo´s - Piedechinche 2027 powered By Sup Air",
-  "start": "2027-02-13",
-  "end": "2027-02-19",
-  "location": "Palmira, Colombia",
-  "country": "CO",
-  "category": "Cat2",
-  "type": null,
-  "url": "https://airtribune.com/2nd-copa-dedalos-piedechinche-2027-powered-sup-air/"
- },
- {
   "id": "at:2749",
   "source": "AirTribune",
   "name": "Bright Open 2027",
@@ -106,6 +82,18 @@
   "category": "Cat2",
   "type": null,
   "url": "https://airtribune.com/bright-open-2027/"
+ },
+ {
+  "id": "at:2756",
+  "source": "AirTribune",
+  "name": "2nd Copa Dedalo´s - Piedechinche 2027 powered By Sup Air",
+  "start": "2027-02-13",
+  "end": "2027-02-19",
+  "location": "Palmira, Colombia",
+  "country": "CO",
+  "category": "Cat2",
+  "type": null,
+  "url": "https://airtribune.com/2nd-copa-dedalos-piedechinche-2027-powered-sup-air/"
  },
  {
   "id": "at:2757",
@@ -180,18 +168,6 @@
   "url": "https://airtribune.com/srs-2027-1/"
  },
  {
-  "id": "at:2778",
-  "source": "AirTribune",
-  "name": "Glencoe Scottish National 2027",
-  "start": "2027-05-01",
-  "end": "2027-05-02",
-  "location": "Glencoe, United Kingdom",
-  "country": "GB",
-  "category": "NoCat",
-  "type": null,
-  "url": "https://airtribune.com/glencoe-scottish-national-2027/"
- },
- {
   "id": "at:2787",
   "source": "AirTribune",
   "name": "NRW CUP 4.0 Sauerland 2027",
@@ -202,6 +178,18 @@
   "category": "Cat2",
   "type": null,
   "url": "https://airtribune.com/nrw-cup-4-sauerland-2027/"
+ },
+ {
+  "id": "at:2778",
+  "source": "AirTribune",
+  "name": "Glencoe Scottish National 2027",
+  "start": "2027-05-01",
+  "end": "2027-05-02",
+  "location": "Glencoe, United Kingdom",
+  "country": "GB",
+  "category": "NoCat",
+  "type": null,
+  "url": "https://airtribune.com/glencoe-scottish-national-2027/"
  },
  {
   "id": "at:2795",
@@ -334,6 +322,18 @@
   "category": "Cat2",
   "type": null,
   "url": "https://airtribune.com/srs-2027-3/"
+ },
+ {
+  "id": "at:2791",
+  "source": "AirTribune",
+  "name": "38th British & Dutch Championship",
+  "start": "2027-09-04",
+  "end": "2027-09-11",
+  "location": "St Andre Les Alpes, France",
+  "country": "FR",
+  "category": "Cat2",
+  "type": null,
+  "url": "https://airtribune.com/bpc2027/"
  },
  {
   "id": "at:2783",

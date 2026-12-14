@@ -1,17 +1,5 @@
 [
  {
-  "id": "civl:20096",
-  "source": "CIVL",
-  "name": "4ª Etapa Gaucho de Parapente 2026 - Sapiranga - RS",
-  "start": "2026-12-11",
-  "end": "2026-12-13",
-  "location": "Sapiranga, BRA",
-  "country": "BR",
-  "category": "Cat2",
-  "type": null,
-  "url": "https://civlcomps.org/event/4%C2%AA-etapa-gaucho-de-parapente-2026-sapiranga-rs"
- },
- {
   "id": "civl:19777",
   "source": "CIVL",
   "name": "Club Peñón Open 2026",
@@ -98,7 +86,7 @@
  {
   "id": "civl:19972",
   "source": "CIVL",
-  "name": "Jerai International Paragliding XC Championship 2027",
+  "name": "Jerai International Paragliding XC Championship 2027 - CANCELLED",
   "start": "2027-01-27",
   "end": "2027-01-31",
   "location": "Yan, Kedah, MAS",

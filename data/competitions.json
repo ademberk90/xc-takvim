@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-13T19:12:34.411Z",
+ "generatedAt": "2026-12-14T21:03:14.624Z",
  "sources": {
   "civl": {
    "ok": true,
-   "count": 66
+   "count": 65
   },
   "airtribune": {
    "ok": true,
@@ -15,30 +15,6 @@
   }
  },
  "competitions": [
-  {
-   "id": "civl:20096",
-   "ids": [
-    "civl:20096",
-    "at:2775"
-   ],
-   "name": "4ª Etapa Gaucho de Parapente 2026 - Sapiranga - RS",
-   "start": "2026-12-11",
-   "end": "2026-12-13",
-   "location": "Sapiranga, BRA",
-   "country": "BR",
-   "category": "Cat2",
-   "type": null,
-   "sources": [
-    {
-     "name": "CIVL",
-     "url": "https://civlcomps.org/event/4%C2%AA-etapa-gaucho-de-parapente-2026-sapiranga-rs"
-    },
-    {
-     "name": "AirTribune",
-     "url": "https://airtribune.com/rs-paragliding-championship-final-sapiranga/"
-    }
-   ]
-  },
   {
    "id": "civl:19777",
    "ids": [
@@ -235,7 +211,7 @@
    "ids": [
     "civl:19972"
    ],
-   "name": "Jerai International Paragliding XC Championship 2027",
+   "name": "Jerai International Paragliding XC Championship 2027 - CANCELLED",
    "start": "2027-01-27",
    "end": "2027-01-31",
    "location": "Yan, Kedah, MAS",
@@ -1526,6 +1502,25 @@
     {
      "name": "CIVL",
      "url": "https://civlcomps.org/event/tribalj-open-2027"
+    }
+   ]
+  },
+  {
+   "id": "at:2791",
+   "ids": [
+    "at:2791"
+   ],
+   "name": "38th British & Dutch Championship",
+   "start": "2027-09-04",
+   "end": "2027-09-11",
+   "location": "St Andre Les Alpes, France",
+   "country": "FR",
+   "category": "Cat2",
+   "type": null,
+   "sources": [
+    {
+     "name": "AirTribune",
+     "url": "https://airtribune.com/bpc2027/"
     }
    ]
   },
