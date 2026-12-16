@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T21:03:14.624Z",
+ "generatedAt": "2026-12-16T00:29:05.773Z",
  "sources": {
   "civl": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "airtribune": {
    "ok": true,
-   "count": 29
+   "count": 30
   },
   "pwca": {
    "ok": true,
@@ -179,6 +179,25 @@
     {
      "name": "AirTribune",
      "url": "https://airtribune.com/opennacional2027/"
+    }
+   ]
+  },
+  {
+   "id": "at:2798",
+   "ids": [
+    "at:2798"
+   ],
+   "name": "Rosa del Piedemonte Andino 2027",
+   "start": "2027-01-19",
+   "end": "2027-01-25",
+   "location": "San Antonio de Caparo, Táchira, Venezuela",
+   "country": "VE",
+   "category": "Cat2",
+   "type": null,
+   "sources": [
+    {
+     "name": "AirTribune",
+     "url": "https://airtribune.com/rosa-del-piedemonte-andino-2027/"
     }
    ]
   },
