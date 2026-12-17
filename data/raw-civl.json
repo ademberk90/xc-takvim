@@ -72,6 +72,18 @@
   "url": "https://civlcomps.org/event/1%C2%AA-etapa-camp-gaucho-de-parapente-2027-igrejinha"
  },
  {
+  "id": "civl:20118",
+  "source": "CIVL",
+  "name": "Rosa del Piedemonte Andino 2027",
+  "start": "2027-01-19",
+  "end": "2027-01-25",
+  "location": "San Antonio De Caparo, VEN",
+  "country": "VE",
+  "category": "NoCat",
+  "type": null,
+  "url": "https://civlcomps.org/event/rosa-del-piedemonte-andino-2027"
+ },
+ {
   "id": "civl:19783",
   "source": "CIVL",
   "name": "PRIMERA VALIDA NACIONAL OPEN ROLDANILLO 2027",
@@ -202,6 +214,30 @@
   "category": "Cat2",
   "type": null,
   "url": "https://civlcomps.org/event/corryong-sports-cup-20272"
+ },
+ {
+  "id": "civl:20178",
+  "source": "CIVL",
+  "name": "Trofeo Montegrappa Parapendio 2027",
+  "start": "2027-03-25",
+  "end": "2027-03-29",
+  "location": "Romano D\\'Ezzelino, ITA",
+  "country": "IT",
+  "category": "NoCat",
+  "type": null,
+  "url": "https://civlcomps.org/event/trofeo-montegrappa-parapendio-2027"
+ },
+ {
+  "id": "civl:20179",
+  "source": "CIVL",
+  "name": "Trofeo Montegrappa Parapendio Sport 2027",
+  "start": "2027-03-31",
+  "end": "2027-04-04",
+  "location": "Romano D\\'Ezzelino, ITA",
+  "country": "IT",
+  "category": "NoCat",
+  "type": null,
+  "url": "https://civlcomps.org/event/trofeo-montegrappa-parapendio-sport-2027"
  },
  {
   "id": "civl:20074",
@@ -646,6 +682,18 @@
   "category": "NoCat",
   "type": null,
   "url": "https://civlcomps.org/event/campeonato-paulista-de-parapente-2027-andradas"
+ },
+ {
+  "id": "civl:20177",
+  "source": "CIVL",
+  "name": "Poggio Bustone Cup - Cerroni Trophy 2027",
+  "start": "2027-09-09",
+  "end": "2027-09-12",
+  "location": "Poggio Bustone, ITA",
+  "country": "IT",
+  "category": "NoCat",
+  "type": null,
+  "url": "https://civlcomps.org/event/poggio-bustone-cup-cerroni-trophy-2027"
  },
  {
   "id": "civl:20046",

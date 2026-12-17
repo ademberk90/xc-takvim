@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-16T00:29:05.773Z",
+ "generatedAt": "2026-12-17T11:01:39.621Z",
  "sources": {
   "civl": {
    "ok": true,
-   "count": 65
+   "count": 69
   },
   "airtribune": {
    "ok": true,
@@ -183,18 +183,23 @@
    ]
   },
   {
-   "id": "at:2798",
+   "id": "civl:20118",
    "ids": [
+    "civl:20118",
     "at:2798"
    ],
    "name": "Rosa del Piedemonte Andino 2027",
    "start": "2027-01-19",
    "end": "2027-01-25",
-   "location": "San Antonio de Caparo, Táchira, Venezuela",
+   "location": "San Antonio De Caparo, VEN",
    "country": "VE",
-   "category": "Cat2",
+   "category": "NoCat",
    "type": null,
    "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/rosa-del-piedemonte-andino-2027"
+    },
     {
      "name": "AirTribune",
      "url": "https://airtribune.com/rosa-del-piedemonte-andino-2027/"
@@ -523,6 +528,44 @@
     {
      "name": "AirTribune",
      "url": "https://airtribune.com/srs-2027-1/"
+    }
+   ]
+  },
+  {
+   "id": "civl:20178",
+   "ids": [
+    "civl:20178"
+   ],
+   "name": "Trofeo Montegrappa Parapendio 2027",
+   "start": "2027-03-25",
+   "end": "2027-03-29",
+   "location": "Romano D\\'Ezzelino, ITA",
+   "country": "IT",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/trofeo-montegrappa-parapendio-2027"
+    }
+   ]
+  },
+  {
+   "id": "civl:20179",
+   "ids": [
+    "civl:20179"
+   ],
+   "name": "Trofeo Montegrappa Parapendio Sport 2027",
+   "start": "2027-03-31",
+   "end": "2027-04-04",
+   "location": "Romano D\\'Ezzelino, ITA",
+   "country": "IT",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/trofeo-montegrappa-parapendio-sport-2027"
     }
    ]
   },
@@ -1559,6 +1602,25 @@
     {
      "name": "CIVL",
      "url": "https://civlcomps.org/event/campeonato-paulista-de-parapente-2027-andradas"
+    }
+   ]
+  },
+  {
+   "id": "civl:20177",
+   "ids": [
+    "civl:20177"
+   ],
+   "name": "Poggio Bustone Cup - Cerroni Trophy 2027",
+   "start": "2027-09-09",
+   "end": "2027-09-12",
+   "location": "Poggio Bustone, ITA",
+   "country": "IT",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/poggio-bustone-cup-cerroni-trophy-2027"
     }
    ]
   },
