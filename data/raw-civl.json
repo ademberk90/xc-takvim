@@ -79,7 +79,7 @@
   "end": "2027-01-25",
   "location": "San Antonio De Caparo, VEN",
   "country": "VE",
-  "category": "NoCat",
+  "category": "Cat2",
   "type": null,
   "url": "https://civlcomps.org/event/rosa-del-piedemonte-andino-2027"
  },
@@ -343,7 +343,7 @@
   "end": "2027-05-28",
   "location": "Trevegnin, FRA",
   "country": "FR",
-  "category": "NoCat",
+  "category": "Cat2",
   "type": null,
   "url": "https://civlcomps.org/event/level-up-open-2027"
  },
@@ -715,7 +715,7 @@
   "end": "2027-09-25",
   "location": "Monroe, USA",
   "country": "US",
-  "category": "NoCat",
+  "category": "Cat2",
   "type": "PrePWC",
   "url": "https://civlcomps.org/event/niviuk-red-rocks-wide-open-srs-Pre-PWC-2027"
  },

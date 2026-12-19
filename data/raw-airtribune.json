@@ -84,18 +84,6 @@
   "url": "https://airtribune.com/copadelasamericas2027/"
  },
  {
-  "id": "at:2756",
-  "source": "AirTribune",
-  "name": "2nd Copa Dedalo´s - Piedechinche 2027 powered By Sup Air",
-  "start": "2027-02-13",
-  "end": "2027-02-19",
-  "location": "Palmira, Colombia",
-  "country": "CO",
-  "category": "Cat2",
-  "type": null,
-  "url": "https://airtribune.com/2nd-copa-dedalos-piedechinche-2027-powered-sup-air/"
- },
- {
   "id": "at:2749",
   "source": "AirTribune",
   "name": "Bright Open 2027",
@@ -106,6 +94,18 @@
   "category": "Cat2",
   "type": null,
   "url": "https://airtribune.com/bright-open-2027/"
+ },
+ {
+  "id": "at:2756",
+  "source": "AirTribune",
+  "name": "2nd Copa Dedalo´s - Piedechinche 2027 powered By Sup Air",
+  "start": "2027-02-13",
+  "end": "2027-02-19",
+  "location": "Palmira, Colombia",
+  "country": "CO",
+  "category": "Cat2",
+  "type": null,
+  "url": "https://airtribune.com/2nd-copa-dedalos-piedechinche-2027-powered-sup-air/"
  },
  {
   "id": "at:2757",
@@ -180,18 +180,6 @@
   "url": "https://airtribune.com/srs-2027-1/"
  },
  {
-  "id": "at:2778",
-  "source": "AirTribune",
-  "name": "Glencoe Scottish National 2027",
-  "start": "2027-05-01",
-  "end": "2027-05-02",
-  "location": "Glencoe, United Kingdom",
-  "country": "GB",
-  "category": "NoCat",
-  "type": null,
-  "url": "https://airtribune.com/glencoe-scottish-national-2027/"
- },
- {
   "id": "at:2787",
   "source": "AirTribune",
   "name": "NRW CUP 4.0 Sauerland 2027",
@@ -204,6 +192,18 @@
   "url": "https://airtribune.com/nrw-cup-4-sauerland-2027/"
  },
  {
+  "id": "at:2778",
+  "source": "AirTribune",
+  "name": "Glencoe Scottish National 2027",
+  "start": "2027-05-01",
+  "end": "2027-05-02",
+  "location": "Glencoe, United Kingdom",
+  "country": "GB",
+  "category": "NoCat",
+  "type": null,
+  "url": "https://airtribune.com/glencoe-scottish-national-2027/"
+ },
+ {
   "id": "at:2795",
   "source": "AirTribune",
   "name": "Mosel Trophy 2027",
@@ -214,6 +214,18 @@
   "category": "Cat2",
   "type": null,
   "url": "https://airtribune.com/mosel-trophy-2027/"
+ },
+ {
+  "id": "at:2796",
+  "source": "AirTribune",
+  "name": "BPCup 2027 Dales Round",
+  "start": "2027-05-06",
+  "end": "2027-05-09",
+  "location": "",
+  "country": "",
+  "category": "NoCat",
+  "type": null,
+  "url": "https://airtribune.com/bpcup-2027-dales-round/"
  },
  {
   "id": "at:2797",

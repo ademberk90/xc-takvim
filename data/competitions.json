@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T11:01:39.621Z",
+ "generatedAt": "2026-12-19T10:07:52.512Z",
  "sources": {
   "civl": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "airtribune": {
    "ok": true,
-   "count": 30
+   "count": 31
   },
   "pwca": {
    "ok": true,
@@ -193,7 +193,7 @@
    "end": "2027-01-25",
    "location": "San Antonio De Caparo, VEN",
    "country": "VE",
-   "category": "NoCat",
+   "category": "Cat2",
    "type": null,
    "sources": [
     {
@@ -727,6 +727,25 @@
    ]
   },
   {
+   "id": "at:2796",
+   "ids": [
+    "at:2796"
+   ],
+   "name": "BPCup 2027 Dales Round",
+   "start": "2027-05-06",
+   "end": "2027-05-09",
+   "location": "",
+   "country": "",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "AirTribune",
+     "url": "https://airtribune.com/bpcup-2027-dales-round/"
+    }
+   ]
+  },
+  {
    "id": "civl:20135",
    "ids": [
     "civl:20135",
@@ -798,7 +817,7 @@
    "end": "2027-05-28",
    "location": "Trevegnin, FRA",
    "country": "FR",
-   "category": "NoCat",
+   "category": "Cat2",
    "type": null,
    "sources": [
     {
@@ -1672,7 +1691,7 @@
    "end": "2027-09-25",
    "location": "Monroe, USA",
    "country": "US",
-   "category": "NoCat",
+   "category": "Cat2",
    "type": "PrePWC",
    "sources": [
     {
