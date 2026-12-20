@@ -1,17 +1,5 @@
 [
  {
-  "id": "at:2752",
-  "source": "AirTribune",
-  "name": "Porterville Paragliding Open 2026 South African Pre-PWC",
-  "start": "2026-12-13",
-  "end": "2026-12-19",
-  "location": "Porterville (Western Cape), South Africa",
-  "country": "ZA",
-  "category": "Cat2",
-  "type": "PrePWC",
-  "url": "https://airtribune.com/porterville-open-2026/"
- },
- {
   "id": "at:2776",
   "source": "AirTribune",
   "name": "Open distance challenge Apia 2027",
@@ -24,18 +12,6 @@
   "url": "https://airtribune.com/records-en-el-horizonte/"
  },
  {
-  "id": "at:2798",
-  "source": "AirTribune",
-  "name": "Rosa del Piedemonte Andino 2027",
-  "start": "2027-01-19",
-  "end": "2027-01-25",
-  "location": "San Antonio de Caparo, Táchira, Venezuela",
-  "country": "VE",
-  "category": "Cat2",
-  "type": null,
-  "url": "https://airtribune.com/rosa-del-piedemonte-andino-2027/"
- },
- {
   "id": "at:2748",
   "source": "AirTribune",
   "name": "PRIMERA VALIDA NACIONAL OPEN ROLDANILLO 2027",
@@ -46,6 +22,18 @@
   "category": "Cat2",
   "type": null,
   "url": "https://airtribune.com/opennacional2027/"
+ },
+ {
+  "id": "at:2798",
+  "source": "AirTribune",
+  "name": "Rosa del Piedemonte Andino 2027",
+  "start": "2027-01-19",
+  "end": "2027-01-25",
+  "location": "San Antonio de Caparo, Táchira, Venezuela",
+  "country": "VE",
+  "category": "Cat2",
+  "type": null,
+  "url": "https://airtribune.com/rosa-del-piedemonte-andino-2027/"
  },
  {
   "id": "at:2750",
@@ -180,16 +168,16 @@
   "url": "https://airtribune.com/srs-2027-1/"
  },
  {
-  "id": "at:2787",
+  "id": "at:2703",
   "source": "AirTribune",
-  "name": "NRW CUP 4.0 Sauerland 2027",
-  "start": "2027-05-01",
-  "end": "2027-05-04",
-  "location": "Germany",
-  "country": "DE",
+  "name": "7th Freedom & Lithuanian Open 2027",
+  "start": "2027-04-25",
+  "end": "2027-05-01",
+  "location": "Gemona, Italy",
+  "country": "IT",
   "category": "Cat2",
   "type": null,
-  "url": "https://airtribune.com/nrw-cup-4-sauerland-2027/"
+  "url": "https://airtribune.com/fo2027/"
  },
  {
   "id": "at:2778",
@@ -204,16 +192,16 @@
   "url": "https://airtribune.com/glencoe-scottish-national-2027/"
  },
  {
-  "id": "at:2795",
+  "id": "at:2787",
   "source": "AirTribune",
-  "name": "Mosel Trophy 2027",
-  "start": "2027-05-06",
-  "end": "2027-05-09",
-  "location": "Veldenz, Germany",
+  "name": "NRW CUP 4.0 Sauerland 2027",
+  "start": "2027-05-01",
+  "end": "2027-05-04",
+  "location": "Germany",
   "country": "DE",
   "category": "Cat2",
   "type": null,
-  "url": "https://airtribune.com/mosel-trophy-2027/"
+  "url": "https://airtribune.com/nrw-cup-4-sauerland-2027/"
  },
  {
   "id": "at:2796",
@@ -226,6 +214,30 @@
   "category": "NoCat",
   "type": null,
   "url": "https://airtribune.com/bpcup-2027-dales-round/"
+ },
+ {
+  "id": "at:2795",
+  "source": "AirTribune",
+  "name": "Mosel Trophy 2027",
+  "start": "2027-05-06",
+  "end": "2027-05-09",
+  "location": "Veldenz, Germany",
+  "country": "DE",
+  "category": "Cat2",
+  "type": null,
+  "url": "https://airtribune.com/mosel-trophy-2027/"
+ },
+ {
+  "id": "at:2800",
+  "source": "AirTribune",
+  "name": "Alepn Cup 2027",
+  "start": "2027-05-26",
+  "end": "2027-05-30",
+  "location": "Tolmin, Slovenia",
+  "country": "SI",
+  "category": "Cat2",
+  "type": null,
+  "url": "https://airtribune.com/ac2027/"
  },
  {
   "id": "at:2797",
@@ -276,18 +288,6 @@
   "url": "https://airtribune.com/ozone-chelan-open-2027/"
  },
  {
-  "id": "at:2792",
-  "source": "AirTribune",
-  "name": "US Open of Paragliding 2027",
-  "start": "2027-06-20",
-  "end": "2027-06-26",
-  "location": "Chelan , United States",
-  "country": "US",
-  "category": "Cat2",
-  "type": null,
-  "url": "https://airtribune.com/us-open-paragliding-2027/"
- },
- {
   "id": "at:2781",
   "source": "AirTribune",
   "name": "SRS France, Montclar 2027",
@@ -298,6 +298,18 @@
   "category": "Cat2",
   "type": null,
   "url": "https://airtribune.com/srs-2027-2/"
+ },
+ {
+  "id": "at:2792",
+  "source": "AirTribune",
+  "name": "US Open of Paragliding 2027",
+  "start": "2027-06-20",
+  "end": "2027-06-26",
+  "location": "Chelan , United States",
+  "country": "US",
+  "category": "Cat2",
+  "type": null,
+  "url": "https://airtribune.com/us-open-paragliding-2027/"
  },
  {
   "id": "at:2788",

@@ -1,29 +1,5 @@
 [
  {
-  "id": "civl:19777",
-  "source": "CIVL",
-  "name": "Club Peñón Open 2026",
-  "start": "2026-12-13",
-  "end": "2026-12-19",
-  "location": "Valle De Bravo, MEX",
-  "country": "MX",
-  "category": "Cat2",
-  "type": null,
-  "url": "https://civlcomps.org/event/club-penon-open-2026"
- },
- {
-  "id": "civl:20009",
-  "source": "CIVL",
-  "name": "Porterville Paragliding Open 2026, South Africa PWC",
-  "start": "2026-12-13",
-  "end": "2026-12-19",
-  "location": "Porterville, RSA",
-  "country": "ZA",
-  "category": "Cat2",
-  "type": "PWC",
-  "url": "https://civlcomps.org/event/porterville-paragliding-open-2026-south-africa-pwc"
- },
- {
   "id": "civl:20093",
   "source": "CIVL",
   "name": "Hangar Open 2027",

@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-19T10:07:52.512Z",
+ "generatedAt": "2026-12-20T10:13:41.885Z",
  "sources": {
   "civl": {
    "ok": true,
-   "count": 69
+   "count": 67
   },
   "airtribune": {
    "ok": true,
-   "count": 31
+   "count": 32
   },
   "pwca": {
    "ok": true,
@@ -15,54 +15,6 @@
   }
  },
  "competitions": [
-  {
-   "id": "civl:19777",
-   "ids": [
-    "civl:19777"
-   ],
-   "name": "Club Peñón Open 2026",
-   "start": "2026-12-13",
-   "end": "2026-12-19",
-   "location": "Valle De Bravo, MEX",
-   "country": "MX",
-   "category": "Cat2",
-   "type": null,
-   "sources": [
-    {
-     "name": "CIVL",
-     "url": "https://civlcomps.org/event/club-penon-open-2026"
-    }
-   ]
-  },
-  {
-   "id": "civl:20009",
-   "ids": [
-    "civl:20009",
-    "at:2752",
-    "pwca:2026-2026-south-african-pre-world-cup-porterville"
-   ],
-   "name": "Porterville Paragliding Open 2026, South Africa PWC",
-   "start": "2026-12-13",
-   "end": "2026-12-19",
-   "location": "Porterville, RSA",
-   "country": "ZA",
-   "category": "Cat2",
-   "type": "PrePWC",
-   "sources": [
-    {
-     "name": "CIVL",
-     "url": "https://civlcomps.org/event/porterville-paragliding-open-2026-south-africa-pwc"
-    },
-    {
-     "name": "AirTribune",
-     "url": "https://airtribune.com/porterville-open-2026/"
-    },
-    {
-     "name": "PWCA",
-     "url": "https://pwca.org/events/2026-2026-south-african-pre-world-cup-porterville"
-    }
-   ]
-  },
   {
    "id": "civl:20093",
    "ids": [
@@ -646,6 +598,25 @@
    ]
   },
   {
+   "id": "at:2703",
+   "ids": [
+    "at:2703"
+   ],
+   "name": "7th Freedom & Lithuanian Open 2027",
+   "start": "2027-04-25",
+   "end": "2027-05-01",
+   "location": "Gemona, Italy",
+   "country": "IT",
+   "category": "Cat2",
+   "type": null,
+   "sources": [
+    {
+     "name": "AirTribune",
+     "url": "https://airtribune.com/fo2027/"
+    }
+   ]
+  },
+  {
    "id": "civl:19833",
    "ids": [
     "civl:19833"
@@ -823,6 +794,25 @@
     {
      "name": "CIVL",
      "url": "https://civlcomps.org/event/level-up-open-2027"
+    }
+   ]
+  },
+  {
+   "id": "at:2800",
+   "ids": [
+    "at:2800"
+   ],
+   "name": "Alepn Cup 2027",
+   "start": "2027-05-26",
+   "end": "2027-05-30",
+   "location": "Tolmin, Slovenia",
+   "country": "SI",
+   "category": "Cat2",
+   "type": null,
+   "sources": [
+    {
+     "name": "AirTribune",
+     "url": "https://airtribune.com/ac2027/"
     }
    ]
   },
