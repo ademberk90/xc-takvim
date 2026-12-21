@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-20T10:13:41.885Z",
+ "generatedAt": "2026-12-21T11:56:52.322Z",
  "sources": {
   "civl": {
    "ok": true,
-   "count": 67
+   "count": 68
   },
   "airtribune": {
    "ok": true,
@@ -394,6 +394,25 @@
     {
      "name": "AirTribune",
      "url": "https://airtribune.com/open-paragliding-costa-rica-2027/"
+    }
+   ]
+  },
+  {
+   "id": "civl:20182",
+   "ids": [
+    "civl:20182"
+   ],
+   "name": "New Zealand Paragliding Open 2027",
+   "start": "2027-03-06",
+   "end": "2027-03-13",
+   "location": "Rotorua, NZL",
+   "country": "NZ",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/new-zealand-paragliding-open-2027"
     }
    ]
   },

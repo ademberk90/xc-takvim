@@ -156,6 +156,18 @@
   "url": "https://civlcomps.org/event/corryong-pg-open-2027"
  },
  {
+  "id": "civl:20182",
+  "source": "CIVL",
+  "name": "New Zealand Paragliding Open 2027",
+  "start": "2027-03-06",
+  "end": "2027-03-13",
+  "location": "Rotorua, NZL",
+  "country": "NZ",
+  "category": "NoCat",
+  "type": null,
+  "url": "https://civlcomps.org/event/new-zealand-paragliding-open-2027"
+ },
+ {
   "id": "civl:20059",
   "source": "CIVL",
   "name": "+ 7 Campeonato Argentino de Parapente",
