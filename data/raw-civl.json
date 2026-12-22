@@ -204,6 +204,18 @@
   "url": "https://civlcomps.org/event/corryong-sports-cup-20272"
  },
  {
+  "id": "civl:20184",
+  "source": "CIVL",
+  "name": "2027 SKY GRAND PRIX in ASHIO",
+  "start": "2027-03-19",
+  "end": "2027-03-22",
+  "location": "Ishioka, uwaso, JPN",
+  "country": "JP",
+  "category": "NoCat",
+  "type": null,
+  "url": "https://civlcomps.org/event/2027-sky-grand-prix-in-ashio"
+ },
+ {
   "id": "civl:20178",
   "source": "CIVL",
   "name": "Trofeo Montegrappa Parapendio 2027",
@@ -746,7 +758,7 @@
  {
   "id": "civl:19818",
   "source": "CIVL",
-  "name": "Test event of the 8th FAI Pan American Paragliding Championships",
+  "name": "1st JALISCO PARAGLIDING OPEN - Test event of the 8th FAI Pan American Paragliding Championships",
   "start": "2027-11-06",
   "end": "2027-11-13",
   "location": "Tapalpa - Jalisco, MEX",
