@@ -72,18 +72,6 @@
   "url": "https://airtribune.com/copadelasamericas2027/"
  },
  {
-  "id": "at:2749",
-  "source": "AirTribune",
-  "name": "Bright Open 2027",
-  "start": "2027-02-13",
-  "end": "2027-02-19",
-  "location": "Bright, Australia",
-  "country": "AU",
-  "category": "Cat2",
-  "type": null,
-  "url": "https://airtribune.com/bright-open-2027/"
- },
- {
   "id": "at:2756",
   "source": "AirTribune",
   "name": "2nd Copa Dedalo´s - Piedechinche 2027 powered By Sup Air",
@@ -94,6 +82,18 @@
   "category": "Cat2",
   "type": null,
   "url": "https://airtribune.com/2nd-copa-dedalos-piedechinche-2027-powered-sup-air/"
+ },
+ {
+  "id": "at:2749",
+  "source": "AirTribune",
+  "name": "Bright Open 2027",
+  "start": "2027-02-13",
+  "end": "2027-02-19",
+  "location": "Bright, Australia",
+  "country": "AU",
+  "category": "Cat2",
+  "type": null,
+  "url": "https://airtribune.com/bright-open-2027/"
  },
  {
   "id": "at:2757",
@@ -144,6 +144,18 @@
   "url": "https://airtribune.com/vv-open-2027/"
  },
  {
+  "id": "at:2801",
+  "source": "AirTribune",
+  "name": "Swiss Cup Flex 1_2027",
+  "start": "2027-03-13",
+  "end": "2027-03-14",
+  "location": "To be defined, Switzerland",
+  "country": "CH",
+  "category": "Cat2",
+  "type": null,
+  "url": "https://airtribune.com/swiss-cup-flex-1_2027/"
+ },
+ {
   "id": "at:2758",
   "source": "AirTribune",
   "name": "Corryong Sports Cup 2027",
@@ -168,6 +180,18 @@
   "url": "https://airtribune.com/srs-2027-1/"
  },
  {
+  "id": "at:2802",
+  "source": "AirTribune",
+  "name": "Swiss League Open Flex 1_2027",
+  "start": "2027-03-26",
+  "end": "2027-03-29",
+  "location": "To be defined, Switzerland",
+  "country": "CH",
+  "category": "Cat2",
+  "type": null,
+  "url": "https://airtribune.com/swiss-league-open-flex-1_2027/"
+ },
+ {
   "id": "at:2703",
   "source": "AirTribune",
   "name": "7th Freedom & Lithuanian Open 2027",
@@ -178,18 +202,6 @@
   "category": "Cat2",
   "type": null,
   "url": "https://airtribune.com/fo2027/"
- },
- {
-  "id": "at:2778",
-  "source": "AirTribune",
-  "name": "Glencoe Scottish National 2027",
-  "start": "2027-05-01",
-  "end": "2027-05-02",
-  "location": "Glencoe, United Kingdom",
-  "country": "GB",
-  "category": "NoCat",
-  "type": null,
-  "url": "https://airtribune.com/glencoe-scottish-national-2027/"
  },
  {
   "id": "at:2787",
@@ -204,16 +216,16 @@
   "url": "https://airtribune.com/nrw-cup-4-sauerland-2027/"
  },
  {
-  "id": "at:2796",
+  "id": "at:2778",
   "source": "AirTribune",
-  "name": "BPCup 2027 Dales Round",
-  "start": "2027-05-06",
-  "end": "2027-05-09",
-  "location": "",
-  "country": "",
+  "name": "Glencoe Scottish National 2027",
+  "start": "2027-05-01",
+  "end": "2027-05-02",
+  "location": "Glencoe, United Kingdom",
+  "country": "GB",
   "category": "NoCat",
   "type": null,
-  "url": "https://airtribune.com/bpcup-2027-dales-round/"
+  "url": "https://airtribune.com/glencoe-scottish-national-2027/"
  },
  {
   "id": "at:2795",
@@ -226,6 +238,18 @@
   "category": "Cat2",
   "type": null,
   "url": "https://airtribune.com/mosel-trophy-2027/"
+ },
+ {
+  "id": "at:2796",
+  "source": "AirTribune",
+  "name": "BPCup 2027 Dales Round",
+  "start": "2027-05-06",
+  "end": "2027-05-09",
+  "location": "",
+  "country": "",
+  "category": "NoCat",
+  "type": null,
+  "url": "https://airtribune.com/bpcup-2027-dales-round/"
  },
  {
   "id": "at:2800",
@@ -288,18 +312,6 @@
   "url": "https://airtribune.com/ozone-chelan-open-2027/"
  },
  {
-  "id": "at:2781",
-  "source": "AirTribune",
-  "name": "SRS France, Montclar 2027",
-  "start": "2027-06-20",
-  "end": "2027-06-27",
-  "location": "Montclar, France",
-  "country": "FR",
-  "category": "Cat2",
-  "type": null,
-  "url": "https://airtribune.com/srs-2027-2/"
- },
- {
   "id": "at:2792",
   "source": "AirTribune",
   "name": "US Open of Paragliding 2027",
@@ -310,6 +322,18 @@
   "category": "Cat2",
   "type": null,
   "url": "https://airtribune.com/us-open-paragliding-2027/"
+ },
+ {
+  "id": "at:2781",
+  "source": "AirTribune",
+  "name": "SRS France, Montclar 2027",
+  "start": "2027-06-20",
+  "end": "2027-06-27",
+  "location": "Montclar, France",
+  "country": "FR",
+  "category": "Cat2",
+  "type": null,
+  "url": "https://airtribune.com/srs-2027-2/"
  },
  {
   "id": "at:2788",

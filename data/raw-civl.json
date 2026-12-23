@@ -144,6 +144,18 @@
   "url": "https://civlcomps.org/event/brigth-open-2027"
  },
  {
+  "id": "civl:20187",
+  "source": "CIVL",
+  "name": "CHALLENGER ISLA RACE XC",
+  "start": "2027-02-15",
+  "end": "2027-02-20",
+  "location": "Delio Chacon, CUB",
+  "country": "CU",
+  "category": "NoCat",
+  "type": null,
+  "url": "https://civlcomps.org/event/challenger-isla-race-xc-2027"
+ },
+ {
   "id": "civl:19947",
   "source": "CIVL",
   "name": "Corryong PG Open 2027",
@@ -552,6 +564,18 @@
   "url": "https://civlcomps.org/event/flymaster-xc-challenge-2027"
  },
  {
+  "id": "civl:20002",
+  "source": "CIVL",
+  "name": "Gin Performance 2027",
+  "start": "2027-07-18",
+  "end": "2027-07-24",
+  "location": "Krushevo, MKD",
+  "country": "MK",
+  "category": "NoCat",
+  "type": null,
+  "url": "https://civlcomps.org/event/gin-performance-2027"
+ },
+ {
   "id": "civl:20144",
   "source": "CIVL",
   "name": "Latvian XC cup 2027 (6th stage from 6 stages)",
@@ -598,18 +622,6 @@
   "category": "Cat2",
   "type": null,
   "url": "https://civlcomps.org/event/german-flatlands-paragliding-2027"
- },
- {
-  "id": "civl:20002",
-  "source": "CIVL",
-  "name": "Gin Performance 2027",
-  "start": "2027-08-15",
-  "end": "2027-08-21",
-  "location": "Krushevo, MKD",
-  "country": "MK",
-  "category": "NoCat",
-  "type": null,
-  "url": "https://civlcomps.org/event/gin-performance-2027"
  },
  {
   "id": "civl:20159",

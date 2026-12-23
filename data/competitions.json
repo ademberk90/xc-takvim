@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-22T11:43:54.861Z",
+ "generatedAt": "2026-12-23T11:35:45.273Z",
  "sources": {
   "civl": {
    "ok": true,
-   "count": 69
+   "count": 70
   },
   "airtribune": {
    "ok": true,
-   "count": 32
+   "count": 34
   },
   "pwca": {
    "ok": true,
@@ -336,6 +336,25 @@
    ]
   },
   {
+   "id": "civl:20187",
+   "ids": [
+    "civl:20187"
+   ],
+   "name": "CHALLENGER ISLA RACE XC",
+   "start": "2027-02-15",
+   "end": "2027-02-20",
+   "location": "Delio Chacon, CUB",
+   "country": "CU",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/challenger-isla-race-xc-2027"
+    }
+   ]
+  },
+  {
    "id": "civl:19947",
    "ids": [
     "civl:19947",
@@ -484,6 +503,25 @@
    ]
   },
   {
+   "id": "at:2801",
+   "ids": [
+    "at:2801"
+   ],
+   "name": "Swiss Cup Flex 1_2027",
+   "start": "2027-03-13",
+   "end": "2027-03-14",
+   "location": "To be defined, Switzerland",
+   "country": "CH",
+   "category": "Cat2",
+   "type": null,
+   "sources": [
+    {
+     "name": "AirTribune",
+     "url": "https://airtribune.com/swiss-cup-flex-1_2027/"
+    }
+   ]
+  },
+  {
    "id": "at:2779",
    "ids": [
     "at:2779"
@@ -537,6 +575,25 @@
     {
      "name": "CIVL",
      "url": "https://civlcomps.org/event/trofeo-montegrappa-parapendio-2027"
+    }
+   ]
+  },
+  {
+   "id": "at:2802",
+   "ids": [
+    "at:2802"
+   ],
+   "name": "Swiss League Open Flex 1_2027",
+   "start": "2027-03-26",
+   "end": "2027-03-29",
+   "location": "To be defined, Switzerland",
+   "country": "CH",
+   "category": "Cat2",
+   "type": null,
+   "sources": [
+    {
+     "name": "AirTribune",
+     "url": "https://airtribune.com/swiss-league-open-flex-1_2027/"
     }
    ]
   },
@@ -1368,6 +1425,25 @@
    ]
   },
   {
+   "id": "civl:20002",
+   "ids": [
+    "civl:20002"
+   ],
+   "name": "Gin Performance 2027",
+   "start": "2027-07-18",
+   "end": "2027-07-24",
+   "location": "Krushevo, MKD",
+   "country": "MK",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/gin-performance-2027"
+    }
+   ]
+  },
+  {
    "id": "civl:20144",
    "ids": [
     "civl:20144"
@@ -1478,25 +1554,6 @@
     {
      "name": "CIVL",
      "url": "https://civlcomps.org/event/desant-na-drvar-2027"
-    }
-   ]
-  },
-  {
-   "id": "civl:20002",
-   "ids": [
-    "civl:20002"
-   ],
-   "name": "Gin Performance 2027",
-   "start": "2027-08-15",
-   "end": "2027-08-21",
-   "location": "Krushevo, MKD",
-   "country": "MK",
-   "category": "NoCat",
-   "type": null,
-   "sources": [
-    {
-     "name": "CIVL",
-     "url": "https://civlcomps.org/event/gin-performance-2027"
     }
    ]
   },
