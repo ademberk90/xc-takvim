@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-23T11:35:45.273Z",
+ "generatedAt": "2026-12-24T11:38:40.119Z",
  "sources": {
   "civl": {
    "ok": true,
-   "count": 70
+   "count": 71
   },
   "airtribune": {
    "ok": true,
@@ -426,7 +426,7 @@
    "end": "2027-03-13",
    "location": "Rotorua, NZL",
    "country": "NZ",
-   "category": "NoCat",
+   "category": "Cat2",
    "type": null,
    "sources": [
     {
@@ -1345,6 +1345,25 @@
     {
      "name": "PWCA",
      "url": "https://pwca.org/events/2027-paragliding-world-cup-france-targasonne-2027"
+    }
+   ]
+  },
+  {
+   "id": "civl:20167",
+   "ids": [
+    "civl:20167"
+   ],
+   "name": "Belgian Paragliding Open 2027",
+   "start": "2027-07-04",
+   "end": "2027-07-10",
+   "location": "Laragne-Montéglin, FRA",
+   "country": "FR",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/belgian-paragliding-open-2027"
     }
    ]
   },

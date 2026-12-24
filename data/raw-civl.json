@@ -175,7 +175,7 @@
   "end": "2027-03-13",
   "location": "Rotorua, NZL",
   "country": "NZ",
-  "category": "NoCat",
+  "category": "Cat2",
   "type": null,
   "url": "https://civlcomps.org/event/new-zealand-paragliding-open-2027"
  },
@@ -526,6 +526,18 @@
   "category": "NoCat",
   "type": null,
   "url": "https://civlcomps.org/event/campeonato-de-espana-parapente-2027"
+ },
+ {
+  "id": "civl:20167",
+  "source": "CIVL",
+  "name": "Belgian Paragliding Open 2027",
+  "start": "2027-07-04",
+  "end": "2027-07-10",
+  "location": "Laragne-Montéglin, FRA",
+  "country": "FR",
+  "category": "NoCat",
+  "type": null,
+  "url": "https://civlcomps.org/event/belgian-paragliding-open-2027"
  },
  {
   "id": "civl:20001",
