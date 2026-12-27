@@ -168,6 +168,18 @@
   "url": "https://civlcomps.org/event/corryong-pg-open-2027"
  },
  {
+  "id": "civl:20186",
+  "source": "CIVL",
+  "name": "COUPE de FRANCE >>>Zivernales 2027 - Gourdon",
+  "start": "2027-03-03",
+  "end": "2027-03-07",
+  "location": "Gourdon, FRA",
+  "country": "FR",
+  "category": "NoCat",
+  "type": null,
+  "url": "https://civlcomps.org/event/coupe-de-france-zivernales-2027-gourdon"
+ },
+ {
   "id": "civl:20182",
   "source": "CIVL",
   "name": "New Zealand Paragliding Open 2027",
@@ -490,6 +502,18 @@
   "category": "NoCat",
   "type": null,
   "url": "https://civlcomps.org/event/brazilian-paragliding-nationals-open"
+ },
+ {
+  "id": "civl:20189",
+  "source": "CIVL",
+  "name": "Alsace Vosges Open - COUPE de FRANCE",
+  "start": "2027-06-30",
+  "end": "2027-07-04",
+  "location": "Fellering/Oderen, FRA",
+  "country": "FR",
+  "category": "NoCat",
+  "type": null,
+  "url": "https://civlcomps.org/event/Alsace-Vosges-Open-27-COUPE-de-FRANCE"
  },
  {
   "id": "civl:19973",

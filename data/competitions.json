@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-24T11:38:40.119Z",
+ "generatedAt": "2026-12-27T11:14:00.955Z",
  "sources": {
   "civl": {
    "ok": true,
-   "count": 71
+   "count": 73
   },
   "airtribune": {
    "ok": true,
@@ -413,6 +413,25 @@
     {
      "name": "AirTribune",
      "url": "https://airtribune.com/open-paragliding-costa-rica-2027/"
+    }
+   ]
+  },
+  {
+   "id": "civl:20186",
+   "ids": [
+    "civl:20186"
+   ],
+   "name": "COUPE de FRANCE >>>Zivernales 2027 - Gourdon",
+   "start": "2027-03-03",
+   "end": "2027-03-07",
+   "location": "Gourdon, FRA",
+   "country": "FR",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/coupe-de-france-zivernales-2027-gourdon"
     }
    ]
   },
@@ -1269,6 +1288,25 @@
     {
      "name": "AirTribune",
      "url": "https://airtribune.com/oco2027/"
+    }
+   ]
+  },
+  {
+   "id": "civl:20189",
+   "ids": [
+    "civl:20189"
+   ],
+   "name": "Alsace Vosges Open - COUPE de FRANCE",
+   "start": "2027-06-30",
+   "end": "2027-07-04",
+   "location": "Fellering/Oderen, FRA",
+   "country": "FR",
+   "category": "NoCat",
+   "type": null,
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/Alsace-Vosges-Open-27-COUPE-de-FRANCE"
     }
    ]
   },
