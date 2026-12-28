@@ -480,6 +480,18 @@
   "url": "https://civlcomps.org/event/barberton-paragliding-open-2027"
  },
  {
+  "id": "civl:20193",
+  "source": "CIVL",
+  "name": "Polished Sport Cup 2027",
+  "start": "2027-06-20",
+  "end": "2027-06-26",
+  "location": "Krushevo, MKD",
+  "country": "MK",
+  "category": "NoCat",
+  "type": null,
+  "url": "https://civlcomps.org/event/polished-sport-cup-2027"
+ },
+ {
   "id": "civl:20121",
   "source": "CIVL",
   "name": "Rajac Open 2027",
@@ -502,6 +514,18 @@
   "category": "NoCat",
   "type": null,
   "url": "https://civlcomps.org/event/brazilian-paragliding-nationals-open"
+ },
+ {
+  "id": "civl:20192",
+  "source": "CIVL",
+  "name": "Polish Paragliding Open Championships 2027",
+  "start": "2027-06-27",
+  "end": "2027-07-03",
+  "location": "Krushevo, MKD",
+  "country": "MK",
+  "category": "NoCat",
+  "type": null,
+  "url": "https://civlcomps.org/event/polish-paragliding-open-championships-2027"
  },
  {
   "id": "civl:20189",
