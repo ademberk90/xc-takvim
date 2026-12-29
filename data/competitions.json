@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T13:18:19.890Z",
+ "generatedAt": "2026-12-29T12:43:27.653Z",
  "sources": {
   "civl": {
    "ok": true,
@@ -716,7 +716,7 @@
    "ids": [
     "at:2703"
    ],
-   "name": "7th Freedom & Lithuanian Open 2027",
+   "name": "7th Freedom & Lithuanian Open 2027. SRS Qualifier",
    "start": "2027-04-25",
    "end": "2027-05-01",
    "location": "Gemona, Italy",
@@ -1016,7 +1016,7 @@
    "end": "2027-06-06",
    "location": "Huéscar, ESP",
    "country": "ES",
-   "category": "NoCat",
+   "category": "Cat2",
    "type": null,
    "sources": [
     {
