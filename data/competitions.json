@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-29T12:43:27.653Z",
+ "generatedAt": "2026-12-31T12:26:49.417Z",
  "sources": {
   "civl": {
    "ok": true,
-   "count": 75
+   "count": 76
   },
   "airtribune": {
    "ok": true,
@@ -1486,7 +1486,7 @@
    "ids": [
     "at:2772"
    ],
-   "name": "1st SRS World Sports Final",
+   "name": "1st SRS World Sports Final, Gin Gliders",
    "start": "2027-07-17",
    "end": "2027-07-24",
    "location": "Gemona, Italy",
@@ -1630,6 +1630,25 @@
     {
      "name": "CIVL",
      "url": "https://civlcomps.org/event/german-flatlands-paragliding-2027"
+    }
+   ]
+  },
+  {
+   "id": "civl:20196",
+   "ids": [
+    "civl:20196"
+   ],
+   "name": "Paragliding Pre World Cup x French Open Junior 2027",
+   "start": "2027-08-02",
+   "end": "2027-08-07",
+   "location": "Fellering/Oderen, FRA",
+   "country": "FR",
+   "category": "NoCat",
+   "type": "PrePWC",
+   "sources": [
+    {
+     "name": "CIVL",
+     "url": "https://civlcomps.org/event/paragliding-pre-world-cup-x-french-open-junior-2027"
     }
    ]
   },

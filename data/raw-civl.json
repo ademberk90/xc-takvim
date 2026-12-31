@@ -684,6 +684,18 @@
   "url": "https://civlcomps.org/event/german-flatlands-paragliding-2027"
  },
  {
+  "id": "civl:20196",
+  "source": "CIVL",
+  "name": "Paragliding Pre World Cup x French Open Junior 2027",
+  "start": "2027-08-02",
+  "end": "2027-08-07",
+  "location": "Fellering/Oderen, FRA",
+  "country": "FR",
+  "category": "NoCat",
+  "type": "PrePWC",
+  "url": "https://civlcomps.org/event/paragliding-pre-world-cup-x-french-open-junior-2027"
+ },
+ {
   "id": "civl:20159",
   "source": "CIVL",
   "name": "Desant na Drvar 2027",
